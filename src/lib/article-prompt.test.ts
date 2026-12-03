@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { buildArticlePrompt, initializeArticlePrompt } from './article-prompt';
+import { buildArticlePrompt, buildAskLinks, buildAskPrompt, buildAskUrl, initializeArticlePrompt, postMarkdownUrl } from './article-prompt';
 
 const article = {
   title: 'Context selection with JEV',
@@ -24,6 +24,48 @@ function mount() {
 afterEach(() => {
   vi.restoreAllMocks();
   document.body.innerHTML = '';
+});
+
+describe('Ask an assistant directly', () => {
+  const markdownUrl = postMarkdownUrl('jev-travel-ruter-context-cache-agent-efficiency');
+
+  it('points to the stable public Markdown copy of the post', () => {
+    expect(markdownUrl).toBe('https://adrihp.dev/blog/jev-travel-ruter-context-cache-agent-efficiency.md');
+    expect(postMarkdownUrl('a-post', 'http://localhost:4321/')).toBe('http://localhost:4321/blog/a-post.md');
+  });
+
+  it('builds short prefilled ChatGPT and Claude links that ask the assistant to read the Markdown', () => {
+    const links = buildAskLinks(article.title, markdownUrl);
+    expect(links.map(({ service }) => service)).toEqual(['chatgpt', 'claude']);
+    const [chatgpt, claude] = links.map(({ href }) => new URL(href));
+    expect(`${chatgpt.origin}${chatgpt.pathname}`).toBe('https://chatgpt.com/');
+    expect(`${claude.origin}${claude.pathname}`).toBe('https://claude.ai/new');
+    for (const url of [chatgpt, claude]) {
+      const prompt = url.searchParams.get('q')!;
+      expect(prompt).toBe(buildAskPrompt(article.title, markdownUrl));
+      expect(prompt).toContain(markdownUrl);
+      expect(prompt).toContain(article.title);
+      expect(prompt).toContain('Reply in the language I use with you.');
+      expect(prompt).not.toContain(article.body);
+      expect(url.href.length).toBeLessThan(1500);
+    }
+  });
+
+  it('asks for the browser language when it is not English', () => {
+    expect(buildAskPrompt(article.title, markdownUrl, 'es-ES')).toContain('Reply in my browser language (es-ES)');
+    expect(buildAskPrompt(article.title, markdownUrl, 'en-GB')).toContain('Reply in the language I use with you.');
+    expect(buildAskUrl('claude', 'a & b?')).toBe('https://claude.ai/new?q=a%20%26%20b%3F');
+  });
+
+  it('keeps working links without JavaScript and localizes them when it runs', () => {
+    const [chatgpt, claude] = buildAskLinks(article.title, markdownUrl);
+    document.body.innerHTML = `<section data-article-prompt data-ask-title="${article.title}" data-ask-markdown-url="${markdownUrl}"><a data-ask-service="chatgpt" href="${chatgpt.href}" target="_blank" rel="noopener">Ask ChatGPT</a><a data-ask-service="claude" href="${claude.href}" target="_blank" rel="noopener">Ask Claude</a></section>`;
+    vi.spyOn(navigator, 'language', 'get').mockReturnValue('es-ES');
+    initializeArticlePrompt();
+    const anchors = [...document.querySelectorAll<HTMLAnchorElement>('[data-ask-service]')];
+    expect(anchors.map(anchor => new URL(anchor.href).searchParams.get('q'))).toEqual([buildAskPrompt(article.title, markdownUrl, 'es-ES'), buildAskPrompt(article.title, markdownUrl, 'es-ES')]);
+    expect(anchors.every(anchor => anchor.rel === 'noopener' && anchor.target === '_blank')).toBe(true);
+  });
 });
 
 describe('Article prompt', () => {

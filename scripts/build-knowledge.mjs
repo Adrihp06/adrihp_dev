@@ -2,6 +2,7 @@ import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseDocument } from 'yaml';
+import { absoluteAssetLinks, postMarkdownUrl, postUrl, readPublishedPosts } from './published-posts.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const categories = ['work', 'education', 'projects', 'interests'];
@@ -26,6 +27,76 @@ function slugify(value) {
 
 function stripComments(markdown) {
   return markdown.replace(/<!--[\s\S]*?-->/g, '').replace(/\n{3,}/g, '\n\n').trim();
+}
+
+// Splits Markdown into an intro plus one section per level-2 heading, ignoring headings inside code fences.
+function splitSections(body, { slug: slugFor, onDuplicate }) {
+  const sections = [];
+  const sectionSlugs = new Set();
+  let current = { slug: 'intro', title: 'Introduction', markdown: '' };
+  let fence = null;
+  for (const line of body.split(/\r?\n/)) {
+    const fenceLine = line.match(/^\s*(`{3,}|~{3,})/);
+    if (fenceLine) {
+      const marker = fenceLine[1][0];
+      if (!fence) fence = marker;
+      else if (fence === marker) fence = null;
+      current.markdown += `${line}\n`;
+      continue;
+    }
+    const heading = !fence && line.match(/^##\s+(.+?)\s*#*\s*$/);
+    if (heading) {
+      if (current.markdown.trim()) sections.push({ ...current, markdown: current.markdown.trim() });
+      const title = heading[1].trim();
+      let slug = slugFor(title);
+      if (sectionSlugs.has(slug)) slug = onDuplicate(slug, sectionSlugs);
+      sectionSlugs.add(slug);
+      current = { slug, title, markdown: '' };
+    } else current.markdown += `${line}\n`;
+  }
+  if (current.markdown.trim() || !sections.length) sections.push({ ...current, markdown: current.markdown.trim() });
+  return sections;
+}
+
+// Matches the heading ids Astro renders (github-slugger), so post section links open the right anchor.
+export function headingSlug(title) {
+  return title.toLowerCase().replace(/[^\p{L}\p{M}\p{N}\p{Pc} -]/gu, '').replace(/ /g, '-');
+}
+
+// Shifts Markdown headings down one level outside code fences, to nest a post inside llms-full.txt.
+function demoteHeadings(markdown) {
+  let fence = null;
+  return markdown.split('\n').map(line => {
+    const fenceLine = line.match(/^\s*(`{3,}|~{3,})/);
+    if (fenceLine) {
+      const marker = fenceLine[1][0];
+      if (!fence) fence = marker;
+      else if (fence === marker) fence = null;
+      return line;
+    }
+    return !fence && /^#{1,5}\s/.test(line) ? `#${line}` : line;
+  }).join('\n');
+}
+
+function parsePost(post) {
+  const markdown = absoluteAssetLinks(post.body).trim();
+  const url = postUrl(post.slug);
+  const sections = splitSections(markdown, {
+    slug: title => headingSlug(title) || 'section',
+    // github-slugger numbers repeated headings: name, name-1, name-2…
+    onDuplicate: (slug, used) => { let index = 1; while (used.has(`${slug}-${index}`)) index += 1; return `${slug}-${index}`; },
+  });
+  return {
+    id: post.slug, title: post.title, summary: post.description, author: post.author,
+    publishedAt: post.publishedAt, tags: post.tags, url, markdownUrl: postMarkdownUrl(post.slug),
+    originalUrl: post.originalUrl, markdown,
+    sections: sections.map(section => ({ ...section, sourceUrl: section.slug === 'intro' ? url : `${url}#${section.slug}` })),
+  };
+}
+
+export function postMarkdownDocument(post) {
+  const meta = [`By ${post.author}`, post.publishedAt && `Published ${post.publishedAt}`, post.tags.length && `Tags: ${post.tags.join(', ')}`].filter(Boolean).join(' · ');
+  return `# ${post.title}\n\n${post.summary ? `> ${post.summary}\n\n` : ''}${meta}\n\nWeb version: ${post.url}${post.originalUrl ? `\nOriginally published at: ${post.originalUrl}` : ''}\n\n${post.markdown}\n`;
 }
 
 function parseEntry(file, raw, expectedCategory, id) {
@@ -64,31 +135,14 @@ function parseEntry(file, raw, expectedCategory, id) {
   if (data.draft !== undefined && typeof data.draft !== 'boolean') fail(file, 'draft must be true or false');
 
   const body = stripComments(match[2]);
-  const sections = [];
-  const sectionSlugs = new Set();
-  let current = { slug: 'intro', title: 'Introduction', markdown: '' };
-  let fence = null;
-  for (const line of body.split(/\r?\n/)) {
-    const fenceLine = line.match(/^\s*(`{3,}|~{3,})/);
-    if (fenceLine) {
-      const marker = fenceLine[1][0];
-      if (!fence) fence = marker;
-      else if (fence === marker) fence = null;
-      current.markdown += `${line}\n`;
-      continue;
-    }
-    const heading = !fence && line.match(/^##\s+(.+?)\s*#*\s*$/);
-    if (heading) {
-      if (current.markdown.trim()) sections.push({ ...current, markdown: current.markdown.trim() });
-      const title = heading[1].trim();
+  const sections = splitSections(body, {
+    slug: title => {
       const slug = slugify(title);
       if (!slug) fail(file, `section heading ${JSON.stringify(title)} has no usable slug`);
-      if (sectionSlugs.has(slug)) fail(file, `duplicate section slug ${slug}`);
-      sectionSlugs.add(slug);
-      current = { slug, title, markdown: '' };
-    } else current.markdown += `${line}\n`;
-  }
-  if (current.markdown.trim() || !sections.length) sections.push({ ...current, markdown: current.markdown.trim() });
+      return slug;
+    },
+    onDuplicate: slug => fail(file, `duplicate section slug ${slug}`),
+  });
   if (sections.some(section => section.markdown.includes('<!--'))) fail(file, 'unclosed HTML comment in body');
   return {
     id, category: data.category, title: data.title.trim(), summary: data.summary.trim(),
@@ -113,9 +167,6 @@ async function walk(directory, sourceDir) {
   }
   return files;
 }
-
-// Read synchronously only for the tiny, build-time publication metadata files.
-import { readFileSync as requireReadFileSync } from 'node:fs';
 
 export async function buildKnowledge({ rootPath = root, sourceDir = path.join(rootPath, 'knowledge'), bundlePath = path.join(rootPath, '.generated', 'knowledge.json'), publicDir = path.join(rootPath, 'public'), includeDrafts = process.env.KNOWLEDGE_INCLUDE_DRAFTS === '1' } = {}) {
   // Drafts live in knowledge/_drafts/<category>/ (gitignored, because this repo is public) and are
@@ -160,19 +211,19 @@ export async function buildKnowledge({ rootPath = root, sourceDir = path.join(ro
     guidance: 'Answer only from returned data; cite source_url; say when something is not covered.',
     source_url: 'https://adrihp.dev/contact',
   };
-  let posts = [];
-  try { posts = JSON.parse(await readFile(path.join(rootPath, 'posts/published.json'), 'utf8')); } catch { /* site can build without blog metadata */ }
-  const blogs = posts.map(post => {
-    let metadata = {};
-    try { metadata = JSON.parse(requireReadFileSync(path.join(rootPath, 'posts', post.folder, 'web', 'metadata.json'))); } catch { /* published list is the source of publication */ }
-    return { title: metadata.title ?? metadata.seo_title ?? post.folder, summary: metadata.seo_description ?? metadata.subtitle ?? '', publishedAt: post.published_at, tags: post.tags ?? metadata.tags ?? [], url: `https://adrihp.dev/blog/${post.folder}` };
-  });
+  // Published posts are public on the site, so their full English text is part of the bundle.
+  const blogs = (await readPublishedPosts(rootPath, { optional: true })).map(parsePost);
   const bundle = { profile, entries, blogs };
   await mkdir(path.dirname(bundlePath), { recursive: true });
   await writeFile(bundlePath, `${JSON.stringify(bundle, null, 2)}\n`);
   const knowledgeDir = path.join(publicDir, 'knowledge');
   await rm(knowledgeDir, { recursive: true, force: true });
   await mkdir(knowledgeDir, { recursive: true });
+  // Plain Markdown copies of every post at /blog/<slug>.md, for assistants that fetch URLs.
+  const blogDir = path.join(publicDir, 'blog');
+  await rm(blogDir, { recursive: true, force: true });
+  await mkdir(blogDir, { recursive: true });
+  for (const post of blogs) await writeFile(path.join(blogDir, `${post.id}.md`), postMarkdownDocument(post));
   for (const entry of entries) {
     const frontmatter = `# ${entry.title}\n\n${entry.summary}\n\n`;
     const metadata = [entry.organization && `Organization: ${entry.organization}`, entry.role && `Role: ${entry.role}`, entry.start && `Dates: ${entry.start}–${entry.end ?? 'present'}`].filter(Boolean).join(' · ');
@@ -182,9 +233,12 @@ export async function buildKnowledge({ rootPath = root, sourceDir = path.join(ro
     const rows = entries.filter(entry => entry.category === category).map(entry => `- [${entry.title}](${entry.sourceUrl}): ${entry.summary}`);
     return rows.length ? `## ${category[0].toUpperCase()}${category.slice(1)}\n\n${rows.join('\n')}` : '';
   }).filter(Boolean);
-  const blogLinks = blogs.map(post => `- [${post.title}](${post.url})${post.summary ? `: ${post.summary}` : ''}`);
+  const blogLinks = blogs.map(post => `- [${post.title}](${post.url})${post.summary ? `: ${post.summary}` : ''} ([Markdown](${post.markdownUrl}))`);
   const llms = `# Adrián Hernández Padrón\n\n> ${cv.summary}\n\n## About\n\n- [Full profile](https://adrihp.dev/llms-full.txt)\n- [Contact](https://adrihp.dev/contact)\n\n${[...categoryLinks, `## Blog\n\n${blogLinks.join('\n') || '- No published posts.'}`].join('\n\n')}\n`;
-  const full = `${llms}\n## Profile\n\nName: ${profile.name}\n\nHeadline: ${profile.headline}\n\nLocation: ${profile.location}\n\nCurrent role: ${profile.currentRole ? `${profile.currentRole.title} at ${profile.currentRole.organization} (since ${profile.currentRole.start})` : 'Not specified'}\n\nLanguages: ${profile.languages.map(language => `${language.language} (${language.level})`).join(', ')}\n\nPublic links: GitHub ${profile.links.github}; LinkedIn ${profile.links.linkedin}; website ${profile.links.site}\n\n${entries.map(entry => `## ${entry.title}\n\nCategory: ${entry.category}\n\nSummary: ${entry.summary}\n\nSource: ${entry.sourceUrl}\n\n${entry.markdown}`).join('\n\n')}\n`;
+  const full = `${llms}\n## Profile\n\nName: ${profile.name}\n\nHeadline: ${profile.headline}\n\nLocation: ${profile.location}\n\nCurrent role: ${profile.currentRole ? `${profile.currentRole.title} at ${profile.currentRole.organization} (since ${profile.currentRole.start})` : 'Not specified'}\n\nLanguages: ${profile.languages.map(language => `${language.language} (${language.level})`).join(', ')}\n\nPublic links: GitHub ${profile.links.github}; LinkedIn ${profile.links.linkedin}; website ${profile.links.site}\n\n${[
+    ...entries.map(entry => `## ${entry.title}\n\nCategory: ${entry.category}\n\nSummary: ${entry.summary}\n\nSource: ${entry.sourceUrl}\n\n${entry.markdown}`),
+    ...blogs.map(post => `## Blog post: ${post.title}\n\nAuthor: ${post.author}\n\nPublished: ${post.publishedAt}\n\nSummary: ${post.summary}\n\nSource: ${post.url}\n\nMarkdown: ${post.markdownUrl}\n\n${demoteHeadings(post.markdown)}`),
+  ].join('\n\n')}\n`;
   await writeFile(path.join(publicDir, 'llms.txt'), llms);
   await writeFile(path.join(publicDir, 'llms-full.txt'), full);
   return bundle;

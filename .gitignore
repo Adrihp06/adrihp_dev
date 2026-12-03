@@ -4,6 +4,7 @@ dist/
 public/llms.txt
 public/llms-full.txt
 public/knowledge/
+public/blog/
 .astro/
 .DS_Store
 *.log

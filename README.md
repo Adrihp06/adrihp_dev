@@ -232,8 +232,16 @@ entries and generate the ignored `.generated/knowledge.json` function bundle,
 `public/llms.txt`, `public/llms-full.txt` and `/knowledge/<id>.md` files. The
 build, dev and test lifecycle hooks run the generator automatically.
 
+Every post listed in `posts/published.json` is also part of the bundle: its full
+English text, split into `##` sections whose ids match the page anchors. The
+generator writes a plain Markdown copy of each post to `/blog/<slug>.md` (image
+links are absolute) and appends the full text to `llms-full.txt`. Post pages
+link to that copy from their “Ask ChatGPT” and “Ask Claude” buttons.
+
 The read-only, stateless Streamable HTTP MCP endpoint is `/mcp`. It provides
-profile, listing, entry, search and resource reads. Connect Claude Code with:
+profile, listing, entry, blog post (`get_post`), search and resource reads.
+Search covers knowledge entries and blog post sections; each result has a
+`type` of `entry` or `post`. Connect Claude Code with:
 
 ```sh
 claude mcp add --transport http adrihp https://adrihp.dev/mcp
@@ -256,7 +264,7 @@ count and errors. It stores no IP address. A daily HMAC visitor identifier is
 used for aggregate counts and a 300-event daily cap; it is pseudonymous while
 retained, rotates daily, and event rows are deleted after 90 days. Free text is
 stripped of control characters and truncated. The optional `question` argument
-is available on search, entry reads and listings; clients should not include
+is available on search, entry and post reads and listings; clients should not include
 personal data in it.
 
 Before deploying the logging change, apply its schema to the production D1

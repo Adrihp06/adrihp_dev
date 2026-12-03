@@ -22,20 +22,35 @@ export interface KnowledgeEntry {
   sourceUrl: string;
 }
 
+export interface BlogPost {
+  id: string;
+  title: string;
+  summary: string;
+  author: string;
+  publishedAt: string;
+  tags: string[];
+  url: string;
+  markdownUrl: string;
+  originalUrl: string | null;
+  markdown: string;
+  sections: KnowledgeSection[];
+}
+
 export interface KnowledgeBundle {
   profile: Record<string, unknown> & { categories: { category: string; count: number }[]; guidance: string };
   entries: KnowledgeEntry[];
-  blogs: { title: string; summary: string; publishedAt: string; tags: string[]; url: string }[];
+  blogs: BlogPost[];
 }
 
 const VERSION = '2025-11-25';
 const VERSIONS = ['2024-11-05', '2025-03-26', '2025-06-18', VERSION];
 const MAX_BODY_BYTES = 64 * 1024;
 const tools = [
-  { name: 'get_profile', description: 'Return Adrián’s public profile, current role, location, languages, public links, published blog links and knowledge category counts. Answer only from returned data; cite source_url; say when something is not covered.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, outputSchema: { type: 'object', properties: { name: { type: 'string' }, headline: { type: 'string' }, currentRole: { type: ['object', 'null'] }, location: { type: 'string' }, languages: { type: 'array' }, links: { type: 'object' }, categories: { type: 'array' }, publishedPosts: { type: 'array' }, guidance: { type: 'string' }, source_url: { type: 'string' } }, required: ['name', 'headline', 'location', 'links', 'categories', 'guidance', 'source_url'], additionalProperties: true }, annotations: { readOnlyHint: true } },
+  { name: 'get_profile', description: 'Return Adrián’s public profile, current role, location, languages, public links, published blog posts (ids, web and Markdown links; read them with get_post) and knowledge category counts. Answer only from returned data; cite source_url; say when something is not covered.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, outputSchema: { type: 'object', properties: { name: { type: 'string' }, headline: { type: 'string' }, currentRole: { type: ['object', 'null'] }, location: { type: 'string' }, languages: { type: 'array' }, links: { type: 'object' }, categories: { type: 'array' }, publishedPosts: { type: 'array' }, guidance: { type: 'string' }, source_url: { type: 'string' } }, required: ['name', 'headline', 'location', 'links', 'categories', 'guidance', 'source_url'], additionalProperties: true }, annotations: { readOnlyHint: true } },
   { name: 'list_entries', description: 'List published knowledge entries, optionally filtered by category. Optional question: the user’s question in their own words, so the owner can improve this knowledge base. Logged anonymously; do not include personal data.', inputSchema: { type: 'object', properties: { category: { type: 'string', enum: ['work', 'education', 'projects', 'interests'] }, question: { type: 'string', description: 'Optional. The user’s question in their own words, so the owner can improve this knowledge base. Logged anonymously; do not include personal data.' } }, additionalProperties: false }, outputSchema: { type: 'object', properties: { entries: { type: 'array', items: { type: 'object' } }, error: { type: 'string' } }, additionalProperties: false }, annotations: { readOnlyHint: true } },
   { name: 'get_entry', description: 'Read one published knowledge entry or a single section by its slug. Optional question: the user’s question in their own words, so the owner can improve this knowledge base. Logged anonymously; do not include personal data.', inputSchema: { type: 'object', properties: { id: { type: 'string' }, section: { type: 'string' }, question: { type: 'string', description: 'Optional. The user’s question in their own words, so the owner can improve this knowledge base. Logged anonymously; do not include personal data.' } }, required: ['id'], additionalProperties: false }, outputSchema: { type: 'object', properties: { id: { type: 'string' }, markdown: { type: 'string' }, source_url: { type: 'string' }, error: { type: 'string' } }, additionalProperties: true }, annotations: { readOnlyHint: true } },
-  { name: 'search', description: 'Search published entry sections in Spanish or English. Returns ranked snippets with source links. Optional question: the user’s question in their own words, so the owner can improve this knowledge base. Logged anonymously; do not include personal data.', inputSchema: { type: 'object', properties: { query: { type: 'string', minLength: 1 }, category: { type: 'string', enum: ['work', 'education', 'projects', 'interests'] }, limit: { type: 'integer', minimum: 1, maximum: 20, default: 5 }, question: { type: 'string', description: 'Optional. The user’s question in their own words, so the owner can improve this knowledge base. Logged anonymously; do not include personal data.' } }, required: ['query'], additionalProperties: false }, outputSchema: { type: 'object', properties: { results: { type: 'array', items: { type: 'object' } }, error: { type: 'string' } }, additionalProperties: false }, annotations: { readOnlyHint: true } },
+  { name: 'get_post', description: 'Read one published blog post by Adrián, or a single section of it, as Markdown. Use the id from get_profile (publishedPosts) or from search results with type "post"; call without section to get the full text and the list of section slugs. Optional question: the user’s question in their own words, so the owner can improve this knowledge base. Logged anonymously; do not include personal data.', inputSchema: { type: 'object', properties: { id: { type: 'string' }, section: { type: 'string' }, question: { type: 'string', description: 'Optional. The user’s question in their own words, so the owner can improve this knowledge base. Logged anonymously; do not include personal data.' } }, required: ['id'], additionalProperties: false }, outputSchema: { type: 'object', properties: { type: { type: 'string' }, id: { type: 'string' }, title: { type: 'string' }, markdown: { type: 'string' }, source_url: { type: 'string' }, markdown_url: { type: 'string' }, error: { type: 'string' } }, additionalProperties: true }, annotations: { readOnlyHint: true } },
+  { name: 'search', description: 'Search published knowledge entry sections and blog post sections in Spanish or English. Returns ranked snippets with source links; each result has type "entry" (read with get_entry) or "post" (a blog post section; read with get_post). Use type to search only one of them; category applies to entries only. Optional question: the user’s question in their own words, so the owner can improve this knowledge base. Logged anonymously; do not include personal data.', inputSchema: { type: 'object', properties: { query: { type: 'string', minLength: 1 }, category: { type: 'string', enum: ['work', 'education', 'projects', 'interests'] }, type: { type: 'string', enum: ['entry', 'post'] }, limit: { type: 'integer', minimum: 1, maximum: 20, default: 5 }, question: { type: 'string', description: 'Optional. The user’s question in their own words, so the owner can improve this knowledge base. Logged anonymously; do not include personal data.' } }, required: ['query'], additionalProperties: false }, outputSchema: { type: 'object', properties: { results: { type: 'array', items: { type: 'object' } }, error: { type: 'string' } }, additionalProperties: false }, annotations: { readOnlyHint: true } },
 ];
 
 export interface McpLogEvent {
@@ -61,7 +76,7 @@ type RpcRequest = { jsonrpc?: unknown; id?: unknown; method?: unknown; params?: 
 const jsonHeaders = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
 const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const tokens = (value: string): string[] => normalize(value).match(/[a-z0-9]+/g) ?? [];
-const titleOf = (entry: KnowledgeEntry, section: KnowledgeSection) => section.slug === 'intro' ? entry.title : section.title;
+const titleOf = (document: { title: string }, section: KnowledgeSection) => section.slug === 'intro' ? document.title : section.title;
 
 function errorObject(id: unknown, code: number, message: string, data?: unknown) {
   return { jsonrpc: '2.0', id: id ?? null, error: { code, message, ...(data === undefined ? {} : { data }) } };
@@ -85,43 +100,62 @@ function entryMetadata(entry: KnowledgeEntry) {
   };
 }
 
+function postMetadata(post: BlogPost) {
+  return {
+    type: 'post', id: post.id, title: post.title, summary: post.summary, author: post.author,
+    published_at: post.publishedAt, tags: post.tags,
+    sections: post.sections.map(({ slug, title }) => ({ slug, title })),
+    source_url: post.url, markdown_url: post.markdownUrl,
+  };
+}
+
 function profileData(bundle: KnowledgeBundle) {
   return {
     ...bundle.profile,
-    publishedPosts: bundle.blogs.map(post => ({ title: post.title, summary: post.summary, published_at: post.publishedAt, tags: post.tags, source_url: post.url })),
+    publishedPosts: bundle.blogs.map(post => ({ id: post.id, title: post.title, summary: post.summary, published_at: post.publishedAt, tags: post.tags, source_url: post.url, markdown_url: post.markdownUrl })),
     source_url: 'https://adrihp.dev/contact',
   };
 }
 
-function search(bundle: KnowledgeBundle, query: string, category?: string, limit = 5) {
+type SearchChunk = { type: 'entry' | 'post'; id: string; document: { title: string }; section: KnowledgeSection; content: string; extra: Record<string, string> };
+
+function search(bundle: KnowledgeBundle, query: string, category?: string, limit = 5, type?: 'entry' | 'post') {
   const terms = [...new Set(tokens(query))];
   if (!terms.length) return [];
-  const chunks = bundle.entries.filter(entry => !category || entry.category === category).flatMap(entry => entry.sections.map(section => ({ entry, section })));
-  const docFrequency = new Map(terms.map(term => [term, chunks.filter(({ entry, section }) => tokens(`${entry.title} ${section.title} ${entry.summary} ${section.markdown} ${entry.tags.join(' ')}`).includes(term)).length]));
-  return chunks.map(({ entry, section }) => {
-    const content = `${entry.title} ${section.title} ${entry.summary} ${entry.organization ?? ''} ${entry.role ?? ''} ${entry.tags.join(' ')} ${section.markdown}`;
-    const words = tokens(content);
+  const entryChunks: SearchChunk[] = type === 'post' ? [] : bundle.entries.filter(entry => !category || entry.category === category).flatMap(entry => entry.sections.map(section => ({
+    type: 'entry' as const, id: entry.id, document: entry, section, extra: {},
+    content: `${entry.title} ${section.title} ${entry.summary} ${entry.organization ?? ''} ${entry.role ?? ''} ${entry.tags.join(' ')} ${section.markdown}`,
+  })));
+  // Categories describe knowledge entries, so a category filter leaves blog posts out.
+  const postChunks: SearchChunk[] = type === 'entry' || category ? [] : bundle.blogs.flatMap(post => post.sections.map(section => ({
+    type: 'post' as const, id: post.id, document: post, section, extra: { post_title: post.title, published_at: post.publishedAt },
+    content: `${post.title} ${section.title} ${post.summary} ${post.tags.join(' ')} ${section.markdown}`,
+  })));
+  const chunks = [...entryChunks, ...postChunks].map(chunk => ({ ...chunk, words: tokens(chunk.content) }));
+  const docFrequency = new Map(terms.map(term => [term, chunks.filter(chunk => chunk.words.includes(term)).length]));
+  return chunks.map(chunk => {
     const counts = new Map<string, number>();
-    words.forEach(word => counts.set(word, (counts.get(word) ?? 0) + 1));
+    chunk.words.forEach(word => counts.set(word, (counts.get(word) ?? 0) + 1));
     let score = 0;
     for (const term of terms) {
       const tf = counts.get(term) ?? 0;
       if (tf) score += (1 + Math.log(tf)) * (Math.log(1 + (chunks.length - (docFrequency.get(term) ?? 0) + 0.5) / ((docFrequency.get(term) ?? 0) + 0.5)) + 1);
     }
-    return { entry, section, score };
-  }).filter(item => item.score > 0).sort((a, b) => b.score - a.score || a.entry.id.localeCompare(b.entry.id) || a.section.slug.localeCompare(b.section.slug)).slice(0, limit).map(({ entry, section, score }) => {
+    return { chunk, score };
+  }).filter(item => item.score > 0).sort((a, b) => b.score - a.score || a.chunk.id.localeCompare(b.chunk.id) || a.chunk.section.slug.localeCompare(b.chunk.section.slug)).slice(0, limit).map(({ chunk, score }) => {
+    const { section } = chunk;
     const text = section.markdown.replace(/[#*_`>\[\]()]/g, ' ').replace(/\s+/g, ' ').trim();
     const firstTerm = terms.find(term => tokens(text).includes(term));
     const index = firstTerm ? normalize(text).indexOf(firstTerm) : 0;
     const start = Math.max(0, index - 100);
     const snippet = `${start ? '…' : ''}${text.slice(start, start + 260).trim()}${start + 260 < text.length ? '…' : ''}`;
-    return { id: entry.id, section: section.slug, title: titleOf(entry, section), snippet, score: Number(score.toFixed(3)), source_url: section.sourceUrl };
+    return { type: chunk.type, id: chunk.id, section: section.slug, title: titleOf(chunk.document, section), ...chunk.extra, snippet, score: Number(score.toFixed(3)), source_url: section.sourceUrl };
   });
 }
 
 function callTool(bundle: KnowledgeBundle, name: string, args: any) {
   if (!args || typeof args !== 'object' || Array.isArray(args)) return { error: 'Tool arguments must be an object.' };
-  const allowed = name === 'get_profile' ? [] : name === 'list_entries' ? ['category', 'question'] : name === 'get_entry' ? ['id', 'section', 'question'] : name === 'search' ? ['query', 'category', 'limit', 'question'] : [];
+  const allowed = name === 'get_profile' ? [] : name === 'list_entries' ? ['category', 'question'] : name === 'get_entry' ? ['id', 'section', 'question'] : name === 'get_post' ? ['id', 'section', 'question'] : name === 'search' ? ['query', 'category', 'type', 'limit', 'question'] : [];
   const extra = Object.keys(args).find(key => !allowed.includes(key));
   if (extra) return { error: `Unknown argument ${JSON.stringify(extra)} for ${name}.` };
   if (args.question !== undefined && typeof args.question !== 'string') return { error: 'question must be a string.' };
@@ -140,12 +174,23 @@ function callTool(bundle: KnowledgeBundle, name: string, args: any) {
     if (!section) return { error: `Unknown section ${JSON.stringify(args.section)} for ${entry.id}. Valid sections: ${entry.sections.map(item => item.slug).join(', ') || '(none)'}.` };
     return { ...entryMetadata(entry), section: section.slug, section_title: section.title, markdown: section.markdown, source_url: section.sourceUrl };
   }
+  if (name === 'get_post') {
+    if (typeof args.id !== 'string') return { error: 'id must be a string.' };
+    const post = bundle.blogs.find(item => item.id === args.id);
+    if (!post) return { error: `Unknown post ${JSON.stringify(args.id)}. Valid ids: ${bundle.blogs.map(item => item.id).join(', ') || '(none)'}.` };
+    if (args.section === undefined) return { ...postMetadata(post), markdown: post.markdown };
+    if (typeof args.section !== 'string') return { error: 'section must be a string.' };
+    const section = post.sections.find(item => item.slug === args.section);
+    if (!section) return { error: `Unknown section ${JSON.stringify(args.section)} for ${post.id}. Valid sections: ${post.sections.map(item => item.slug).join(', ') || '(none)'}.` };
+    return { ...postMetadata(post), section: section.slug, section_title: section.title, markdown: section.markdown, source_url: section.sourceUrl };
+  }
   if (name === 'search') {
     if (typeof args.query !== 'string' || !args.query.trim()) return { error: 'query must be a non-empty string.' };
     if (args.category !== undefined && !['work', 'education', 'projects', 'interests'].includes(args.category)) return { error: 'Unknown category. Valid categories: work, education, projects, interests.' };
+    if (args.type !== undefined && !['entry', 'post'].includes(args.type)) return { error: 'Unknown type. Valid types: entry, post.' };
     const limit = args.limit === undefined ? 5 : args.limit;
     if (!Number.isInteger(limit) || limit < 1 || limit > 20) return { error: 'limit must be an integer from 1 to 20.' };
-    return { results: search(bundle, args.query, args.category, limit) };
+    return { results: search(bundle, args.query, args.category, limit, args.type) };
   }
   return { error: `Unknown tool ${name}.` };
 }
@@ -157,7 +202,12 @@ function readResource(bundle: KnowledgeBundle, uri: unknown) {
     const entry = bundle.entries.find(item => item.id === id);
     if (entry) return { contents: [{ uri, mimeType: 'text/markdown', text: `# ${entry.title}\n\n${entry.summary}\n\n${entry.markdown}\n\nSource: ${entry.sourceUrl}` }] };
   }
-  throw new Error(`Unknown resource ${JSON.stringify(uri)}. Use adrihp://profile or adrihp://knowledge/{id}.`);
+  if (typeof uri === 'string' && uri.startsWith('adrihp://posts/')) {
+    const id = uri.slice('adrihp://posts/'.length);
+    const post = bundle.blogs.find(item => item.id === id);
+    if (post) return { contents: [{ uri, mimeType: 'text/markdown', text: `# ${post.title}\n\n${post.summary}\n\n${post.markdown}\n\nSource: ${post.url}` }] };
+  }
+  throw new Error(`Unknown resource ${JSON.stringify(uri)}. Use adrihp://profile, adrihp://knowledge/{id} or adrihp://posts/{id}.`);
 }
 
 function dispatch(bundle: KnowledgeBundle, request: RpcRequest, version: string) {
@@ -168,7 +218,7 @@ function dispatch(bundle: KnowledgeBundle, request: RpcRequest, version: string)
   if (method === 'initialize') {
     const requested = params.protocolVersion;
     if (typeof requested !== 'string') return errorObject(id, -32602, 'initialize requires a protocolVersion string');
-    return result(id, { protocolVersion: VERSIONS.includes(requested) ? requested : VERSION, capabilities: { tools: { listChanged: false }, resources: { subscribe: false, listChanged: false } }, serverInfo: { name: 'adrihp', version: '1.0.0' }, instructions: 'Read-only public information about Adrián Hernández Padrón. Use search/list_entries to locate sources, fetch details with get_entry, cite each source_url, and state when the public knowledge does not cover a question. Searches and questions are logged anonymously (no IP addresses) and deleted after 90 days.' });
+    return result(id, { protocolVersion: VERSIONS.includes(requested) ? requested : VERSION, capabilities: { tools: { listChanged: false }, resources: { subscribe: false, listChanged: false } }, serverInfo: { name: 'adrihp', version: '1.0.0' }, instructions: 'Read-only public information about Adrián Hernández Padrón and the full text of his published blog posts. Use search/list_entries to locate sources, fetch details with get_entry (knowledge entries) or get_post (blog posts), cite each source_url, and state when the public knowledge does not cover a question. Searches and questions are logged anonymously (no IP addresses) and deleted after 90 days.' });
   }
   if (id === undefined) return null;
   if (method === 'ping') return result(id, {});
@@ -182,12 +232,12 @@ function dispatch(bundle: KnowledgeBundle, request: RpcRequest, version: string)
     const output = callTool(bundle, params.name, params.arguments ?? {});
     return result(id, toolResult(output, version, Boolean((output as { error?: unknown }).error)));
   }
-  if (method === 'resources/list') return result(id, { resources: [{ uri: 'adrihp://profile', name: 'Adrián’s public profile', mimeType: 'application/json', description: 'Profile facts and public links.' }, ...bundle.entries.map(entry => ({ uri: `adrihp://knowledge/${entry.id}`, name: entry.title, mimeType: 'text/markdown', description: entry.summary }))] });
+  if (method === 'resources/list') return result(id, { resources: [{ uri: 'adrihp://profile', name: 'Adrián’s public profile', mimeType: 'application/json', description: 'Profile facts and public links.' }, ...bundle.entries.map(entry => ({ uri: `adrihp://knowledge/${entry.id}`, name: entry.title, mimeType: 'text/markdown', description: entry.summary })), ...bundle.blogs.map(post => ({ uri: `adrihp://posts/${post.id}`, name: `Blog post: ${post.title}`, mimeType: 'text/markdown', description: post.summary }))] });
   if (method === 'resources/read') {
     if (typeof params.uri !== 'string') return errorObject(id, -32602, 'resources/read requires a uri');
     try { return result(id, readResource(bundle, params.uri)); } catch (error) { return errorObject(id, -32602, (error as Error).message); }
   }
-  if (method === 'resources/templates/list') return result(id, { resourceTemplates: [{ uriTemplate: 'adrihp://knowledge/{id}', name: 'Knowledge entry', mimeType: 'text/markdown', description: 'A published knowledge entry.' }] });
+  if (method === 'resources/templates/list') return result(id, { resourceTemplates: [{ uriTemplate: 'adrihp://knowledge/{id}', name: 'Knowledge entry', mimeType: 'text/markdown', description: 'A published knowledge entry.' }, { uriTemplate: 'adrihp://posts/{id}', name: 'Blog post', mimeType: 'text/markdown', description: 'The full text of a published blog post.' }] });
   return errorObject(id, -32601, `Method not found: ${method}`);
 }
 
@@ -250,7 +300,7 @@ function eventFor(rpcRequest: RpcRequest, output: any, request: Request, version
   }
   const initialize = method === 'initialize';
   const rawInfo = initialize ? params.clientInfo : undefined;
-  const resourceId = method === 'resources/read' && typeof params.uri === 'string' && params.uri.startsWith('adrihp://knowledge/') ? params.uri.slice('adrihp://knowledge/'.length) : null;
+  const resourceId = method === 'resources/read' && typeof params.uri === 'string' ? params.uri.match(/^adrihp:\/\/(?:knowledge|posts)\/(.+)$/)?.[1] ?? null : null;
   return {
     timestamp: Date.now(), day: new Date().toISOString().slice(0, 10),
     clientName: typeof rawInfo?.name === 'string' ? rawInfo.name : null,
