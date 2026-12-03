@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { buildArticlePrompt, buildAskLinks, buildAskPrompt, buildAskUrl, initializeArticlePrompt, postMarkdownUrl } from './article-prompt';
+import { buildArticlePrompt, buildAskLinks, buildAskPrompt, buildAskUrl, buildProfileAskLinks, buildProfileAskPrompt, initializeArticlePrompt, initializeProfilePrompt, postMarkdownUrl } from './article-prompt';
 
 const article = {
   title: 'Context selection with JEV',
@@ -120,6 +120,9 @@ describe('profile ask links', () => {
     expect(PROFILE_SOURCE_URL).toBe('https://adrihp.dev/llms-full.txt');
     const prompt = buildProfileAskPrompt();
     expect(prompt).toContain(PROFILE_SOURCE_URL);
+    expect(prompt).toContain('using only that text');
+    expect(prompt).toContain('Reply in the language I use with you.');
+    expect(buildProfileAskPrompt(PROFILE_SOURCE_URL, 'es-ES')).toContain('Reply in my browser language (es-ES)');
     const links = buildProfileAskLinks();
     expect(links.map(({ service }) => service)).toEqual(['chatgpt', 'claude']);
     expect(links[0].href.startsWith('https://chatgpt.com/?q=')).toBe(true);
@@ -128,5 +131,50 @@ describe('profile ask links', () => {
       expect(decodeURIComponent(href.split('?q=')[1])).toBe(prompt);
       expect(href.length).toBeLessThan(2000);
     }
+  });
+});
+
+describe('contact page prompt', () => {
+  function mountProfile() {
+    const [chatgpt, claude] = buildProfileAskLinks();
+    document.body.innerHTML = `<section data-profile-prompt><a data-ask-service="chatgpt" href="${chatgpt.href}">Ask ChatGPT</a><a data-ask-service="claude" href="${claude.href}">Ask Claude</a><button data-copy-prompt hidden>Copy prompt</button><p data-prompt-status role="status"></p><details><summary>View the prompt</summary><textarea readonly></textarea></details></section>`;
+    const text = document.querySelector('textarea')!;
+    text.defaultValue = buildProfileAskPrompt();
+    initializeProfilePrompt();
+    return { text, button: document.querySelector('button')!, status: document.querySelector<HTMLElement>('[role="status"]')!, details: document.querySelector('details')! };
+  }
+
+  it('shows the copy button and copies the same prompt the ask links use', async () => {
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    vi.spyOn(navigator, 'clipboard', 'get').mockReturnValue({ writeText } as unknown as Clipboard);
+    vi.spyOn(navigator, 'language', 'get').mockReturnValue('en-GB');
+    const { button, status } = mountProfile();
+    expect(button.hidden).toBe(false);
+    button.click();
+    await vi.waitFor(() => expect(status.textContent).toBe('Prompt copied. Paste it into your AI chat.'));
+    expect(writeText).toHaveBeenCalledWith(buildProfileAskPrompt());
+  });
+
+  it('localizes links and the copied prompt to a non-English browser language', async () => {
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    vi.spyOn(navigator, 'clipboard', 'get').mockReturnValue({ writeText } as unknown as Clipboard);
+    vi.spyOn(navigator, 'language', 'get').mockReturnValue('es-ES');
+    const { button, text } = mountProfile();
+    const localized = buildProfileAskPrompt(undefined, 'es-ES');
+    const anchors = [...document.querySelectorAll<HTMLAnchorElement>('[data-ask-service]')];
+    expect(anchors.map(anchor => new URL(anchor.href).searchParams.get('q'))).toEqual([localized, localized]);
+    expect(text.value).toBe(localized);
+    button.click();
+    await vi.waitFor(() => expect(writeText).toHaveBeenCalledWith(localized));
+  });
+
+  it('reveals and selects the prompt when the clipboard is unavailable', async () => {
+    vi.spyOn(navigator, 'clipboard', 'get').mockReturnValue(undefined as unknown as Clipboard);
+    const { button, text, status, details } = mountProfile();
+    button.click();
+    await vi.waitFor(() => expect(details.open).toBe(true));
+    expect(status.textContent).toContain('Copy the selected text');
+    expect(document.activeElement).toBe(text);
+    expect(text.selectionEnd).toBe(text.value.length);
   });
 });

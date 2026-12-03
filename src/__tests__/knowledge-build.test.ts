@@ -6,7 +6,6 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildKnowledge, headingSlug } from '../../scripts/build-knowledge.mjs';
 import { postMarkdownUrl } from '../lib/article-prompt';
-import { createMcpHandler, type KnowledgeBundle } from '../mcp/handler';
 
 const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const fixtureSource = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fixtures/knowledge');
@@ -18,8 +17,7 @@ async function setup() {
   const source = path.join(root, 'knowledge');
   await cp(fixtureSource, source, { recursive: true });
   const publicDir = path.join(root, 'public');
-  const bundlePath = path.join(root, '.generated/knowledge.json');
-  return { root, source, publicDir, bundlePath, build: (includeDrafts = false) => buildKnowledge({ rootPath: repo, sourceDir: source, publicDir, bundlePath, includeDrafts }) };
+  return { root, source, publicDir, build: (includeDrafts = false) => buildKnowledge({ rootPath: repo, sourceDir: source, publicDir, includeDrafts }) };
 }
 
 afterEach(async () => { await Promise.all(tempRoots.splice(0).map(root => rm(root, { recursive: true, force: true }))); });
@@ -35,9 +33,56 @@ describe('knowledge build contract', () => {
     expect((await readFile(path.join(paths.publicDir, 'llms.txt'), 'utf8'))).toContain('https://adrihp.dev/knowledge/example-role.md');
     const full = await readFile(path.join(paths.publicDir, 'llms-full.txt'), 'utf8');
     expect(full).not.toContain('Draft project');
-    expect(full).not.toContain('adrianhdezp10@gmail.com');
     expect(bundle.profile.categories.find(item => item.category === 'work')?.count).toBe(1);
     expect(bundle.blogs.length).toBeGreaterThan(0);
+  });
+
+  it('opens llms-full.txt with an introduction for assistants and agents built from cv.json', async () => {
+    const paths = await setup();
+    const cv = JSON.parse(await readFile(path.join(repo, 'src/data/cv.json'), 'utf8'));
+    const current = cv.experience.find((item: { end: string | null }) => item.end == null);
+    await paths.build();
+    const full = await readFile(path.join(paths.publicDir, 'llms-full.txt'), 'utf8');
+    const intro = full.slice(0, full.indexOf('## Profile'));
+    expect(full.startsWith(`# ${cv.name}\n\n> ${cv.summary}\n\n`)).toBe(true);
+    expect(intro).toContain(`${cv.name} is a ${current.role} at ${current.company}, based in ${cv.location}.`);
+    expect(intro).toContain('## About this file');
+    expect(intro).toContain('## How to answer');
+    expect(intro).toMatch(/Answer only from this file/);
+    expect(intro).toMatch(/Cite the Source URL/);
+    expect(intro).toMatch(/If something is not covered, say so/);
+    expect(intro).toMatch(/Do not invent or round figures/);
+    expect(intro).toMatch(/Reply in the language of the person/);
+    // The fixtures have no looking-for entry: the recruiter section keeps only location and contact.
+    const recruiters = intro.slice(intro.indexOf('## For recruiters and hiring agents'));
+    expect(recruiters).toContain(`Based in: ${cv.location}`);
+    expect(recruiters).toContain(`Contact: Email ${cv.email}`);
+    expect(recruiters).not.toContain('looking for');
+    // The CV work history comes from cv.json.
+    for (const job of cv.experience) expect(full).toContain(`#### ${job.role} — ${job.company}`);
+    const llms = await readFile(path.join(paths.publicDir, 'llms.txt'), 'utf8');
+    expect(llms).toContain(`${cv.name} is a ${current.role} at ${current.company}`);
+    expect(llms).toContain('[llms-full.txt](https://adrihp.dev/llms-full.txt)');
+    expect(llms).not.toContain('Looking for:');
+    for (const text of [full, llms]) {
+      expect(text).toContain(`Email ${cv.email}`);
+      expect(text).toContain(`LinkedIn https://linkedin.com/in/${cv.linkedin}`);
+      expect(text).not.toMatch(/phone|tel:|\+\d{2}[\s\d]{8,}/i);
+    }
+  });
+
+  it('adds what he is looking for from the published looking-for entry', async () => {
+    const paths = await setup();
+    await mkdir(path.join(paths.source, 'interests'), { recursive: true });
+    await writeFile(path.join(paths.source, 'interests/looking-for.md'), '---\ntitle: "What I am looking for"\ncategory: interests\nsummary: "Product engineering roles at test-only startups, remote or relocation."\nupdated: "2026-12-01"\n---\n\n## Role\n\nDetails.\n');
+    await paths.build();
+    const full = await readFile(path.join(paths.publicDir, 'llms-full.txt'), 'utf8');
+    const recruiters = full.slice(full.indexOf('## For recruiters and hiring agents'), full.indexOf('## Profile'));
+    expect(recruiters).toContain('What he is looking for: Product engineering roles at test-only startups, remote or relocation.');
+    expect(recruiters).toContain('Details: https://adrihp.dev/knowledge/looking-for.md');
+    expect(recruiters).toContain('Contact: Email ');
+    const llms = await readFile(path.join(paths.publicDir, 'llms.txt'), 'utf8');
+    expect(llms).toContain('Looking for: Product engineering roles at test-only startups, remote or relocation. ([details](https://adrihp.dev/knowledge/looking-for.md))');
   });
 
   it('includes every post in posts/published.json with full text, sections and a public Markdown copy', async () => {
@@ -67,21 +112,6 @@ describe('knowledge build contract', () => {
     }
   });
 
-  it('serves the generated posts through MCP search and get_post', async () => {
-    const paths = await setup();
-    const bundle = await paths.build() as KnowledgeBundle;
-    const handler = createMcpHandler(bundle);
-    const call = async (name: string, args: object) => (await (await handler(new Request('https://adrihp.dev/mcp', { method: 'POST', headers: { 'Content-Type': 'application/json', 'MCP-Protocol-Version': '2025-11-25' }, body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name, arguments: args } }) }))).json()).result.structuredContent;
-    for (const post of bundle.blogs) {
-      const read = await call('get_post', { id: post.id });
-      expect(read.markdown).toBe(post.markdown);
-      const last = post.sections.at(-1)!;
-      expect((await call('get_post', { id: post.id, section: last.slug })).source_url).toBe(last.sourceUrl);
-      const results = (await call('search', { query: post.title, type: 'post', limit: 20 })).results;
-      expect(results.some((item: { id: string; type: string }) => item.id === post.id && item.type === 'post')).toBe(true);
-    }
-  });
-
   it('drives posts from published.json only and keeps section ids aligned with page anchors', async () => {
     const paths = await setup();
     const root = path.join(paths.root, 'site');
@@ -96,7 +126,7 @@ describe('knowledge build contract', () => {
     await write('unlisted-post', '# Unlisted\n\nPrivate draft text.\n');
     await writeFile(path.join(root, 'posts/published.json'), JSON.stringify([{ folder: 'third-post', published_at: '2027-01-01', tags: ['agents'] }]));
     const publicDir = path.join(root, 'public');
-    const bundle = await buildKnowledge({ rootPath: root, sourceDir: paths.source, publicDir, bundlePath: path.join(root, '.generated/knowledge.json'), includeDrafts: false });
+    const bundle = await buildKnowledge({ rootPath: root, sourceDir: paths.source, publicDir, includeDrafts: false });
     expect(bundle.blogs.map(post => post.id)).toEqual(['third-post']);
     const [post] = bundle.blogs;
     expect(post.author).toBe('Adrián Hernández Padrón');

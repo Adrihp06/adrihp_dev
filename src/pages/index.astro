@@ -1,5 +1,8 @@
 ---
 import BaseLayout from '../layouts/PortfolioLayout.astro';
 import home from '../components/portfolio/home.html?raw';
+import { loadCV } from '../utils/cv';
+import { buildPersonStructuredData } from '../lib/structured-data';
+const person = buildPersonStructuredData(loadCV(), Astro.site!.href);
 ---
-<BaseLayout publishedTime="2026-09-28T16:43:54Z" imageAlt="Adrián Hernández Padrón — AI/ML Engineer & Data Scientist, with the three planets and orbits from the portfolio"><Fragment set:html={home}/></BaseLayout>
+<BaseLayout publishedTime="2026-09-28T16:43:54Z" imageAlt="Adrián Hernández Padrón — AI/ML Engineer & Data Scientist, with the three planets and orbits from the portfolio"><script slot="head" is:inline type="application/ld+json" set:html={JSON.stringify(person).replaceAll('<', '\\u003c')}/><Fragment set:html={home}/></BaseLayout>

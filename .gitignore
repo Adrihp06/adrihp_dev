@@ -1,6 +1,5 @@
 node_modules/
 dist/
-.generated/
 public/llms.txt
 public/llms-full.txt
 public/knowledge/

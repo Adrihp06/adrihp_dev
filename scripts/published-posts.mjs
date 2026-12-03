@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
-// Shared by sync-posts (site pages) and build-knowledge (MCP bundle, llms files and public Markdown),
+// Shared by sync-posts (site pages) and build-knowledge (llms files and public Markdown),
 // so every published post is read and transformed in exactly one way. posts/published.json is the
 // only source of publication: nothing here is specific to an individual post.
 export const SITE_URL = 'https://adrihp.dev';
@@ -42,5 +42,5 @@ export async function readPublishedPosts(rootPath, { optional = false } = {}) {
   return posts;
 }
 
-// Outside the site (MCP, llms files, public Markdown) relative asset links would break.
+// Outside the site (llms files, public Markdown) relative asset links would break.
 export const absoluteAssetLinks = markdown => markdown.replace(/\]\(\/posts\//g, `](${SITE_URL}/posts/`);

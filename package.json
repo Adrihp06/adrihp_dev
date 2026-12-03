@@ -15,8 +15,7 @@
     "predev": "npm run sync:posts && npm run build:knowledge",
     "prebuild": "npm run sync:posts && npm run build:knowledge",
     "pretest": "npm run build:knowledge",
-    "build:knowledge": "node scripts/build-knowledge.mjs",
-    "mcp:stats": "node scripts/mcp-stats.mjs"
+    "build:knowledge": "node scripts/build-knowledge.mjs"
   },
   "repository": {
     "type": "git",

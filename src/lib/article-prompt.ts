@@ -40,10 +40,14 @@ const askEndpoints: Record<AskService, string> = {
   claude: 'https://claude.ai/new',
 };
 
-export function buildAskPrompt(title: string, markdownUrl: string, language?: string): string {
-  const reply = language && !/^en\b/i.test(language)
+function replyInstruction(language?: string): string {
+  return language && !/^en\b/i.test(language)
     ? `Reply in my browser language (${language}) unless I write to you in another language.`
     : 'Reply in the language I use with you.';
+}
+
+export function buildAskPrompt(title: string, markdownUrl: string, language?: string): string {
+  const reply = replyInstruction(language);
   return `Read the article "${title}" at ${markdownUrl} and help me understand it. Summarize its main ideas, explain the technical terms and give me a concrete example. Base your answers on the article, say when it does not cover something, and invite my follow-up questions. ${reply}`;
 }
 
@@ -60,19 +64,26 @@ export function buildAskLinks(title: string, markdownUrl: string, language?: str
   ];
 }
 
-// Profile-wide questions without any setup: the assistant reads llms-full.txt (knowledge base and blog posts).
+// Profile-wide questions without any setup: the assistant reads llms-full.txt (CV, knowledge base and blog posts).
 export const PROFILE_SOURCE_URL = `${SITE_URL}/llms-full.txt`;
 
-export function buildProfileAskPrompt(sourceUrl = PROFILE_SOURCE_URL): string {
-  return `Read ${sourceUrl}. It is the public profile, knowledge base and blog posts of Adrián Hernández Padrón. Answer my questions about his experience, projects and articles using only that text, cite the links it contains, and say when something is not covered. Reply in the language I use with you. Start by asking me what I would like to know.`;
+export function buildProfileAskPrompt(sourceUrl = PROFILE_SOURCE_URL, language?: string): string {
+  return `Read ${sourceUrl}. It is the public profile of Adrián Hernández Padrón: his work history, projects, what he is looking for and his blog posts. Answer my questions about him using only that text, cite the links it contains, and say when something is not covered. ${replyInstruction(language)} Start by asking me what I would like to know.`;
 }
 
-export function buildProfileAskLinks(sourceUrl = PROFILE_SOURCE_URL): { service: AskService; label: string; href: string }[] {
-  const prompt = buildProfileAskPrompt(sourceUrl);
+export function buildProfileAskLinks(sourceUrl = PROFILE_SOURCE_URL, language?: string): { service: AskService; label: string; href: string }[] {
+  const prompt = buildProfileAskPrompt(sourceUrl, language);
   return [
     { service: 'chatgpt', label: 'ChatGPT', href: buildAskUrl('chatgpt', prompt) },
     { service: 'claude', label: 'Claude', href: buildAskUrl('claude', prompt) },
   ];
+}
+
+function setAskLinks(root: HTMLElement, links: { service: AskService; href: string }[]): void {
+  root.querySelectorAll<HTMLAnchorElement>('[data-ask-service]').forEach((anchor) => {
+    const link = links.find(({ service }) => service === anchor.dataset.askService);
+    if (link) anchor.href = link.href;
+  });
 }
 
 // The links work without JavaScript; with it, they also carry the reader's browser language.
@@ -80,40 +91,71 @@ function localizeAskLinks(root: HTMLElement): void {
   const { askTitle, askMarkdownUrl } = root.dataset;
   const language = navigator.language;
   if (!askTitle || !askMarkdownUrl || !language) return;
-  const links = buildAskLinks(askTitle, askMarkdownUrl, language);
-  root.querySelectorAll<HTMLAnchorElement>('[data-ask-service]').forEach((anchor) => {
-    const link = links.find(({ service }) => service === anchor.dataset.askService);
-    if (link) anchor.href = link.href;
+  setAskLinks(root, buildAskLinks(askTitle, askMarkdownUrl, language));
+}
+
+interface CopyPrompt {
+  root: HTMLElement;
+  messages: { copied: string; manual: string };
+  prepare?: (text: HTMLTextAreaElement) => void;
+}
+
+// Shared "Copy prompt" behaviour: the button appears only with JavaScript, and when the clipboard is
+// unavailable the prompt is revealed and selected so it can be copied by hand.
+function attachCopyPrompt({ root, messages, prepare }: CopyPrompt): void {
+  const button = root.querySelector<HTMLButtonElement>('[data-copy-prompt]');
+  const text = root.querySelector<HTMLTextAreaElement>('textarea');
+  const details = root.querySelector('details');
+  const status = root.querySelector<HTMLElement>('[data-prompt-status]');
+  if (!button || !text || !details || !status) return;
+
+  prepare?.(text);
+  root.dataset.promptReady = '';
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    button.disabled = true;
+    button.setAttribute('aria-busy', 'true');
+    try {
+      await navigator.clipboard.writeText(text.value);
+      status.textContent = messages.copied;
+    } catch {
+      details.open = true;
+      text.focus();
+      text.select();
+      status.textContent = messages.manual;
+    } finally {
+      button.disabled = false;
+      button.setAttribute('aria-busy', 'false');
+    }
   });
 }
 
 export function initializeArticlePrompt(): void {
   document.querySelectorAll<HTMLElement>('[data-article-prompt]').forEach((root) => {
     localizeAskLinks(root);
-    const button = root.querySelector<HTMLButtonElement>('[data-copy-prompt]');
-    const text = root.querySelector<HTMLTextAreaElement>('textarea');
-    const details = root.querySelector('details');
-    const status = root.querySelector<HTMLElement>('[data-prompt-status]');
-    if (!button || !text || !details || !status) return;
+    attachCopyPrompt({
+      root,
+      messages: {
+        copied: 'Prompt and article copied. Paste them into your AI chat.',
+        manual: 'Automatic copying is unavailable. Copy the selected text, then paste it into your AI chat.',
+      },
+      prepare: (text) => { text.value += `\n\nOriginal article: ${window.location.origin}${window.location.pathname}`; },
+    });
+  });
+}
 
-    text.value += `\n\nOriginal article: ${window.location.origin}${window.location.pathname}`;
-    root.dataset.promptReady = '';
-    button.hidden = false;
-    button.addEventListener('click', async () => {
-      button.disabled = true;
-      button.setAttribute('aria-busy', 'true');
-      try {
-        await navigator.clipboard.writeText(text.value);
-        status.textContent = 'Prompt and article copied. Paste them into your AI chat.';
-      } catch {
-        details.open = true;
-        text.focus();
-        text.select();
-        status.textContent = 'Automatic copying is unavailable. Copy the selected text, then paste it into your AI chat.';
-      } finally {
-        button.disabled = false;
-        button.setAttribute('aria-busy', 'false');
-      }
+export function initializeProfilePrompt(): void {
+  document.querySelectorAll<HTMLElement>('[data-profile-prompt]').forEach((root) => {
+    const language = navigator.language;
+    const localized = language && !/^en\b/i.test(language);
+    if (localized) setAskLinks(root, buildProfileAskLinks(PROFILE_SOURCE_URL, language));
+    attachCopyPrompt({
+      root,
+      messages: {
+        copied: 'Prompt copied. Paste it into your AI chat.',
+        manual: 'Automatic copying is unavailable. Copy the selected text, then paste it into your AI chat.',
+      },
+      prepare: localized ? (text) => { text.value = buildProfileAskPrompt(PROFILE_SOURCE_URL, language); } : undefined,
     });
   });
 }

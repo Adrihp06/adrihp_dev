@@ -1,7 +1,7 @@
 # Knowledge base
 
-Source of truth for the agent-facing knowledge served at `https://adrihp.dev/mcp`
-and in `/llms.txt`. Content is public: never include private contact details
+Source of truth for the agent-facing knowledge published in `/llms.txt`,
+`/llms-full.txt` and `/knowledge/<id>.md`. Content is public: never include private contact details
 (phone), salaries, client-confidential data, internal system names or anything
 not already safe to say publicly.
 
@@ -42,8 +42,9 @@ updated: "2026-11-15"          # required, YYYY-MM-DD
 
 ## Body
 
-Plain Markdown. Every `## Heading` starts a **section**; agents can request a
-single section by its slug (`## Route optimization` → `route-optimization`).
+Plain Markdown. Every `## Heading` starts a **section** with a stable slug
+(`## Route optimization` → `route-optimization`), used as the anchor in its
+source URL.
 Text before the first `##` is the entry introduction. Use `###` inside a section
 freely.
 
@@ -69,8 +70,11 @@ This repository is public, so unreviewed entries must not be committed.
 
 - Entries pending review live in `knowledge/_drafts/<category>/<id>.md`, which is
   gitignored. They never reach GitHub or the Cloudflare build.
-- Preview them locally with `KNOWLEDGE_INCLUDE_DRAFTS=1 npm run dev` (or
-  `npm run build` followed by `npx wrangler pages dev dist` to test `/mcp`).
+- Preview them locally with `KNOWLEDGE_INCLUDE_DRAFTS=1 npm run dev`.
 - To publish: resolve every `TODO(Adrián)`, set `draft: false` and move the file
   to `knowledge/<category>/`. The build fails if a published entry still contains
   a `TODO(` comment.
+
+The entry with id `looking-for` (in `interests/`) is special: its summary is
+quoted in the introduction of `llms.txt` and `llms-full.txt` as what Adrián is
+looking for, so keep it current and self-contained.
