@@ -113,3 +113,20 @@ describe('Article prompt', () => {
     expect(button.disabled).toBe(false);
   });
 });
+
+describe('profile ask links', () => {
+  it('point ChatGPT and Claude at llms-full.txt without any setup', async () => {
+    const { buildProfileAskLinks, buildProfileAskPrompt, PROFILE_SOURCE_URL } = await import('./article-prompt');
+    expect(PROFILE_SOURCE_URL).toBe('https://adrihp.dev/llms-full.txt');
+    const prompt = buildProfileAskPrompt();
+    expect(prompt).toContain(PROFILE_SOURCE_URL);
+    const links = buildProfileAskLinks();
+    expect(links.map(({ service }) => service)).toEqual(['chatgpt', 'claude']);
+    expect(links[0].href.startsWith('https://chatgpt.com/?q=')).toBe(true);
+    expect(links[1].href.startsWith('https://claude.ai/new?q=')).toBe(true);
+    for (const { href } of links) {
+      expect(decodeURIComponent(href.split('?q=')[1])).toBe(prompt);
+      expect(href.length).toBeLessThan(2000);
+    }
+  });
+});

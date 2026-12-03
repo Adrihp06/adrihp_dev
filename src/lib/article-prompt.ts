@@ -60,6 +60,21 @@ export function buildAskLinks(title: string, markdownUrl: string, language?: str
   ];
 }
 
+// Profile-wide questions without any setup: the assistant reads llms-full.txt (knowledge base and blog posts).
+export const PROFILE_SOURCE_URL = `${SITE_URL}/llms-full.txt`;
+
+export function buildProfileAskPrompt(sourceUrl = PROFILE_SOURCE_URL): string {
+  return `Read ${sourceUrl}. It is the public profile, knowledge base and blog posts of Adrián Hernández Padrón. Answer my questions about his experience, projects and articles using only that text, cite the links it contains, and say when something is not covered. Reply in the language I use with you. Start by asking me what I would like to know.`;
+}
+
+export function buildProfileAskLinks(sourceUrl = PROFILE_SOURCE_URL): { service: AskService; label: string; href: string }[] {
+  const prompt = buildProfileAskPrompt(sourceUrl);
+  return [
+    { service: 'chatgpt', label: 'ChatGPT', href: buildAskUrl('chatgpt', prompt) },
+    { service: 'claude', label: 'Claude', href: buildAskUrl('claude', prompt) },
+  ];
+}
+
 // The links work without JavaScript; with it, they also carry the reader's browser language.
 function localizeAskLinks(root: HTMLElement): void {
   const { askTitle, askMarkdownUrl } = root.dataset;

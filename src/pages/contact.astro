@@ -2,10 +2,14 @@
 import BaseLayout from '../layouts/PortfolioLayout.astro';
 import contact from '../components/portfolio/contact.html?raw';
 import { loadCV } from '../utils/cv';
+import { buildProfileAskLinks } from '../lib/article-prompt';
 const cv=loadCV();
+// Ask links: plain prefilled links to ChatGPT and Claude, no connector needed.
+const askHref=Object.fromEntries(buildProfileAskLinks().map(({service,href})=>[service,href]));
+const page=contact.replace('__ASK_CHATGPT_URL__',askHref.chatgpt).replace('__ASK_CLAUDE_URL__',askHref.claude);
 // Download CV: /adrian-cv.pdf is served locally with the download attribute.
 ---
-<BaseLayout title={`Contact · ${cv.name}`}><Fragment set:html={contact}/></BaseLayout>
+<BaseLayout title={`Contact · ${cv.name}`}><Fragment set:html={page}/></BaseLayout>
 <script>
   import { initializeAgentConfigCopy } from '../lib/agent-config-copy';
   initializeAgentConfigCopy();
