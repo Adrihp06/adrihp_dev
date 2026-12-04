@@ -31,6 +31,7 @@
   "homepage": "https://github.com/Adrihp06/adrihp_dev#readme",
   "devDependencies": {
     "@astrojs/check": "^0.9.6",
+    "@astrojs/sitemap": "^3.7.6",
     "@cloudflare/workers-types": "^5.20260929.1",
     "@vitest/ui": "^4.0.18",
     "astro": "^5.17.1",

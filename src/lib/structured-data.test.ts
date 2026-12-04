@@ -35,5 +35,6 @@ describe('Person structured data', () => {
     expect(robots).toMatch(/^User-agent: \*$/m);
     expect(robots).toMatch(/^Allow: \/$/m);
     expect(robots).toContain('https://adrihp.dev/llms.txt');
+    expect(robots).toMatch(/^Sitemap: https:\/\/adrihp\.dev\/sitemap-index\.xml$/m);
   });
 });
