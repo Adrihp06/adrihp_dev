@@ -1,5 +1,5 @@
 ---
-title: "Why the harness matters"
+title: "Why the harness matters: Opus 5.5 Orchestrating Local AI"
 pubDate: 2026-12-03
 description: "Part 2 of 3. The same local model does far better when a frontier model plans the work and a small harness keeps each step on track."
 tags: ["agents","local-ai","evaluation"]

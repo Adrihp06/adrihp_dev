@@ -1,9 +1,9 @@
 {
-  "title": "Why the harness matters",
+  "title": "Why the harness matters: Opus 5.5 Orchestrating Local AI",
   "title_es": "Por qué importa el harness: Opus orquestando un worker local con pi-lite, y MCP frente a un CLI en Rust",
   "subtitle": "Part 2 of 3. The same local model does far better when a frontier model plans the work and a small harness keeps each step on track.",
   "subtitle_es": "El mismo modelo local salta del 81,7 % al 100 % de tests ocultos cuando Opus planifica y pi-lite acota cada paso; quitar MCP del cliente recorta otro 12,6 % de coste.",
-  "seo_title": "Why the harness matters",
+  "seo_title": "Why the harness matters: Opus 5.5 Orchestrating Local AI",
   "seo_description": "Part 2 of 3. The same local model does far better when a frontier model plans the work and a small harness keeps each step on track.",
   "suggested_topics": [
     "AI Agents",

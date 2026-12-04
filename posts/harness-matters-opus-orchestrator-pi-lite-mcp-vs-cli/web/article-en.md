@@ -1,4 +1,4 @@
-# Why the harness matters
+# Why the harness matters: Opus 5.5 Orchestrating Local AI
 
 ## Abstract
 
