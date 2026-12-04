@@ -1,6 +1,4 @@
-# Three Real Benchmarks and the Economic Verdict: Does a Local RTX 4080 Pay Off Against Cheap Open-Weight APIs?
-
-*Outside our own repo the hybrid setup cuts cost sharply but loses accuracy on long tasks, and at today's hardware prices a cheap API still comes out ahead.*
+# Does local AI pay off?
 
 ## Abstract
 

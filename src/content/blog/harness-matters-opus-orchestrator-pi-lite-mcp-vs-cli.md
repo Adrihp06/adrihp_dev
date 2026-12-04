@@ -1,15 +1,13 @@
 ---
-title: "Why the Harness Matters: Opus Orchestrating a Local Worker with pi-lite, and MCP vs. a Rust CLI"
+title: "Why the harness matters"
 pubDate: 2026-12-03
-description: "Controlled ablation of Inkling 2 Mini solo vs. orchestrated by Opus 5.5 in homelab-llm across nine production issues, plus MCP vs. a 395 KB Rust CLI in Bash-only mode."
+description: "Part 2 of 3. The same local model does far better when a frontier model plans the work and a small harness keeps each step on track."
 tags: ["agents","local-ai","evaluation"]
 draft: false
 language: "en"
 author: "Adrián Hernández Padrón"
 cover: "/posts/harness-matters-opus-orchestrator-pi-lite-mcp-vs-cli/images/figure-03-mcp-vs-cli-opus-en.png"
 ---
-
-*The exact same local model jumps from 81.7% to 100% on hidden evaluation tests when Opus plans and pi-lite bounds each step; dropping MCP from the client trims another 12.6% off cost.*
 
 ## Abstract
 

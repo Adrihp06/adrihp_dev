@@ -1,6 +1,4 @@
-# Why the Harness Matters: Opus Orchestrating a Local Worker with `pi-lite`, and MCP vs. a Rust CLI
-
-*The exact same local model jumps from 81.7% to 100% on hidden evaluation tests when Opus plans and pi-lite bounds each step; dropping MCP from the client trims another 12.6% off cost.*
+# Why the harness matters
 
 ## Abstract
 

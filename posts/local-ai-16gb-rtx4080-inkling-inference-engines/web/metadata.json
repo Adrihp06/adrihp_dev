@@ -1,10 +1,10 @@
 {
-  "title": "Real Local AI on 16 GiB: Consumer Hardware, Inkling 2 Mini, and the Inference Engine Battle",
+  "title": "Local AI on a 16 GB GPU",
   "title_es": "IA local real en 16 GiB: hardware de consumo, Inkling 2 Mini y la guerra de motores de inferencia",
-  "subtitle": "From 33 to 124 tokens per second on an RTX 4080: how much came from the engine, how much from quantization, and why not a single megabyte can spill out of VRAM.",
+  "subtitle": "Part 1 of 3. How fast a coding model can run on a consumer graphics card, and what made the difference.",
   "subtitle_es": "De 33 a 124 tokens por segundo en una RTX 4080: cuánto vino del motor, cuánto de la cuantización y por qué ni un solo megabyte puede salirse de la VRAM.",
-  "seo_title": "Real Local AI on 16 GiB: RTX 4080, Inkling 2 Mini, and Inference Engines",
-  "seo_description": "Measured benchmarks of llama.cpp, Strata, maya-ik2, Tintero, and InklingEngine on a 16 GiB RTX 4080, plus LoRA attention merging, parallelism, and the 64K CPU-offload trap.",
+  "seo_title": "Local AI on a 16 GB GPU",
+  "seo_description": "Part 1 of 3. How fast a coding model can run on a consumer graphics card, and what made the difference.",
   "suggested_topics": [
     "Local AI",
     "LLM Inference",
@@ -13,7 +13,10 @@
     "AI Engineering"
   ],
   "language": "en",
-  "languages_available": ["en", "es"],
+  "languages_available": [
+    "en",
+    "es"
+  ],
   "series": {
     "name": "Local Hybrid AI on Consumer Hardware",
     "part": 1,

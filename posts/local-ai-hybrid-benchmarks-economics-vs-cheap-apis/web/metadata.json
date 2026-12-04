@@ -1,10 +1,10 @@
 {
-  "title": "Three Real Benchmarks and the Economic Verdict: Does a Local RTX 4080 Pay Off Against Cheap Open-Weight APIs?",
+  "title": "Does local AI pay off?",
   "title_es": "Tres benchmarks reales y el veredicto económico: ¿compensa una RTX 4080 local frente a APIs baratas de pesos abiertos?",
-  "subtitle": "Outside our own repo the hybrid setup cuts cost sharply but loses accuracy on long tasks, and at today's hardware prices a cheap API still comes out ahead.",
+  "subtitle": "Part 3 of 3. Public benchmarks, real costs, and how a home setup compares with cheap cloud APIs.",
   "subtitle_es": "Fuera de nuestro repo el sistema híbrido ahorra mucho coste pero pierde precisión en tareas largas, y a los precios actuales de hardware una API barata sigue ganando.",
-  "seo_title": "Hybrid Local AI Benchmarks (SWE-bench Pro V2, Terminal-Bench v4.1, Travel Ruter) and Economics",
-  "seo_description": "Audited evaluation of homelab-llm on SWE-bench Pro V2, Terminal-Bench v4.1.0, and Travel Ruter, plus whole-system electricity and €2,500 rig economics vs. DeepSeek, OpenCode Go, and NanoGPT.",
+  "seo_title": "Does local AI pay off?",
+  "seo_description": "Part 3 of 3. Public benchmarks, real costs, and how a home setup compares with cheap cloud APIs.",
   "suggested_topics": [
     "AI Benchmarks",
     "SWE-bench",
@@ -13,7 +13,10 @@
     "LLM Economics"
   ],
   "language": "en",
-  "languages_available": ["en", "es"],
+  "languages_available": [
+    "en",
+    "es"
+  ],
   "series": {
     "name": "Local Hybrid AI on Consumer Hardware",
     "part": 3,
