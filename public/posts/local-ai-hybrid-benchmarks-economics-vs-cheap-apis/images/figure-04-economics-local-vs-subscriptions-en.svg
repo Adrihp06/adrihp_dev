@@ -1,0 +1,623 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="907.2pt" height="532.8pt" viewBox="0 0 907.2 532.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T11:28:28.312810</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 532.8 
+L 907.2 532.8 
+L 907.2 0 
+L 0 0 
+z
+" style="fill: #faf8f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.752 27.7056 
+L 875.448 27.7056 
+L 875.448 25.308 
+L 31.752 25.308 
+z
+" clip-path="url(#pefc96ee8a2)" style="fill: #1c1917"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 31.752 107.3592 
+L 41.7312 107.3592 
+L 41.7312 100.4328 
+L 31.752 100.4328 
+z
+" clip-path="url(#pefc96ee8a2)" style="fill: #1f5b48"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 242.58528 107.3592 
+L 252.56448 107.3592 
+L 252.56448 100.4328 
+L 242.58528 100.4328 
+z
+" clip-path="url(#pefc96ee8a2)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 483.90048 107.3592 
+L 493.87968 107.3592 
+L 493.87968 100.4328 
+L 483.90048 100.4328 
+z
+" clip-path="url(#pefc96ee8a2)" style="fill: #a63429"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 31.752 498.7008 
+L 875.448 498.7008 
+" clip-path="url(#pefc96ee8a2)" style="fill: none; stroke: #d9d2c5; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 40.824 162.504 
+L 535.248 162.504 
+" clip-path="url(#pefc96ee8a2)" style="fill: none; stroke: #d9d2c5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 571.536 162.504 
+L 875.448 162.504 
+" clip-path="url(#pefc96ee8a2)" style="fill: none; stroke: #d9d2c5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="42.830691" transform="rotate(-0 31.752 42.830691)">FIGURE 4 · REAL ECONOMIC VERDICT</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 18.2px; font-family: 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times New Roman', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #1c1917" x="31.752" y="68.664445" transform="rotate(-0 31.752 68.664445)">A €2,500 rig does not pay back in 3 years even at full pay-as-you-go API volume</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="31.752" y="88.352866" transform="rotate(-0 31.752 88.352866)">36-month cumulative cost (hardware + system electricity) vs. pay-as-you-go DeepSeek, capped flat-rate plans, and an owned GPU</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="46.2672" y="106.13032" transform="rotate(-0 46.2672 106.13032)">Owned GPU (local only, excl. Opus)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="257.10048" y="106.13032" transform="rotate(-0 257.10048 106.13032)">Cloud open-weights (pay-per-use &amp; plans)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="498.41568" y="106.13032" transform="rotate(-0 498.41568 106.13032)">New rig (€2,500) + system power</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="31.752" y="515.242779" transform="rotate(-0 31.752 515.242779)">Source: GPU time in ledger.sqlite (10 days, 15.11 h); estimated wattage (330–400 W active, 55–80 W idle) at €0.18/kWh; 1 USD ≈ €0.95.</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #78716c" x="875.448" y="515.242455" transform="rotate(-0 875.448 515.242455)">LOCAL AI · PART 3 · DEC 2026</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="40.824" y="141.786234" transform="rotate(-0 40.824 141.786234)">A. 3-year cumulative cost (EUR)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="40.824" y="155.794641" transform="rotate(-0 40.824 155.794641)">Same heavy API volume (~€35/mo) vs. new rig and capped plans</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="40.824" y="484.340379" transform="rotate(-0 40.824 484.340379)">Even at heavy pay-as-you-go volume, €2,500 takes 4–8 years to pay back.</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="571.536" y="141.786234" transform="rotate(-0 571.536 141.786234)">B. Estimated power (measured GPU time)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="571.536" y="155.794641" transform="rotate(-0 571.536 155.794641)">10 days in ledger.sqlite (15.11 h active = 6% duty cycle)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="571.536" y="484.340379" transform="rotate(-0 571.536 484.340379)">Inference costs pennies; hardware, idle, and Opus dominate.</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_4"/>
+     <g id="text_15">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6b655c" x="86.184" y="455.966125" transform="rotate(-0 86.184 455.966125)">0 m</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_5"/>
+     <g id="text_16">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6b655c" x="188.644235" y="455.966125" transform="rotate(-0 188.644235 455.966125)">12 m</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_6"/>
+     <g id="text_17">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6b655c" x="291.104471" y="455.966125" transform="rotate(-0 291.104471 455.966125)">24 m</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7"/>
+     <g id="text_18">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6b655c" x="393.564706" y="455.966125" transform="rotate(-0 393.564706 455.966125)">36 m</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8">
+      <path d="M 86.184 438.325463 
+L 521.64 438.325463 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke: #d9d2c5; stroke-opacity: 0.8; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9"/>
+     <g id="text_19">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #6b655c" x="81.184" y="441.364526" transform="rotate(-0 81.184 441.364526)">€0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10">
+      <path d="M 86.184 397.30961 
+L 521.64 397.30961 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke: #d9d2c5; stroke-opacity: 0.8; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+     <g id="text_20">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #6b655c" x="81.184" y="400.348672" transform="rotate(-0 81.184 400.348672)">€500</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_12">
+      <path d="M 86.184 356.293756 
+L 521.64 356.293756 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke: #d9d2c5; stroke-opacity: 0.8; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_21">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #6b655c" x="81.184" y="359.332819" transform="rotate(-0 81.184 359.332819)">€1,000</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14">
+      <path d="M 86.184 315.277902 
+L 521.64 315.277902 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke: #d9d2c5; stroke-opacity: 0.8; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+     <g id="text_22">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #6b655c" x="81.184" y="318.316965" transform="rotate(-0 81.184 318.316965)">€1,500</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_16">
+      <path d="M 86.184 274.262049 
+L 521.64 274.262049 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke: #d9d2c5; stroke-opacity: 0.8; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+     <g id="text_23">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #6b655c" x="81.184" y="277.301111" transform="rotate(-0 81.184 277.301111)">€2,000</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18">
+      <path d="M 86.184 233.246195 
+L 521.64 233.246195 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke: #d9d2c5; stroke-opacity: 0.8; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+     <g id="text_24">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #6b655c" x="81.184" y="236.285258" transform="rotate(-0 81.184 236.285258)">€2,500</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_20">
+      <path d="M 86.184 192.230341 
+L 521.64 192.230341 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke: #d9d2c5; stroke-opacity: 0.8; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_25">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #6b655c" x="81.184" y="195.269404" transform="rotate(-0 81.184 195.269404)">€3,000</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans', sans-serif; fill: #a63429" transform="translate(404.664565 195.29033)">New rig + power</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans', sans-serif; fill: #a63429" transform="translate(404.664565 204.171775)">~€2,932</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans', sans-serif; fill: #78716c" transform="translate(404.664565 328.017343)">DeepSeek PAYG</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans', sans-serif; fill: #78716c" transform="translate(404.664565 336.899366)">~€1,314 (same volume)</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="404.664565" y="395.917794" transform="rotate(-0 404.664565 395.917794)">NanoGPT Pro · ~€410*</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="404.664565" y="414.243967" transform="rotate(-0 404.664565 414.243967)">OpenCode Go · ~€342*</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans', sans-serif; fill: #1f5b48" transform="translate(404.664565 430.22885)">Owned GPU (excl. Opus)</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans', sans-serif; fill: #1f5b48" transform="translate(404.664565 439.110874)">~€108 (active power only)</text>
+   </g>
+   <g id="line2d_22">
+    <path d="M 86.184 438.325463 
+L 94.722353 435.331306 
+L 103.260706 432.337149 
+L 111.799059 429.342991 
+L 120.337412 426.348834 
+L 128.875765 423.354677 
+L 137.414118 420.36052 
+L 145.952471 417.366362 
+L 154.490824 414.372205 
+L 163.029176 411.378048 
+L 171.567529 408.38389 
+L 180.105882 405.389733 
+L 188.644235 402.395576 
+L 197.182588 399.401418 
+L 205.720941 396.407261 
+L 214.259294 393.413104 
+L 222.797647 390.418946 
+L 231.336 387.424789 
+L 239.874353 384.430632 
+L 248.412706 381.436474 
+L 256.951059 378.442317 
+L 265.489412 375.44816 
+L 274.027765 372.454002 
+L 282.566118 369.459845 
+L 291.104471 366.465688 
+L 299.642824 363.47153 
+L 308.181176 360.477373 
+L 316.719529 357.483216 
+L 325.257882 354.489059 
+L 333.796235 351.494901 
+L 342.334588 348.500744 
+L 350.872941 345.506587 
+L 359.411294 342.512429 
+L 367.949647 339.518272 
+L 376.488 336.524115 
+L 385.026353 333.529957 
+L 393.564706 330.5358 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #aca59b; stroke-width: 2"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 86.184 438.325463 
+L 94.722353 437.390302 
+L 103.260706 436.45514 
+L 111.799059 435.519979 
+L 120.337412 434.584818 
+L 128.875765 433.649656 
+L 137.414118 432.714495 
+L 145.952471 431.779333 
+L 154.490824 430.844172 
+L 163.029176 429.90901 
+L 171.567529 428.973849 
+L 180.105882 428.038687 
+L 188.644235 427.103526 
+L 197.182588 426.168364 
+L 205.720941 425.233203 
+L 214.259294 424.298041 
+L 222.797647 423.36288 
+L 231.336 422.427719 
+L 239.874353 421.492557 
+L 248.412706 420.557396 
+L 256.951059 419.622234 
+L 265.489412 418.687073 
+L 274.027765 417.751911 
+L 282.566118 416.81675 
+L 291.104471 415.881588 
+L 299.642824 414.946427 
+L 308.181176 414.011265 
+L 316.719529 413.076104 
+L 325.257882 412.140942 
+L 333.796235 411.205781 
+L 342.334588 410.27062 
+L 350.872941 409.335458 
+L 359.411294 408.400297 
+L 367.949647 407.465135 
+L 376.488 406.529974 
+L 385.026353 405.594812 
+L 393.564706 404.659651 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke: #aca59b; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 86.184 438.325463 
+L 94.722353 437.546162 
+L 103.260706 436.766861 
+L 111.799059 435.98756 
+L 120.337412 435.208259 
+L 128.875765 434.428957 
+L 137.414118 433.649656 
+L 145.952471 432.870355 
+L 154.490824 432.091054 
+L 163.029176 431.311752 
+L 171.567529 430.532451 
+L 180.105882 429.75315 
+L 188.644235 428.973849 
+L 197.182588 428.194548 
+L 205.720941 427.415246 
+L 214.259294 426.635945 
+L 222.797647 425.856644 
+L 231.336 425.077343 
+L 239.874353 424.298041 
+L 248.412706 423.51874 
+L 256.951059 422.739439 
+L 265.489412 421.960138 
+L 274.027765 421.180837 
+L 282.566118 420.401535 
+L 291.104471 419.622234 
+L 299.642824 418.842933 
+L 308.181176 418.063632 
+L 316.719529 417.28433 
+L 325.257882 416.505029 
+L 333.796235 415.725728 
+L 342.334588 414.946427 
+L 350.872941 414.167126 
+L 359.411294 413.387824 
+L 367.949647 412.608523 
+L 376.488 411.829222 
+L 385.026353 411.049921 
+L 393.564706 410.27062 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke-dasharray: 1.5,2.475; stroke-dashoffset: 0; stroke: #8b847b; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 86.184 233.246195 
+L 94.722353 232.261815 
+L 103.260706 231.277434 
+L 111.799059 230.293054 
+L 120.337412 229.308673 
+L 128.875765 228.324293 
+L 137.414118 227.339912 
+L 145.952471 226.355532 
+L 154.490824 225.371151 
+L 163.029176 224.386771 
+L 171.567529 223.40239 
+L 180.105882 222.41801 
+L 188.644235 221.433629 
+L 197.182588 220.449249 
+L 205.720941 219.464868 
+L 214.259294 218.480488 
+L 222.797647 217.496107 
+L 231.336 216.511727 
+L 239.874353 215.527346 
+L 248.412706 214.542966 
+L 256.951059 213.558585 
+L 265.489412 212.574205 
+L 274.027765 211.589824 
+L 282.566118 210.605444 
+L 291.104471 209.621063 
+L 299.642824 208.636683 
+L 308.181176 207.652302 
+L 316.719529 206.667922 
+L 325.257882 205.683541 
+L 333.796235 204.699161 
+L 342.334588 203.71478 
+L 350.872941 202.7304 
+L 359.411294 201.74602 
+L 367.949647 200.761639 
+L 376.488 199.777259 
+L 385.026353 198.792878 
+L 393.564706 197.808498 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke: #a63429; stroke-width: 2.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 86.184 438.325463 
+L 94.722353 438.079368 
+L 103.260706 437.833273 
+L 111.799059 437.587178 
+L 120.337412 437.341083 
+L 128.875765 437.094988 
+L 137.414118 436.848893 
+L 145.952471 436.602798 
+L 154.490824 436.356702 
+L 163.029176 436.110607 
+L 171.567529 435.864512 
+L 180.105882 435.618417 
+L 188.644235 435.372322 
+L 197.182588 435.126227 
+L 205.720941 434.880132 
+L 214.259294 434.634037 
+L 222.797647 434.387941 
+L 231.336 434.141846 
+L 239.874353 433.895751 
+L 248.412706 433.649656 
+L 256.951059 433.403561 
+L 265.489412 433.157466 
+L 274.027765 432.911371 
+L 282.566118 432.665276 
+L 291.104471 432.41918 
+L 299.642824 432.173085 
+L 308.181176 431.92699 
+L 316.719529 431.680895 
+L 325.257882 431.4348 
+L 333.796235 431.188705 
+L 342.334588 430.94261 
+L 350.872941 430.696515 
+L 359.411294 430.45042 
+L 367.949647 430.204324 
+L 376.488 429.958229 
+L 385.026353 429.712134 
+L 393.564706 429.466039 
+" clip-path="url(#pad61f0e06b)" style="fill: none; stroke: #1f5b48; stroke-width: 2.4; stroke-linecap: square"/>
+   </g>
+   <g id="text_31">
+    <g id="patch_6">
+     <path d="M 92.930024 296.206511 
+L 311.811274 296.206511 
+L 311.811274 272.402683 
+L 92.930024 272.402683 
+z
+" style="fill: #f1ece2"/>
+    </g>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', sans-serif; fill: #6b655c" transform="translate(96.430024 281.922273)">Note: homelab-llm adds 0.72–1.33 USD/task for Opus on top</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', sans-serif; fill: #6b655c" transform="translate(96.430024 290.324187)">(72–133 USD/mo at 100 tasks). *Plans have usage caps.</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mbd922e23b6" d="M 0 2.828427 
+C 0.750108 2.828427 1.469594 2.530406 2 2 
+C 2.530406 1.469594 2.828427 0.750108 2.828427 0 
+C 2.828427 -0.750108 2.530406 -1.469594 2 -2 
+C 1.469594 -2.530406 0.750108 -2.828427 0 -2.828427 
+C -0.750108 -2.828427 -1.469594 -2.530406 -2 -2 
+C -2.530406 -1.469594 -2.828427 -0.750108 -2.828427 0 
+C -2.828427 0.750108 -2.530406 1.469594 -2 2 
+C -1.469594 2.530406 -0.750108 2.828427 0 2.828427 
+z
+" style="stroke: #a63429"/>
+    </defs>
+    <g clip-path="url(#pad61f0e06b)">
+     <use xlink:href="#mbd922e23b6" x="393.564706" y="197.808498" style="fill: #a63429; stroke: #a63429"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m5d38e9058a" d="M 0 2.828427 
+C 0.750108 2.828427 1.469594 2.530406 2 2 
+C 2.530406 1.469594 2.828427 0.750108 2.828427 0 
+C 2.828427 -0.750108 2.530406 -1.469594 2 -2 
+C 1.469594 -2.530406 0.750108 -2.828427 0 -2.828427 
+C -0.750108 -2.828427 -1.469594 -2.530406 -2 -2 
+C -2.530406 -1.469594 -2.828427 -0.750108 -2.828427 0 
+C -2.828427 0.750108 -2.530406 1.469594 -2 2 
+C -1.469594 2.530406 -0.750108 2.828427 0 2.828427 
+z
+" style="stroke: #78716c"/>
+    </defs>
+    <g clip-path="url(#pad61f0e06b)">
+     <use xlink:href="#m5d38e9058a" x="393.564706" y="330.5358" style="fill: #78716c; stroke: #78716c"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#pad61f0e06b)">
+     <use xlink:href="#m5d38e9058a" x="393.564706" y="404.659651" style="fill: #78716c; stroke: #78716c"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#pad61f0e06b)">
+     <use xlink:href="#m5d38e9058a" x="393.564706" y="410.27062" style="fill: #78716c; stroke: #78716c"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <defs>
+     <path id="m81acacd250" d="M 0 2.828427 
+C 0.750108 2.828427 1.469594 2.530406 2 2 
+C 2.530406 1.469594 2.828427 0.750108 2.828427 0 
+C 2.828427 -0.750108 2.530406 -1.469594 2 -2 
+C 1.469594 -2.530406 0.750108 -2.828427 0 -2.828427 
+C -0.750108 -2.828427 -1.469594 -2.530406 -2 -2 
+C -2.530406 -1.469594 -2.828427 -0.750108 -2.828427 0 
+C -2.828427 0.750108 -2.530406 1.469594 -2 2 
+C -1.469594 2.530406 -0.750108 2.828427 0 2.828427 
+z
+" style="stroke: #1f5b48"/>
+    </defs>
+    <g clip-path="url(#pad61f0e06b)">
+     <use xlink:href="#m81acacd250" x="393.564706" y="429.466039" style="fill: #1f5b48; stroke: #1f5b48"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_7">
+    <path d="M 571.536 294.21216 
+L 875.448 294.21216 
+L 875.448 181.20528 
+L 571.536 181.20528 
+z
+" clip-path="url(#pbde59e7540)" style="fill: #f1ece2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 571.536 434.12544 
+L 875.448 434.12544 
+L 875.448 310.356 
+L 571.536 310.356 
+z
+" clip-path="url(#pbde59e7540)" style="fill: #f6eae6"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 571.536 294.21216 
+L 577.006416 294.21216 
+L 577.006416 181.20528 
+L 571.536 181.20528 
+z
+" clip-path="url(#pbde59e7540)" style="fill: #1f5b48"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 571.536 434.12544 
+L 577.006416 434.12544 
+L 577.006416 310.356 
+L 571.536 310.356 
+z
+" clip-path="url(#pbde59e7540)" style="fill: #a63429"/>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="586.123776" y="200.965183" transform="rotate(-0 586.123776 200.965183)">Active inference (10 days · measured time)</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="586.123776" y="219.503139" transform="rotate(-0 586.123776 219.503139)">RTX 4080 requests</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #1c1917" x="864.81108" y="219.555092" transform="rotate(-0 864.81108 219.555092)">8,346</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="586.123776" y="235.647276" transform="rotate(-0 586.123776 235.647276)">Input / output tokens</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #1c1917" x="864.81108" y="235.698932" transform="rotate(-0 864.81108 235.698932)">294.5M / 4.49M</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="586.123776" y="251.791116" transform="rotate(-0 586.123776 251.791116)">Active GPU time (6%)</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #1c1917" x="864.81108" y="251.843077" transform="rotate(-0 864.81108 251.843077)">15.11 h</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="586.123776" y="267.934956" transform="rotate(-0 586.123776 267.934956)">Est. draw (330–400 W)</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #1c1917" x="864.81108" y="267.986917" transform="rotate(-0 864.81108 267.986917)">~5.0–6.0 kWh</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="586.123776" y="284.078796" transform="rotate(-0 586.123776 284.078796)">Est. cost (€0.18/kWh)</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #1f5b48" x="864.81108" y="284.130452" transform="rotate(-0 864.81108 284.130452)">~€0.90–1.10</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #a63429" x="586.123776" y="330.115903" transform="rotate(-0 586.123776 330.115903)">Whole-system 24/7 idle cost</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="586.123776" y="349.535859" transform="rotate(-0 586.123776 349.535859)">• Over those same 10 days, idle (~225 h × 55–80 W)</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="586.123776" y="363.527187" transform="rotate(-0 586.123776 363.527187)">  drew ~12–18 kWh (~€2.2–3.2), more than the GPU.</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 7.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="586.123776" y="377.518515" transform="rotate(-0 586.123776 377.518515)">• Running 24/7: ~40–58 kWh/mo (~€7–11/mo), almost</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 7.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="586.123776" y="391.509843" transform="rotate(-0 586.123776 391.509843)">  the same as an entire 10 USD/mo subscription.</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 7.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="586.123776" y="405.501171" transform="rotate(-0 586.123776 405.501171)">• Only makes sense if the machine was already on</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 7.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="586.123776" y="419.492499" transform="rotate(-0 586.123776 419.492499)">  or is powered up strictly on demand.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pefc96ee8a2">
+   <rect x="0" y="0" width="907.2" height="532.8"/>
+  </clipPath>
+  <clipPath id="pad61f0e06b">
+   <rect x="86.184" y="175.824" width="435.456" height="269.064"/>
+  </clipPath>
+  <clipPath id="pbde59e7540">
+   <rect x="571.536" y="175.824" width="303.912" height="269.064"/>
+  </clipPath>
+ </defs>
+</svg>
