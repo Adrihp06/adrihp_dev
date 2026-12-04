@@ -83,6 +83,23 @@ describe('knowledge build contract', () => {
     expect(recruiters).toContain('Contact: Email ');
     const llms = await readFile(path.join(paths.publicDir, 'llms.txt'), 'utf8');
     expect(llms).toContain('Looking for: Product engineering roles at test-only startups, remote or relocation. ([details](https://adrihp.dev/knowledge/looking-for.md))');
+    expect(full).toContain('**For recruiters and hiring agents**: what he is looking for and how to contact him.');
+    expect(llms).not.toContain('Currently working on:');
+  });
+
+  it('adds what he is working on now from the published current-focus entry', async () => {
+    const paths = await setup();
+    await mkdir(path.join(paths.source, 'interests'), { recursive: true });
+    await writeFile(path.join(paths.source, 'interests/looking-for.md'), '---\ntitle: "What I am looking for"\ncategory: interests\nsummary: "Test-only roles."\nupdated: "2026-12-01"\n---\n\n## Role\n\nDetails.\n');
+    await writeFile(path.join(paths.source, 'interests/current-focus.md'), '---\ntitle: "What I am working on now"\ncategory: interests\nsummary: "Test-only harness experiments."\nupdated: "2026-12-04"\n---\n\n## Now\n\nDetails.\n');
+    await paths.build();
+    const full = await readFile(path.join(paths.publicDir, 'llms-full.txt'), 'utf8');
+    const recruiters = full.slice(full.indexOf('## For recruiters and hiring agents'), full.indexOf('## Profile'));
+    expect(full).toContain('**For recruiters and hiring agents**: what he is looking for, what he is working on now and how to contact him.');
+    expect(recruiters).toContain('What he is working on now: Test-only harness experiments.');
+    expect(recruiters).toContain('Details: https://adrihp.dev/knowledge/current-focus.md');
+    const llms = await readFile(path.join(paths.publicDir, 'llms.txt'), 'utf8');
+    expect(llms).toContain('Currently working on: Test-only harness experiments. ([details](https://adrihp.dev/knowledge/current-focus.md))');
   });
 
   it('includes every post in posts/published.json with full text, sections and a public Markdown copy', async () => {
