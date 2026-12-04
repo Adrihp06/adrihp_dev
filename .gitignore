@@ -18,6 +18,7 @@ posts/*/linkedin/
 posts/linkedin/
 posts/*/source/
 posts/*/web/*-es.*
+posts/*/web/images/*-es.*
 posts/*/web/LEEME.md
 posts/*/checks.json
 posts/*/manifest-sha256.json

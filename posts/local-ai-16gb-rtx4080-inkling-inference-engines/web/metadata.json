@@ -1,0 +1,30 @@
+{
+  "title": "Real Local AI on 16 GiB: Consumer Hardware, Inkling 2 Mini, and the Inference Engine Battle",
+  "title_es": "IA local real en 16 GiB: hardware de consumo, Inkling 2 Mini y la guerra de motores de inferencia",
+  "subtitle": "From 33 to 124 tokens per second on an RTX 4080: how much came from the engine, how much from quantization, and why not a single megabyte can spill out of VRAM.",
+  "subtitle_es": "De 33 a 124 tokens por segundo en una RTX 4080: cuánto vino del motor, cuánto de la cuantización y por qué ni un solo megabyte puede salirse de la VRAM.",
+  "seo_title": "Real Local AI on 16 GiB: RTX 4080, Inkling 2 Mini, and Inference Engines",
+  "seo_description": "Measured benchmarks of llama.cpp, Strata, maya-ik2, Tintero, and InklingEngine on a 16 GiB RTX 4080, plus LoRA attention merging, parallelism, and the 64K CPU-offload trap.",
+  "suggested_topics": [
+    "Local AI",
+    "LLM Inference",
+    "CUDA",
+    "Quantization",
+    "AI Engineering"
+  ],
+  "language": "en",
+  "languages_available": ["en", "es"],
+  "series": {
+    "name": "Local Hybrid AI on Consumer Hardware",
+    "part": 1,
+    "total": 3
+  },
+  "status": "prepared locally; ready for published.json; not published",
+  "canonical_url": null,
+  "evidence_availability": "Reproducibility tables in web/data/; figure generator in web/draw_figures.py",
+  "slug": "local-ai-16gb-rtx4080-inkling-inference-engines",
+  "published_at": null,
+  "author": "Adrián Hernández Padrón",
+  "cover_image": "images/figure-02-engines-speed-en.png",
+  "cover_note": "Inference engine throughput comparison on the RTX 4080 16 GiB."
+}

@@ -1,0 +1,14 @@
+task,category,status,subchecks_pass,subchecks_total,time_min,cost_usd,cost_reconstructed,local_gpu_reqs,local_gpu_tokens_k
+react-lead-form,Software,PASS,167,167,23.3,1.56,false,63,149.0
+shadow-relay,Security,PASS,9,9,8.1,0.68,false,24,32.0
+interleaved-vigenere,Security,PASS_AT_CAP,6,6,30.0,1.07,true,35,120.6
+ks-solver-cpp,Science,PASS,2,2,22.6,1.08,false,28,153.9
+satb-audio-transcription,Media,FAIL,34,40,21.5,1.97,false,32,121.2
+layout-config-recreation,Media,TIMEOUT_30M,10,12,30.0,2.37,true,28,10.6
+cargo-flight-dispatch,Operations,FAIL,32,40,3.3,0.53,false,14,7.9
+gsea-proteomics,Science,FAIL,11,16,6.7,0.28,false,22,26.5
+freecad-impeller,Hardware,FAIL,1,2,14.3,0.60,false,32,79.9
+pretrain-shard-corruption,ML,TIMEOUT_30M,4,12,30.0,2.54,true,28,41.1
+sglang-qwen-burst,ML,FAIL,1,13,14.6,1.82,false,56,8.5
+production-planning,Operations,TIMEOUT_30M,1,20,30.0,1.41,true,50,124.9
+TOTAL_OR_MEAN,7 categories,4/12 (33.3%),278,339,19.5 mean,15.91 (1.33/t),,412,876.0 (73.0/t)

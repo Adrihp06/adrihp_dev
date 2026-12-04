@@ -1,0 +1,6 @@
+option,upfront_capex_eur,monthly_or_task_cost,capability_and_caps,maintenance,data_privacy
+New local rig (RTX 4080 / 16 GiB equiv.),2500,~EUR 2.7-3.3/mo active power (+EUR 7-11/mo if 24/7 idle),26B-35B quantized to 3-4 bit (60K ctx); no API caps,High,Maximum in pure local use
+Owned GPU + homelab-llm (with Opus),0,~USD 0.72-1.33/task Opus (API-equiv.) + ~EUR 2.7-3.3/mo active power,Frontier planner + local 26B worker,Medium,Partial (local worker; cloud planner)
+DeepSeek V4.1 Flash API (same heavy volume),0,~USD 26-51/mo (~EUR 25-48/mo) at 10-day pace; USD 0.07-0.15/task,Large 1M-ctx model (8/9 on Travel Ruter); no weekly cap,None,Data sent to third party
+OpenCode Go (individual / Plus),0,USD 10/mo (~EUR 9.5/mo); USD 40/mo Plus,Curated open-weights/frontier with per-model monthly budgets,None,Data sent to third party
+NanoGPT Pro,0,USD 12/mo (~EUR 11.4/mo),60M input/wk + free output (below 206M/wk benchmark pace),None,Data sent to third party

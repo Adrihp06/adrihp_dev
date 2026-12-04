@@ -1,0 +1,788 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="907.2pt" height="547.2pt" viewBox="0 0 907.2 547.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T11:28:26.012531</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 547.2 
+L 907.2 547.2 
+L 907.2 0 
+L 0 0 
+z
+" style="fill: #faf8f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.752 28.4544 
+L 875.448 28.4544 
+L 875.448 25.992 
+L 31.752 25.992 
+z
+" clip-path="url(#p8b11aa5c3d)" style="fill: #1c1917"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 31.752 110.2608 
+L 41.7312 110.2608 
+L 41.7312 103.1472 
+L 31.752 103.1472 
+z
+" clip-path="url(#p8b11aa5c3d)" style="fill: #1f5b48"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 267.98688 110.2608 
+L 277.96608 110.2608 
+L 277.96608 103.1472 
+L 267.98688 103.1472 
+z
+" clip-path="url(#p8b11aa5c3d)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 519.46272 110.2608 
+L 529.44192 110.2608 
+L 529.44192 103.1472 
+L 519.46272 103.1472 
+z
+" clip-path="url(#p8b11aa5c3d)" style="fill: #a63429"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 31.752 512.1792 
+L 875.448 512.1792 
+" clip-path="url(#p8b11aa5c3d)" style="fill: none; stroke: #d9d2c5; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 31.752 164.16 
+L 535.248 164.16 
+" clip-path="url(#p8b11aa5c3d)" style="fill: none; stroke: #d9d2c5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 567 164.16 
+L 875.448 164.16 
+" clip-path="url(#p8b11aa5c3d)" style="fill: none; stroke: #d9d2c5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="43.925091" transform="rotate(-0 31.752 43.925091)">FIGURE 1 · SAME-MODEL ABLATION</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 18.2px; font-family: 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times New Roman', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #1c1917" x="31.752" y="70.392445" transform="rotate(-0 31.752 70.392445)">The exact same Inkling 2 Mini: vanilla solo vs. Opus + pi-lite</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="31.752" y="90.671266" transform="rotate(-0 31.752 90.671266)">Nine real Travel Ruter issues on final Inkling 2 Mini (RTX 4080, 60K, 100% VRAM) · per-issue timeout cap: 45 min</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="46.2672" y="108.93832" transform="rotate(-0 46.2672 108.93832)">homelab-llm (Opus + pi-lite + Rust CLI)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="282.50208" y="108.93832" transform="rotate(-0 282.50208 108.93832)">Inkling 2 Mini solo on pi vanilla (passed)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="533.97792" y="108.93832" transform="rotate(-0 533.97792 108.93832)">Inkling 2 Mini solo: 45 min timeout, no commit</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="31.752" y="529.109979" transform="rotate(-0 31.752 529.109979)">Source: controlled run over 9 main Travel Ruter issues (Dec 2026); identical GGUF weights and InklingEngine v0.3.0 in both arms.</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #78716c" x="875.448" y="529.109655" transform="rotate(-0 875.448 529.109655)">LOCAL AI · PART 2 · DEC 2026</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="142.650234" transform="rotate(-0 31.752 142.650234)">A. Wall time per issue (minutes, lower is better)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="31.752" y="157.090641" transform="rotate(-0 31.752 157.090641)">Top bar: solo Inkling · bottom bar: orchestrated with Opus &amp; CLI</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="495.912642" transform="rotate(-0 31.752 495.912642)">Total wall time across 9 issues: 213.8 min solo vs. 102.3 min orchestrated (2.1× faster).</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="567" y="142.650234" transform="rotate(-0 567 142.650234)">B. Aggregate outcome (9 issues)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="567" y="157.090641" transform="rotate(-0 567 157.090641)">Same RTX 4080 · hybrid API-equiv. cost: $0.72/issue</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="567" y="495.860681" transform="rotate(-0 567 495.860681)">Scoped fixes work solo; multi-file tasks need the harness.</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_4">
+    <path d="M 31.861742 204.263615 
+L 528.005032 204.263615 
+" clip-path="url(#pc1703e5764)" style="fill: none; stroke: #eae4d8; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 31.861742 236.15923 
+L 528.005032 236.15923 
+" clip-path="url(#pc1703e5764)" style="fill: none; stroke: #eae4d8; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 31.861742 268.054845 
+L 528.005032 268.054845 
+" clip-path="url(#pc1703e5764)" style="fill: none; stroke: #eae4d8; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 31.861742 299.95046 
+L 528.005032 299.95046 
+" clip-path="url(#pc1703e5764)" style="fill: none; stroke: #eae4d8; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 31.861742 331.846075 
+L 528.005032 331.846075 
+" clip-path="url(#pc1703e5764)" style="fill: none; stroke: #eae4d8; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 31.861742 363.74169 
+L 528.005032 363.74169 
+" clip-path="url(#pc1703e5764)" style="fill: none; stroke: #eae4d8; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 31.861742 395.637305 
+L 528.005032 395.637305 
+" clip-path="url(#pc1703e5764)" style="fill: none; stroke: #eae4d8; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 31.861742 427.53292 
+L 528.005032 427.53292 
+" clip-path="url(#pc1703e5764)" style="fill: none; stroke: #eae4d8; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 194.828516 177.152342 
+L 194.828516 464.212877 
+" clip-path="url(#pc1703e5764)" style="fill: none; stroke-dasharray: 0.75,1.2375; stroke-dashoffset: 0; stroke: #eae4d8; stroke-width: 0.75"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 303.473032 177.152342 
+L 303.473032 464.212877 
+" clip-path="url(#pc1703e5764)" style="fill: none; stroke-dasharray: 0.75,1.2375; stroke-dashoffset: 0; stroke: #eae4d8; stroke-width: 0.75"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 412.117548 177.152342 
+L 412.117548 464.212877 
+" clip-path="url(#pc1703e5764)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #78716c; stroke-width: 0.9"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #78716c" x="194.828516" y="476.290242" transform="rotate(-0 194.828516 476.290242)">15 m</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #78716c" x="303.473032" y="476.290242" transform="rotate(-0 303.473032 476.290242)">30 m</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #78716c" x="412.117548" y="476.290242" transform="rotate(-0 412.117548 476.290242)">45 m (cap)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #a63429" x="77.492439" y="190.601745" transform="rotate(-0 77.492439 190.601745)">#2521</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 86.473719 179.385035 
+L 411.82783 179.385035 
+Q 412.117548 179.385035 412.117548 180.66086 
+L 412.117548 185.764158 
+Q 412.117548 187.039983 411.82783 187.039983 
+L 86.473719 187.039983 
+Q 86.184 187.039983 86.184 185.764158 
+L 86.184 180.66086 
+Q 86.184 179.385035 86.473719 179.385035 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #a63429"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 86.473719 189.591632 
+L 320.566436 189.591632 
+Q 320.856155 189.591632 320.856155 190.867457 
+L 320.856155 195.970755 
+Q 320.856155 197.24658 320.566436 197.24658 
+L 86.473719 197.24658 
+Q 86.184 197.24658 86.184 195.970755 
+L 86.184 190.867457 
+Q 86.184 189.591632 86.473719 189.591632 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #a63429" x="77.492439" y="222.49736" transform="rotate(-0 77.492439 222.49736)">#2323</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 86.473719 211.28065 
+L 411.82783 211.28065 
+Q 412.117548 211.28065 412.117548 212.556475 
+L 412.117548 217.659773 
+Q 412.117548 218.935598 411.82783 218.935598 
+L 86.473719 218.935598 
+Q 86.184 218.935598 86.184 217.659773 
+L 86.184 212.556475 
+Q 86.184 211.28065 86.473719 211.28065 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #a63429"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 86.473719 221.487247 
+L 193.090204 221.487247 
+Q 193.379923 221.487247 193.379923 222.763072 
+L 193.379923 227.86637 
+Q 193.379923 229.142195 193.090204 229.142195 
+L 86.473719 229.142195 
+Q 86.184 229.142195 86.184 227.86637 
+L 86.184 222.763072 
+Q 86.184 221.487247 86.473719 221.487247 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #a63429" x="77.492439" y="254.392975" transform="rotate(-0 77.492439 254.392975)">#2322</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 86.473719 243.176265 
+L 411.82783 243.176265 
+Q 412.117548 243.176265 412.117548 244.45209 
+L 412.117548 249.555388 
+Q 412.117548 250.831213 411.82783 250.831213 
+L 86.473719 250.831213 
+Q 86.184 250.831213 86.184 249.555388 
+L 86.184 244.45209 
+Q 86.184 243.176265 86.473719 243.176265 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #a63429"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 86.473719 253.382862 
+L 206.851843 253.382862 
+Q 207.141561 253.382862 207.141561 254.658687 
+L 207.141561 259.761985 
+Q 207.141561 261.03781 206.851843 261.03781 
+L 86.473719 261.03781 
+Q 86.184 261.03781 86.184 259.761985 
+L 86.184 254.658687 
+Q 86.184 253.382862 86.473719 253.382862 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #1c1917" x="77.492439" y="286.28859" transform="rotate(-0 77.492439 286.28859)">#1465</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 86.473719 275.07188 
+L 298.113236 275.07188 
+Q 298.402955 275.07188 298.402955 276.347705 
+L 298.402955 281.451003 
+Q 298.402955 282.726828 298.113236 282.726828 
+L 86.473719 282.726828 
+Q 86.184 282.726828 86.184 281.451003 
+L 86.184 276.347705 
+Q 86.184 275.07188 86.473719 275.07188 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 86.473719 285.278477 
+L 139.492243 285.278477 
+Q 139.781961 285.278477 139.781961 286.554302 
+L 139.781961 291.6576 
+Q 139.781961 292.933425 139.492243 292.933425 
+L 86.473719 292.933425 
+Q 86.184 292.933425 86.184 291.6576 
+L 86.184 286.554302 
+Q 86.184 285.278477 86.473719 285.278477 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #1c1917" x="77.492439" y="318.184205" transform="rotate(-0 77.492439 318.184205)">#804</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 86.473719 306.967495 
+L 289.421675 306.967495 
+Q 289.711394 306.967495 289.711394 308.24332 
+L 289.711394 313.346618 
+Q 289.711394 314.622443 289.421675 314.622443 
+L 86.473719 314.622443 
+Q 86.184 314.622443 86.184 313.346618 
+L 86.184 308.24332 
+Q 86.184 306.967495 86.473719 306.967495 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 86.473719 317.174092 
+L 182.950049 317.174092 
+Q 183.239768 317.174092 183.239768 318.449917 
+L 183.239768 323.553215 
+Q 183.239768 324.82904 182.950049 324.82904 
+L 86.473719 324.82904 
+Q 86.184 324.82904 86.184 323.553215 
+L 86.184 318.449917 
+Q 86.184 317.174092 86.473719 317.174092 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #1c1917" x="77.492439" y="350.07982" transform="rotate(-0 77.492439 350.07982)">#1561</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 86.473719 338.86311 
+L 138.767946 338.86311 
+Q 139.057665 338.86311 139.057665 340.138935 
+L 139.057665 345.242233 
+Q 139.057665 346.518058 138.767946 346.518058 
+L 86.473719 346.518058 
+Q 86.184 346.518058 86.184 345.242233 
+L 86.184 340.138935 
+Q 86.184 338.86311 86.473719 338.86311 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 86.473719 349.069707 
+L 131.524978 349.069707 
+Q 131.814697 349.069707 131.814697 350.345532 
+L 131.814697 355.44883 
+Q 131.814697 356.724655 131.524978 356.724655 
+L 86.473719 356.724655 
+Q 86.184 356.724655 86.184 355.44883 
+L 86.184 350.345532 
+Q 86.184 349.069707 86.473719 349.069707 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #1c1917" x="77.492439" y="381.975435" transform="rotate(-0 77.492439 381.975435)">#2321</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 86.473719 370.758725 
+L 121.384823 370.758725 
+Q 121.674542 370.758725 121.674542 372.03455 
+L 121.674542 377.137848 
+Q 121.674542 378.413673 121.384823 378.413673 
+L 86.473719 378.413673 
+Q 86.184 378.413673 86.184 377.137848 
+L 86.184 372.03455 
+Q 86.184 370.758725 86.473719 370.758725 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 86.473719 380.965322 
+L 111.968965 380.965322 
+Q 112.258684 380.965322 112.258684 382.241147 
+L 112.258684 387.344445 
+Q 112.258684 388.62027 111.968965 388.62027 
+L 86.473719 388.62027 
+Q 86.184 388.62027 86.184 387.344445 
+L 86.184 382.241147 
+Q 86.184 380.965322 86.473719 380.965322 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #1c1917" x="77.492439" y="413.87105" transform="rotate(-0 77.492439 413.87105)">#2519</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 86.473719 402.65434 
+L 119.93623 402.65434 
+Q 120.225948 402.65434 120.225948 403.930165 
+L 120.225948 409.033463 
+Q 120.225948 410.309288 119.93623 410.309288 
+L 86.473719 410.309288 
+Q 86.184 410.309288 86.184 409.033463 
+L 86.184 403.930165 
+Q 86.184 402.65434 86.473719 402.65434 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 86.473719 412.860937 
+L 111.968965 412.860937 
+Q 112.258684 412.860937 112.258684 414.136761 
+L 112.258684 419.24006 
+Q 112.258684 420.515884 111.968965 420.515884 
+L 86.473719 420.515884 
+Q 86.184 420.515884 86.184 419.24006 
+L 86.184 414.136761 
+Q 86.184 412.860937 86.473719 412.860937 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: end; fill: #1c1917" x="77.492439" y="445.766665" transform="rotate(-0 77.492439 445.766665)">#2639</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 86.473719 434.549955 
+L 117.763339 434.549955 
+Q 118.053058 434.549955 118.053058 435.82578 
+L 118.053058 440.929078 
+Q 118.053058 442.204903 117.763339 442.204903 
+L 86.473719 442.204903 
+Q 86.184 442.204903 86.184 440.929078 
+L 86.184 435.82578 
+Q 86.184 434.549955 86.473719 434.549955 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 86.473719 444.756552 
+L 114.866152 444.756552 
+Q 115.155871 444.756552 115.155871 446.032376 
+L 115.155871 451.135675 
+Q 115.155871 452.411499 114.866152 452.411499 
+L 86.473719 452.411499 
+Q 86.184 452.411499 86.184 451.135675 
+L 86.184 446.032376 
+Q 86.184 444.756552 86.473719 444.756552 
+z
+" clip-path="url(#pc1703e5764)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_27">
+    <g id="patch_24">
+     <path d="M 418.028219 187.620509 
+L 519.903844 187.620509 
+L 519.903844 178.804509 
+L 418.028219 178.804509 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #a63429" x="418.636219" y="185.186728" transform="rotate(-0 418.636219 185.186728)">45.0m (0/5 · 21 comp.)</text>
+   </g>
+   <g id="text_28">
+    <g id="patch_25">
+     <path d="M 326.750826 197.943106 
+L 351.478045 197.943106 
+L 351.478045 188.895106 
+L 326.750826 188.895106 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="327.374826" y="195.445278" transform="rotate(-0 327.374826 195.445278)">32.4m</text>
+   </g>
+   <g id="text_29">
+    <g id="patch_26">
+     <path d="M 418.028219 219.516124 
+L 519.903844 219.516124 
+L 519.903844 210.700124 
+L 418.028219 210.700124 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #a63429" x="418.636219" y="217.082343" transform="rotate(-0 418.636219 217.082343)">45.0m (1/7 · 20 comp.)</text>
+   </g>
+   <g id="text_30">
+    <g id="patch_27">
+     <path d="M 199.274594 229.838721 
+L 224.001812 229.838721 
+L 224.001812 220.790721 
+L 199.274594 220.790721 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="199.898594" y="227.340893" transform="rotate(-0 199.898594 227.340893)">14.8m</text>
+   </g>
+   <g id="text_31">
+    <g id="patch_28">
+     <path d="M 418.028219 251.613911 
+L 524.479282 251.613911 
+L 524.479282 242.393567 
+L 418.028219 242.393567 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #a63429" x="418.636219" y="249.18013" transform="rotate(-0 418.636219 249.18013)">45.0m (17/17 no commit)</text>
+   </g>
+   <g id="text_32">
+    <g id="patch_29">
+     <path d="M 213.036232 261.734336 
+L 237.763451 261.734336 
+L 237.763451 252.686336 
+L 213.036232 252.686336 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="213.660232" y="259.236508" transform="rotate(-0 213.660232 259.236508)">16.7m</text>
+   </g>
+   <g id="text_33">
+    <g id="patch_30">
+     <path d="M 304.313626 283.307354 
+L 328.406813 283.307354 
+L 328.406813 274.491354 
+L 304.313626 274.491354 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #78716c" x="304.921626" y="280.873573" transform="rotate(-0 304.921626 280.873573)">29.3m</text>
+   </g>
+   <g id="text_34">
+    <g id="patch_31">
+     <path d="M 145.676632 293.629951 
+L 165.708007 293.629951 
+L 165.708007 284.581951 
+L 145.676632 284.581951 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="146.300632" y="291.132123" transform="rotate(-0 146.300632 291.132123)">7.4m</text>
+   </g>
+   <g id="text_35">
+    <g id="patch_32">
+     <path d="M 295.622065 315.202969 
+L 319.715252 315.202969 
+L 319.715252 306.386969 
+L 295.622065 306.386969 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #78716c" x="296.230065" y="312.769188" transform="rotate(-0 296.230065 312.769188)">28.1m</text>
+   </g>
+   <g id="text_36">
+    <g id="patch_33">
+     <path d="M 189.134439 325.525566 
+L 213.861657 325.525566 
+L 213.861657 316.477566 
+L 189.134439 316.477566 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="189.758439" y="323.027738" transform="rotate(-0 189.758439 323.027738)">13.4m</text>
+   </g>
+   <g id="text_37">
+    <g id="patch_34">
+     <path d="M 144.968335 347.098584 
+L 164.486085 347.098584 
+L 164.486085 338.282584 
+L 144.968335 338.282584 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #78716c" x="145.576335" y="344.664803" transform="rotate(-0 145.576335 344.664803)">7.3m</text>
+   </g>
+   <g id="text_38">
+    <g id="patch_35">
+     <path d="M 137.709368 357.421181 
+L 157.740743 357.421181 
+L 157.740743 348.373181 
+L 137.709368 348.373181 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="138.333368" y="354.923353" transform="rotate(-0 138.333368 354.923353)">6.3m</text>
+   </g>
+   <g id="text_39">
+    <g id="patch_36">
+     <path d="M 127.585213 378.994199 
+L 147.102963 378.994199 
+L 147.102963 370.178199 
+L 127.585213 370.178199 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #78716c" x="128.193213" y="376.560418" transform="rotate(-0 128.193213 376.560418)">4.9m</text>
+   </g>
+   <g id="text_40">
+    <g id="patch_37">
+     <path d="M 118.153355 389.316796 
+L 138.18473 389.316796 
+L 138.18473 380.268796 
+L 118.153355 380.268796 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="118.777355" y="386.818968" transform="rotate(-0 118.777355 386.818968)">3.6m</text>
+   </g>
+   <g id="text_41">
+    <g id="patch_38">
+     <path d="M 126.136619 410.889814 
+L 145.654369 410.889814 
+L 145.654369 402.073814 
+L 126.136619 402.073814 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #78716c" x="126.744619" y="408.456033" transform="rotate(-0 126.744619 408.456033)">4.7m</text>
+   </g>
+   <g id="text_42">
+    <g id="patch_39">
+     <path d="M 118.153355 421.212411 
+L 138.18473 421.212411 
+L 138.18473 412.164411 
+L 118.153355 412.164411 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="118.777355" y="418.714583" transform="rotate(-0 118.777355 418.714583)">3.6m</text>
+   </g>
+   <g id="text_43">
+    <g id="patch_40">
+     <path d="M 123.963729 442.785429 
+L 143.481479 442.785429 
+L 143.481479 433.969429 
+L 123.963729 433.969429 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #78716c" x="124.571729" y="440.351648" transform="rotate(-0 124.571729 440.351648)">4.4m</text>
+   </g>
+   <g id="text_44">
+    <g id="patch_41">
+     <path d="M 121.050542 453.108026 
+L 141.081917 453.108026 
+L 141.081917 444.060026 
+L 121.050542 444.060026 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="121.674542" y="450.610198" transform="rotate(-0 121.674542 450.610198)">4.0m</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_42">
+    <path d="M 567 462.384 
+L 875.448 462.384 
+L 875.448 414.01152 
+L 567 414.01152 
+z
+" clip-path="url(#pfadc97ffaa)" style="fill: #f6eae6"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 567 462.384 
+L 571.935168 462.384 
+L 571.935168 414.01152 
+L 567 414.01152 
+z
+" clip-path="url(#pfadc97ffaa)" style="fill: #a63429"/>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="567" y="195.595971" transform="rotate(-0 567 195.595971)">Hidden eval tests passed</text>
+   </g>
+   <g id="patch_44">
+    <path d="M 568.850688 223.651584 
+L 721.326816 223.651584 
+Q 723.177504 223.651584 723.177504 221.94432 
+L 723.177504 210.56256 
+Q 723.177504 208.855296 721.326816 208.855296 
+L 568.850688 208.855296 
+Q 567 208.855296 567 210.56256 
+L 567 221.94432 
+Q 567 223.651584 568.850688 223.651584 
+z
+" clip-path="url(#pfadc97ffaa)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #78716c" x="729.96336" y="218.357542" transform="rotate(-0 729.96336 218.357542)">49/60 (81.7%)</text>
+   </g>
+   <g id="patch_45">
+    <path d="M 568.850688 243.569664 
+L 756.387072 243.569664 
+Q 758.23776 243.569664 758.23776 241.8624 
+L 758.23776 230.48064 
+Q 758.23776 228.773376 756.387072 228.773376 
+L 568.850688 228.773376 
+Q 567 228.773376 567 230.48064 
+L 567 241.8624 
+Q 567 243.569664 568.850688 243.569664 
+z
+" clip-path="url(#pfadc97ffaa)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="765.023616" y="238.327575" transform="rotate(-0 765.023616 238.327575)">60/60 (100 %)</text>
+   </g>
+   <g id="text_48">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="567" y="272.422851" transform="rotate(-0 567 272.422851)">Issues with clean commit</text>
+   </g>
+   <g id="patch_46">
+    <path d="M 568.850688 300.478464 
+L 692.641152 300.478464 
+Q 694.49184 300.478464 694.49184 298.7712 
+L 694.49184 287.38944 
+Q 694.49184 285.682176 692.641152 285.682176 
+L 568.850688 285.682176 
+Q 567 285.682176 567 287.38944 
+L 567 298.7712 
+Q 567 300.478464 568.850688 300.478464 
+z
+" clip-path="url(#pfadc97ffaa)" style="fill: #a63429"/>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #a63429" x="701.277696" y="295.184738" transform="rotate(-0 701.277696 295.184738)">6/9 (3 timeouts)</text>
+   </g>
+   <g id="patch_47">
+    <path d="M 568.850688 320.396544 
+L 756.387072 320.396544 
+Q 758.23776 320.396544 758.23776 318.68928 
+L 758.23776 307.30752 
+Q 758.23776 305.600256 756.387072 305.600256 
+L 568.850688 305.600256 
+Q 567 305.600256 567 307.30752 
+L 567 318.68928 
+Q 567 320.396544 568.850688 320.396544 
+z
+" clip-path="url(#pfadc97ffaa)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_50">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="765.023616" y="315.154455" transform="rotate(-0 765.023616 315.154455)">9/9 (100 %)</text>
+   </g>
+   <g id="text_51">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="567" y="349.249731" transform="rotate(-0 567 349.249731)">Total time (220 min scale)</text>
+   </g>
+   <g id="patch_48">
+    <path d="M 568.850688 377.305344 
+L 750.997644 377.305344 
+Q 752.848332 377.305344 752.848332 375.59808 
+L 752.848332 364.21632 
+Q 752.848332 362.509056 750.997644 362.509056 
+L 568.850688 362.509056 
+Q 567 362.509056 567 364.21632 
+L 567 375.59808 
+Q 567 377.305344 568.850688 377.305344 
+z
+" clip-path="url(#pfadc97ffaa)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #78716c" x="759.634188" y="372.011618" transform="rotate(-0 759.634188 372.011618)">213.8 min</text>
+   </g>
+   <g id="patch_49">
+    <path d="M 568.850688 397.223424 
+L 654.07487 397.223424 
+Q 655.925558 397.223424 655.925558 395.51616 
+L 655.925558 384.1344 
+Q 655.925558 382.427136 654.07487 382.427136 
+L 568.850688 382.427136 
+Q 567 382.427136 567 384.1344 
+L 567 395.51616 
+Q 567 397.223424 568.850688 397.223424 
+z
+" clip-path="url(#pfadc97ffaa)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="662.711414" y="392.202128" transform="rotate(-0 662.711414 392.202128)">102.3 min</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #a63429" x="580.88016" y="431.89576" transform="rotate(-0 580.88016 431.89576)">88 context compactions in pi vanilla</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="580.88016" y="450.778345" transform="rotate(-0 580.88016 450.778345)">Versus fresh per-step sessions in pi-lite (15–28K peak).</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8b11aa5c3d">
+   <rect x="0" y="0" width="907.2" height="547.2"/>
+  </clipPath>
+  <clipPath id="pc1703e5764">
+   <rect x="86.184" y="172.368" width="449.064" height="298.224"/>
+  </clipPath>
+  <clipPath id="pfadc97ffaa">
+   <rect x="567" y="177.84" width="308.448" height="284.544"/>
+  </clipPath>
+ </defs>
+</svg>
