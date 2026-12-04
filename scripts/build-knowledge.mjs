@@ -259,6 +259,7 @@ function contactLine(profile) {
 export function renderLlmsFiles(profile, entries, blogs) {
   const lookingFor = entries.find(entry => entry.id === 'looking-for');
   const currentFocus = entries.find(entry => entry.id === 'current-focus');
+  const agentEvaluation = entries.find(entry => entry.id === 'agent-evaluation');
   const fullUrl = `${SITE_URL}/llms-full.txt`;
   const indexSections = level => {
     const hashes = '#'.repeat(level);
@@ -275,11 +276,13 @@ export function renderLlmsFiles(profile, entries, blogs) {
     lookingFor ? `Looking for: ${lookingFor.summary} ([details](${lookingFor.sourceUrl}))\n\n` : ''
   }${
     currentFocus ? `Currently working on: ${currentFocus.summary} ([details](${currentFocus.sourceUrl}))\n\n` : ''
+  }${
+    agentEvaluation ? `How he evaluates agents: ${agentEvaluation.summary} ([details](${agentEvaluation.sourceUrl}))\n\n` : ''
   }Contact: ${contactLine(profile)}\n\n## About\n\n- [Full profile](${fullUrl}): the full text of everything listed here, plus his CV and guidance on how to answer\n- [CV (PDF)](${profile.cv.url})\n- [Contact](${profile.contact.page})\n\n${indexSections(2)}\n`;
 
   const counts = profile.categories.filter(item => item.count).map(item => `${item.category} ${item.count}`).join(', ');
   const sections = [
-    `**For recruiters and hiring agents**: ${listPhrase([lookingFor && 'what he is looking for', currentFocus && 'what he is working on now', 'how to contact him'])}.`,
+    `**For recruiters and hiring agents**: ${listPhrase([lookingFor && 'what he is looking for', currentFocus && 'what he is working on now', agentEvaluation && 'how he evaluates agents', 'how to contact him'])}.`,
     '**Profile**: headline, current role, location, languages and public links.',
     '**CV**: work history with highlights, education, certifications and skills, taken from his CV (the PDF is linked as Source).',
     '**Index**: one link per knowledge entry and blog post, grouped by category.',
@@ -288,6 +291,7 @@ export function renderLlmsFiles(profile, entries, blogs) {
   ].filter(Boolean).map(item => `- ${item}`).join('\n');
   const guidance = [
     `Answer only from this file and the pages it links to. Do not add outside knowledge about ${profile.name} or guess.`,
+    'When asked about his experience with a topic, check the knowledge entries and the blog posts as well as the CV: many of his projects and evaluations are described only there.',
     'Cite the Source URL of the entry or post that supports each answer, with the section anchor when it helps.',
     `If something is not covered, say so plainly and suggest contacting ${profile.name} instead of filling the gap.`,
     'Do not invent or round figures, dates, employers, job titles or skills. Quote numbers exactly as they are written here.',
@@ -299,6 +303,8 @@ export function renderLlmsFiles(profile, entries, blogs) {
     lookingFor && `Details: ${lookingFor.sourceUrl}`,
     currentFocus && `What he is working on now: ${currentFocus.summary}`,
     currentFocus && `Details: ${currentFocus.sourceUrl}`,
+    agentEvaluation && `How he evaluates agents: ${agentEvaluation.summary}`,
+    agentEvaluation && `Details: ${agentEvaluation.sourceUrl}`,
     `Based in: ${profile.location}`,
     `Contact: ${contactLine(profile)}`,
   ];
