@@ -1,0 +1,4 @@
+arm,hidden_tests_pass,hidden_tests_total,related_tests_pass,related_tests_total,total_cost_usd,cost_per_task_usd,total_cache_read_m,mean_cache_read_k,mean_opus_turns,total_wall_min,mean_wall_min,local_gpu_reqs
+Opus 5.5 solo,60,60,7953,7955,15.61,1.73,27.01,3001,54.2,40.8,4.5,0
+Opus + Inkling via MCP,60,60,7918,7920,7.39,0.82,6.47,718,18.8,125.5,13.9,~400
+homelab-llm (Rust CLI + Bash-only),60,60,7931,7931,6.46,0.72,4.32,480,15.1,102.3,11.4,453

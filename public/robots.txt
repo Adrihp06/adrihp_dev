@@ -1,0 +1,6 @@
+# All crawlers, including AI assistants and agents, are welcome.
+# Profile summary for language models: https://adrihp.dev/llms.txt
+# Full text (CV, projects, blog posts): https://adrihp.dev/llms-full.txt
+User-agent: *
+Allow: /
+Disallow: /admin/

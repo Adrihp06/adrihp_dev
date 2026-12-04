@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="907.2pt" height="540pt" viewBox="0 0 907.2 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T11:28:24.768208</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540 
+L 907.2 540 
+L 907.2 0 
+L 0 0 
+z
+" style="fill: #faf8f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.752 28.08 
+L 875.448 28.08 
+L 875.448 25.65 
+L 31.752 25.65 
+z
+" clip-path="url(#p82582c14e5)" style="fill: #1c1917"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 31.752 108.81 
+L 41.7312 108.81 
+L 41.7312 101.79 
+L 31.752 101.79 
+z
+" clip-path="url(#p82582c14e5)" style="fill: #1f5b48"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 196.8624 108.81 
+L 206.8416 108.81 
+L 206.8416 101.79 
+L 196.8624 101.79 
+z
+" clip-path="url(#p82582c14e5)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 351.81216 108.81 
+L 361.79136 108.81 
+L 361.79136 101.79 
+L 351.81216 101.79 
+z
+" clip-path="url(#p82582c14e5)" style="fill: #a63429"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 31.752 505.44 
+L 875.448 505.44 
+" clip-path="url(#p82582c14e5)" style="fill: none; stroke: #d9d2c5; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 31.752 159.3 
+L 498.96 159.3 
+" clip-path="url(#p82582c14e5)" style="fill: none; stroke: #d9d2c5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 530.712 159.3 
+L 875.448 159.3 
+" clip-path="url(#p82582c14e5)" style="fill: none; stroke: #d9d2c5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="43.377891" transform="rotate(-0 31.752 43.377891)">FIGURE 1 · LOCAL HARDWARE LANDSCAPE</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 18.2px; font-family: 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times New Roman', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #1c1917" x="31.752" y="69.528445" transform="rotate(-0 31.752 69.528445)">Memory capacity does not equal token generation speed</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="31.752" y="89.512066" transform="rotate(-0 31.752 89.512066)">Memory bandwidth across consumer GPUs and unified workstations (Dec 2026) versus open-weight model footprints</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="46.2672" y="107.53432" transform="rotate(-0 46.2672 107.53432)">Chosen setup / this study</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="211.3776" y="107.53432" transform="rotate(-0 211.3776 107.53432)">Other market references</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="366.32736" y="107.53432" transform="rotate(-0 366.32736 107.53432)">Bandwidth bottleneck / off consumer scale</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="31.752" y="522.176379" transform="rotate(-0 31.752 522.176379)">Sources: official NVIDIA, AMD, Intel, Apple, and Amazon-FMR/Ergo specs (Dec 2026); VRAM measured on RTX 4080 with InklingEngine v0.3.0.</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #78716c" x="875.448" y="522.176055" transform="rotate(-0 875.448 522.176055)">LOCAL AI · PART 1 · DEC 2026</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="138.186234" transform="rotate(-0 31.752 138.186234)">A. Memory bandwidth (GB/s)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="31.752" y="152.410641" transform="rotate(-0 31.752 152.410641)">Physical ceiling governing single-stream decode speed</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="487.284223" transform="rotate(-0 31.752 487.284223)">A 2022 RTX 4080 delivers &gt;2.6x the memory bandwidth of DGX Spark and Strix Halo.</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="530.712" y="138.186234" transform="rotate(-0 530.712 138.186234)">B. Open weights vs. VRAM footprint</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="530.712" y="152.410641" transform="rotate(-0 530.712 152.410641)">Memory needed for weights alone (excluding KV cache)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #a63429" x="530.712" y="487.284223" transform="rotate(-0 530.712 487.284223)">626 GB demands &gt;€10k: open weights does not mean local AI.</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_4">
+    <path d="M 136.979027 179.139452 
+L 136.979027 453.740548 
+" clip-path="url(#p05bf022b13)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #eae4d8; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 242.206054 179.139452 
+L 242.206054 453.740548 
+" clip-path="url(#p05bf022b13)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #eae4d8; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 347.433081 179.139452 
+L 347.433081 453.740548 
+" clip-path="url(#p05bf022b13)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #eae4d8; stroke-width: 0.8"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #78716c" x="136.979027" y="466.280301" transform="rotate(-0 136.979027 466.280301)">500</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #78716c" x="242.206054" y="466.280301" transform="rotate(-0 242.206054 466.280301)">1,000</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #78716c" x="347.433081" y="466.280301" transform="rotate(-0 347.433081 466.280301)">1,500</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="178.147237" transform="rotate(-0 31.752 178.147237)">RTX 5090 · 32 GB GDDR7</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #78716c" x="494.750919" y="178.435518" transform="rotate(-0 494.750919 178.435518)">5K–6.5K USD street</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 31.760418 189.088767 
+L 408.877247 189.088767 
+Q 408.885665 189.088767 408.885665 190.680658 
+L 408.885665 198.64011 
+Q 408.885665 200.232 408.877247 200.232 
+L 31.760418 200.232 
+Q 31.752 200.232 31.752 198.64011 
+L 31.752 190.680658 
+Q 31.752 189.088767 31.760418 189.088767 
+z
+" clip-path="url(#p05bf022b13)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="217.944497" transform="rotate(-0 31.752 217.944497)">RTX 4080 · 16 GB GDDR6X (test rig)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #78716c" x="494.750919" y="218.232779" transform="rotate(-0 494.750919 218.232779)">716.8 GB/s GDDR6X</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 31.760418 228.886027 
+L 182.639139 228.886027 
+Q 182.647557 228.886027 182.647557 230.477918 
+L 182.647557 238.43737 
+Q 182.647557 240.02926 182.639139 240.02926 
+L 31.760418 240.02926 
+Q 31.752 240.02926 31.752 238.43737 
+L 31.752 230.477918 
+Q 31.752 228.886027 31.760418 228.886027 
+z
+" clip-path="url(#p05bf022b13)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="257.741758" transform="rotate(-0 31.752 257.741758)">Radeon AI PRO R9700 · 32 GB</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #78716c" x="494.750919" y="258.030039" transform="rotate(-0 494.750919 258.030039)">ROCm 7.2</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 31.760418 268.683288 
+L 166.434176 268.683288 
+Q 166.442595 268.683288 166.442595 270.275178 
+L 166.442595 278.23463 
+Q 166.442595 279.826521 166.434176 279.826521 
+L 31.760418 279.826521 
+Q 31.752 279.826521 31.752 278.23463 
+L 31.752 270.275178 
+Q 31.752 268.683288 31.760418 268.683288 
+z
+" clip-path="url(#p05bf022b13)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="297.539018" transform="rotate(-0 31.752 297.539018)">Apple M5 Max · up to 128 GB</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #78716c" x="494.750919" y="297.827299" transform="rotate(-0 494.750919 297.827299)">MLX + Neural Accel.</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 31.760418 308.480548 
+L 160.962371 308.480548 
+Q 160.970789 308.480548 160.970789 310.072438 
+L 160.970789 318.03189 
+Q 160.970789 319.623781 160.962371 319.623781 
+L 31.760418 319.623781 
+Q 31.752 319.623781 31.752 318.03189 
+L 31.752 310.072438 
+Q 31.752 308.480548 31.760418 308.480548 
+z
+" clip-path="url(#p05bf022b13)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="337.336278" transform="rotate(-0 31.752 337.336278)">Intel Arc Pro B60 · 24 GB</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #78716c" x="494.750919" y="337.624559" transform="rotate(-0 494.750919 337.624559)">Maturing software</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 31.760418 348.277808 
+L 127.71063 348.277808 
+Q 127.719049 348.277808 127.719049 349.869699 
+L 127.719049 357.829151 
+Q 127.719049 359.421041 127.71063 359.421041 
+L 31.760418 359.421041 
+Q 31.752 359.421041 31.752 357.829151 
+L 31.752 349.869699 
+Q 31.752 348.277808 31.760418 348.277808 
+z
+" clip-path="url(#p05bf022b13)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="377.133538" transform="rotate(-0 31.752 377.133538)">NVIDIA DGX Spark · 128 GB unified</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #a63429" x="494.750919" y="377.42182" transform="rotate(-0 494.750919 377.42182)">256-bit LPDDR5x bus</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 31.760418 388.075068 
+L 89.197539 388.075068 
+Q 89.205957 388.075068 89.205957 389.666959 
+L 89.205957 397.626411 
+Q 89.205957 399.218301 89.197539 399.218301 
+L 31.760418 399.218301 
+Q 31.752 399.218301 31.752 397.626411 
+L 31.752 389.666959 
+Q 31.752 388.075068 31.760418 388.075068 
+z
+" clip-path="url(#p05bf022b13)" style="fill: #a63429"/>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="416.930799" transform="rotate(-0 31.752 416.930799)">AMD Ryzen AI Max+ 395 · 128 GB</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #a63429" x="494.750919" y="417.21908" transform="rotate(-0 494.750919 417.21908)">~215 GB/s sustained</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 31.760418 427.872329 
+L 85.61982 427.872329 
+Q 85.628238 427.872329 85.628238 429.464219 
+L 85.628238 437.423671 
+Q 85.628238 439.015562 85.61982 439.015562 
+L 31.760418 439.015562 
+Q 31.752 439.015562 31.752 437.423671 
+L 31.752 429.464219 
+Q 31.752 427.872329 31.760418 427.872329 
+z
+" clip-path="url(#p05bf022b13)" style="fill: #a63429"/>
+   </g>
+   <g id="text_32">
+    <g id="patch_13">
+     <path d="M 414.663195 199.967384 
+L 468.953913 199.967384 
+L 468.953913 189.353384 
+L 414.663195 189.353384 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="415.620195" y="196.920344" transform="rotate(-0 415.620195 196.920344)">1,792 GB/s</text>
+   </g>
+   <g id="text_33">
+    <g id="patch_14">
+     <path d="M 188.425086 239.764644 
+L 232.240461 239.764644 
+L 232.240461 229.150644 
+L 188.425086 229.150644 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="189.382086" y="236.717605" transform="rotate(-0 189.382086 236.717605)">717 GB/s</text>
+   </g>
+   <g id="text_34">
+    <g id="patch_15">
+     <path d="M 172.220124 279.561904 
+L 216.035499 279.561904 
+L 216.035499 268.947904 
+L 172.220124 268.947904 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="173.177124" y="276.514865" transform="rotate(-0 173.177124 276.514865)">640 GB/s</text>
+   </g>
+   <g id="text_35">
+    <g id="patch_16">
+     <path d="M 166.748319 319.359164 
+L 210.563694 319.359164 
+L 210.563694 308.745164 
+L 166.748319 308.745164 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="167.705319" y="316.312125" transform="rotate(-0 167.705319 316.312125)">614 GB/s</text>
+   </g>
+   <g id="text_36">
+    <g id="patch_17">
+     <path d="M 133.496578 359.156425 
+L 177.311953 359.156425 
+L 177.311953 348.542425 
+L 133.496578 348.542425 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="134.453578" y="356.109386" transform="rotate(-0 134.453578 356.109386)">456 GB/s</text>
+   </g>
+   <g id="text_37">
+    <g id="patch_18">
+     <path d="M 94.983486 398.953685 
+L 138.798861 398.953685 
+L 138.798861 388.339685 
+L 94.983486 388.339685 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #a63429" x="95.940486" y="395.906646" transform="rotate(-0 95.940486 395.906646)">273 GB/s</text>
+   </g>
+   <g id="text_38">
+    <g id="patch_19">
+     <path d="M 91.405768 438.750945 
+L 135.221143 438.750945 
+L 135.221143 428.136945 
+L 91.405768 428.136945 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #a63429" x="92.362768" y="435.703906" transform="rotate(-0 92.362768 435.703906)">256 GB/s</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_20">
+    <path d="M 530.712 176.61028 
+L 875.448 176.61028 
+L 875.448 251.54815 
+L 530.712 251.54815 
+z
+" clip-path="url(#p41489c61d5)" style="fill: #f6eae6"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 530.712 176.61028 
+L 535.538304 176.61028 
+L 535.538304 251.54815 
+L 530.712 251.54815 
+z
+" clip-path="url(#p41489c61d5)" style="fill: #a63429"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 641.02752 287.388 
+L 641.02752 439.978879 
+" clip-path="url(#p41489c61d5)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #78716c; stroke-opacity: 0.8"/>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #a63429" x="545.190912" y="196.872606" transform="rotate(-0 545.190912 196.872606)">Amazon Ergo (1.1T MoE · 55B active · Dec 2026)</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="545.190912" y="215.118744" transform="rotate(-0 545.190912 215.118744)">BF16: 2.22 TB · MXFP8: 1.17 TB · MXFP4 (4-bit): 626–658 GB</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 545.328806 227.383402 
+L 862.210138 227.383402 
+Q 862.348032 227.383402 862.348032 229.555514 
+L 862.348032 238.786991 
+Q 862.348032 240.959103 862.210138 240.959103 
+L 545.328806 240.959103 
+Q 545.190912 240.959103 545.190912 238.786991 
+L 545.190912 229.555514 
+Q 545.190912 227.383402 545.328806 227.383402 
+z
+" clip-path="url(#p41489c61d5)" style="fill: #a63429"/>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="530.712" y="274.261652" transform="rotate(-0 530.712 274.261652)">CONSUMER SCALE (0 – 32 GiB VRAM)</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #78716c" x="641.02752" y="454.127065" transform="rotate(-0 641.02752 454.127065)">16 GiB limit</text>
+   </g>
+   <g id="patch_23">
+    <path d="M 530.849894 308.294579 
+L 675.363226 308.294579 
+Q 675.50112 308.294579 675.50112 310.466692 
+L 675.50112 320.784224 
+Q 675.50112 322.956336 675.363226 322.956336 
+L 530.849894 322.956336 
+Q 530.712 322.956336 530.712 320.784224 
+L 530.712 310.466692 
+Q 530.712 308.294579 530.849894 308.294579 
+z
+" clip-path="url(#p41489c61d5)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 530.849894 357.167103 
+L 654.679066 357.167103 
+Q 654.81696 357.167103 654.81696 359.339215 
+L 654.81696 369.656748 
+Q 654.81696 371.82886 654.679066 371.82886 
+L 530.849894 371.82886 
+Q 530.712 371.82886 530.712 369.656748 
+L 530.712 359.339215 
+Q 530.712 357.167103 530.849894 357.167103 
+z
+" clip-path="url(#p41489c61d5)" style="fill: #a63429"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 530.849894 406.039626 
+L 620.205466 406.039626 
+Q 620.34336 406.039626 620.34336 408.211738 
+L 620.34336 418.529271 
+Q 620.34336 420.701383 620.205466 420.701383 
+L 530.849894 420.701383 
+Q 530.712 420.701383 530.712 418.529271 
+L 530.712 408.211738 
+Q 530.712 406.039626 530.849894 406.039626 
+z
+" clip-path="url(#p41489c61d5)" style="fill: #1f5b48"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 622.170461 406.039626 
+L 637.132003 406.039626 
+Q 637.235424 406.039626 637.235424 407.66871 
+L 637.235424 419.072299 
+Q 637.235424 420.701383 637.132003 420.701383 
+L 622.170461 420.701383 
+Q 622.06704 420.701383 622.06704 419.072299 
+L 622.06704 407.66871 
+Q 622.06704 406.039626 622.170461 406.039626 
+z
+" clip-path="url(#p41489c61d5)" style="fill: #b8cfc5"/>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 7.7px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="703.08" y="236.171748" transform="rotate(-0 703.08 236.171748)">~40× a 16 GiB GPU (off consumer scale)</text>
+   </g>
+   <g id="text_44">
+    <g id="patch_27">
+     <path d="M 529.938 299.022561 
+L 687.50075 299.022561 
+L 687.50075 288.873889 
+L 529.938 288.873889 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="530.712" y="296.182545" transform="rotate(-0 530.712 296.182545)">Inkling 2 Mini native (NVFP4/MXFP8)</text>
+   </g>
+   <g id="text_45">
+    <g id="patch_28">
+     <path d="M 682.295312 320.365458 
+L 769.484156 320.365458 
+L 769.484156 310.885458 
+L 682.295312 310.885458 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #6b655c" x="683.085312" y="317.677606" transform="rotate(-0 683.085312 317.677606)">21 GB · 32 GB rec.</text>
+   </g>
+   <g id="text_46">
+    <g id="patch_29">
+     <path d="M 529.938 347.895084 
+L 687.100312 347.895084 
+L 687.100312 337.746412 
+L 529.938 337.746412 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="530.712" y="345.055068" transform="rotate(-0 530.712 345.055068)">Inkling 2 Mini UD-Q4_K_XL (Unsloth)</text>
+   </g>
+   <g id="text_47">
+    <g id="patch_30">
+     <path d="M 661.611152 369.259274 
+L 763.068136 369.259274 
+L 763.068136 359.736688 
+L 661.611152 359.736688 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #a63429" x="662.401152" y="366.571423" transform="rotate(-0 662.401152 366.571423)">18 GB · spills to RAM</text>
+   </g>
+   <g id="text_48">
+    <g id="patch_31">
+     <path d="M 529.938 396.767607 
+L 696.623469 396.767607 
+L 696.623469 386.618936 
+L 529.938 386.618936 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="530.712" y="393.927592" transform="rotate(-0 530.712 393.927592)">Inkling 2 Mini UD-Q3_K_XL + LoRA</text>
+   </g>
+   <g id="text_49">
+    <g id="patch_32">
+     <path d="M 643.340144 418.110505 
+L 740.041081 418.110505 
+L 740.041081 408.630505 
+L 643.340144 408.630505 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="644.130144" y="415.422653" transform="rotate(-0 644.130144 415.422653)">13.0 + 2.2 KV = 15.2</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p82582c14e5">
+   <rect x="0" y="0" width="907.2" height="540"/>
+  </clipPath>
+  <clipPath id="p05bf022b13">
+   <rect x="31.752" y="171.18" width="467.208" height="290.52"/>
+  </clipPath>
+  <clipPath id="p41489c61d5">
+   <rect x="530.712" y="171.18" width="344.736" height="290.52"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "title": "Three Real Benchmarks and the Economic Verdict: Does a Local RTX 4080 Pay Off Against Cheap Open-Weight APIs?",
+  "title_es": "Tres benchmarks reales y el veredicto económico: ¿compensa una RTX 4080 local frente a APIs baratas de pesos abiertos?",
+  "subtitle": "Outside our own repo the hybrid setup cuts cost sharply but loses accuracy on long tasks, and at today's hardware prices a cheap API still comes out ahead.",
+  "subtitle_es": "Fuera de nuestro repo el sistema híbrido ahorra mucho coste pero pierde precisión en tareas largas, y a los precios actuales de hardware una API barata sigue ganando.",
+  "seo_title": "Hybrid Local AI Benchmarks (SWE-bench Pro V2, Terminal-Bench v4.1, Travel Ruter) and Economics",
+  "seo_description": "Audited evaluation of homelab-llm on SWE-bench Pro V2, Terminal-Bench v4.1.0, and Travel Ruter, plus whole-system electricity and €2,500 rig economics vs. DeepSeek, OpenCode Go, and NanoGPT.",
+  "suggested_topics": [
+    "AI Benchmarks",
+    "SWE-bench",
+    "Terminal-Bench",
+    "Local AI",
+    "LLM Economics"
+  ],
+  "language": "en",
+  "languages_available": ["en", "es"],
+  "series": {
+    "name": "Local Hybrid AI on Consumer Hardware",
+    "part": 3,
+    "total": 3
+  },
+  "status": "prepared locally; ready for published.json; not published",
+  "canonical_url": null,
+  "evidence_availability": "Reproducibility tables in web/data/; figure generator in web/draw_figures.py",
+  "slug": "local-ai-hybrid-benchmarks-economics-vs-cheap-apis",
+  "published_at": null,
+  "author": "Adrián Hernández Padrón",
+  "cover_image": "images/figure-04-economics-local-vs-subscriptions-en.png",
+  "cover_note": "36-month cumulative cost comparison of a €2,500 local rig versus DeepSeek API and open-weight subscriptions."
+}

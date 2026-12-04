@@ -1,0 +1,6 @@
+harness,model,issue_804_hidden,issue_804_time_min,issue_2521_hidden,issue_2521_time_min,notes
+Vanilla pi,Inkling 2 Mini UD-IQ3_XXS,3/3,17-29,"0/5, 0/5, 1/5 (no commit)",45.0,220 turns reading files without starting edits
+pi + gentle-pi,Inkling 2 Mini UD-IQ3_XXS,0/3,14.7,0/5 (no commit),45.0,Prompt (~23K) starved 60K context; 161 bash calls without touching screens
+pi + jeito,Inkling 2 Mini UD-IQ3_XXS,3/3,14.1,0/5 (no commit),45.1,~8 min cold index; edited backend unnecessarily; 328 turns; broken typecheck
+pi + method,Inkling 2 Mini UD-IQ3_XXS,3/3,11.2,0-5/5 (avg ~2.5/5; 1 commit in 4 runs),44-45,Mandatory plan + bounded scope + intact reasoning; edited all 5 screens cleanly
+Frontier reference,Claude Opus 5.5 solo,3/3,~4,5/5 (committed),11-13,Designed shared component first and wired screens consistently
