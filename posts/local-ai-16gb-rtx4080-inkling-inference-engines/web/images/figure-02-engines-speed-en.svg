@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="907.2pt" height="540pt" viewBox="0 0 907.2 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T11:28:25.045171</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540 
+L 907.2 540 
+L 907.2 0 
+L 0 0 
+z
+" style="fill: #faf8f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.752 28.08 
+L 875.448 28.08 
+L 875.448 25.65 
+L 31.752 25.65 
+z
+" clip-path="url(#p06dd1182c7)" style="fill: #1c1917"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 31.752 108.81 
+L 41.7312 108.81 
+L 41.7312 101.79 
+L 31.752 101.79 
+z
+" clip-path="url(#p06dd1182c7)" style="fill: #1f5b48"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 252.74592 108.81 
+L 262.72512 108.81 
+L 262.72512 101.79 
+L 252.74592 101.79 
+z
+" clip-path="url(#p06dd1182c7)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 448.33824 108.81 
+L 458.31744 108.81 
+L 458.31744 101.79 
+L 448.33824 101.79 
+z
+" clip-path="url(#p06dd1182c7)" style="fill: #a63429"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 31.752 505.44 
+L 875.448 505.44 
+" clip-path="url(#p06dd1182c7)" style="fill: none; stroke: #d9d2c5; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="43.377891" transform="rotate(-0 31.752 43.377891)">FIGURE 2 · INFERENCE ENGINES ON RTX 4080 (16 GIB)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 18.2px; font-family: 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times New Roman', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #1c1917" x="31.752" y="69.528445" transform="rotate(-0 31.752 69.528445)">Custom engine + 100% VRAM: 33.5 to 124.2 t/s (1.5× pure engine gain)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="31.752" y="89.512066" transform="rotate(-0 31.752 89.512066)">Inkling 2 Mini on a real repo prompt (10.8–12.1K tokens, Timeline.tsx, temp 1.0) · dashed line: 70 t/s target</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="46.2672" y="107.53432" transform="rotate(-0 46.2672 107.53432)">Chosen engine (100% GPU, UD-IQ3_XXS)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="267.26112" y="107.53432" transform="rotate(-0 267.26112 107.53432)">Working alternative or baseline</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="462.85344" y="107.53432" transform="rotate(-0 462.85344 107.53432)">Long-context hang or collapse</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="31.752" y="522.176379" transform="rotate(-0 31.752 522.176379)">Same-GPU reference: tuned Ornith 1.5 35B-A3B on llama.cpp: 92.0 t/s decode and 2,851 t/s prefill. Tintero &amp; Atomic could not run on CUDA.</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #78716c" x="875.448" y="522.176055" transform="rotate(-0 875.448 522.176055)">LOCAL AI · PART 1 · DEC 2026</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="492.684223" transform="rotate(-0 31.752 492.684223)">At identical UD-IQ3_XXS in VRAM, InklingEngine beats llama.cpp by ~1.5× decode and ~2.2× prefill.</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_2">
+    <path d="M 31.752 184.494767 
+L 875.448 184.494767 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke: #eae4d8; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 31.752 223.738953 
+L 875.448 223.738953 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke: #eae4d8; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 31.752 262.98314 
+L 875.448 262.98314 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke: #eae4d8; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 31.752 302.227326 
+L 875.448 302.227326 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke: #eae4d8; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 31.752 341.471512 
+L 875.448 341.471512 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke: #eae4d8; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 31.752 380.715698 
+L 875.448 380.715698 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke: #eae4d8; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 31.752 419.959884 
+L 875.448 419.959884 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke: #eae4d8; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 447.27228 149.959884 
+L 447.27228 458.026744 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #eae4d8; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 521.09568 149.959884 
+L 521.09568 458.026744 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #eae4d8; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 709.239888 149.959884 
+L 709.239888 458.026744 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #eae4d8; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 783.485136 149.959884 
+L 783.485136 458.026744 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #eae4d8; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 31.752 148.390116 
+L 875.448 148.390116 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke: #d9d2c5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 476.80164 149.959884 
+L 476.80164 459.20407 
+" clip-path="url(#p11c7675c3e)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #78716c; stroke-opacity: 0.85"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="31.752" y="142.330868" transform="rotate(-0 31.752 142.330868)">ENGINE &amp; CONFIGURATION</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="373.44888" y="142.330868" transform="rotate(-0 373.44888 142.330868)">DECODE (TOK/S)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="634.99464" y="142.330868" transform="rotate(-0 634.99464 142.330868)">PREFILL (TOK/S)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #78716c" x="476.80164" y="472.346148" transform="rotate(-0 476.80164 472.346148)">70 t/s target</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="163.312478" transform="rotate(-0 31.752 163.312478)">InklingEngine v0.3.0 · UD-IQ3_XXS (128K)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="31.752" y="174.381527" transform="rotate(-0 31.752 174.381527)">100% GPU · winner · 97.3 t/s at 122K</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 373.786358 157.416279 
+L 556.488727 157.416279 
+Q 556.826206 157.416279 556.826206 158.986047 
+L 556.826206 169.189535 
+Q 556.826206 170.759302 556.488727 170.759302 
+L 373.786358 170.759302 
+Q 373.44888 170.759302 373.44888 169.189535 
+L 373.44888 158.986047 
+Q 373.44888 157.416279 373.786358 157.416279 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #1f5b48"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 635.332118 157.416279 
+L 810.952503 157.416279 
+Q 811.289981 157.416279 811.289981 158.986047 
+L 811.289981 169.189535 
+Q 811.289981 170.759302 810.952503 170.759302 
+L 635.332118 170.759302 
+Q 634.99464 170.759302 634.99464 169.189535 
+L 634.99464 158.986047 
+Q 634.99464 157.416279 635.332118 157.416279 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="202.556665" transform="rotate(-0 31.752 202.556665)">Unsloth llama.cpp b12649 · UD-IQ3_XXS</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="31.752" y="213.625713" transform="rotate(-0 31.752 213.625713)">100% GPU · same quant (−1.5× vs winner)</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 373.786358 196.660465 
+L 496.39648 196.660465 
+Q 496.733958 196.660465 496.733958 198.230233 
+L 496.733958 208.433721 
+Q 496.733958 210.003488 496.39648 210.003488 
+L 373.786358 210.003488 
+Q 373.44888 210.003488 373.44888 208.433721 
+L 373.44888 198.230233 
+Q 373.44888 196.660465 373.786358 196.660465 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 635.332118 196.660465 
+L 716.326934 196.660465 
+Q 716.664413 196.660465 716.664413 198.230233 
+L 716.664413 208.433721 
+Q 716.664413 210.003488 716.326934 210.003488 
+L 635.332118 210.003488 
+Q 634.99464 210.003488 634.99464 208.433721 
+L 634.99464 198.230233 
+Q 634.99464 196.660465 635.332118 196.660465 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="241.800851" transform="rotate(-0 31.752 241.800851)">maya-ik2 · Q4_K_XL (pinned RAM)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="31.752" y="252.869899" transform="rotate(-0 31.752 252.869899)">Best Q4 · VRAM cache · 52.2 t/s at 123K</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 373.786358 235.904651 
+L 482.812974 235.904651 
+Q 483.150452 235.904651 483.150452 237.474419 
+L 483.150452 247.677907 
+Q 483.150452 249.247674 482.812974 249.247674 
+L 373.786358 249.247674 
+Q 373.44888 249.247674 373.44888 247.677907 
+L 373.44888 237.474419 
+Q 373.44888 235.904651 373.786358 235.904651 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 635.332118 235.904651 
+L 699.250527 235.904651 
+Q 699.588006 235.904651 699.588006 237.474419 
+L 699.588006 247.677907 
+Q 699.588006 249.247674 699.250527 249.247674 
+L 635.332118 249.247674 
+Q 634.99464 249.247674 634.99464 247.677907 
+L 634.99464 237.474419 
+Q 634.99464 235.904651 635.332118 235.904651 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="281.045037" transform="rotate(-0 31.752 281.045037)">InklingEngine v0.3.0 · Q4_K_XL (offload)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #a63429" x="31.752" y="292.114085" transform="rotate(-0 31.752 292.114085)">Hung &gt;17 min on 95.6K prompt</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 373.786358 275.148837 
+L 469.081822 275.148837 
+Q 469.4193 275.148837 469.4193 276.718605 
+L 469.4193 286.922093 
+Q 469.4193 288.49186 469.081822 288.49186 
+L 373.786358 288.49186 
+Q 373.44888 288.49186 373.44888 286.922093 
+L 373.44888 276.718605 
+Q 373.44888 275.148837 373.786358 275.148837 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #a63429"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 635.332118 275.148837 
+L 758.535358 275.148837 
+Q 758.872836 275.148837 758.872836 276.718605 
+L 758.872836 286.922093 
+Q 758.872836 288.49186 758.535358 288.49186 
+L 635.332118 288.49186 
+Q 634.99464 288.49186 634.99464 286.922093 
+L 634.99464 276.718605 
+Q 634.99464 275.148837 635.332118 275.148837 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #a63429"/>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="320.289223" transform="rotate(-0 31.752 320.289223)">llama.cpp b12649 · Q4 (--moe-cache 9.8 GB)</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="31.752" y="331.358271" transform="rotate(-0 31.752 331.358271)">No long-prompt collapse · prefill 300–790 t/s</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 373.786358 314.393023 
+L 466.128886 314.393023 
+Q 466.466364 314.393023 466.466364 315.962791 
+L 466.466364 326.166279 
+Q 466.466364 327.736047 466.128886 327.736047 
+L 373.786358 327.736047 
+Q 373.44888 327.736047 373.44888 326.166279 
+L 373.44888 315.962791 
+Q 373.44888 314.393023 373.786358 314.393023 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 635.332118 314.393023 
+L 654.888992 314.393023 
+Q 655.22647 314.393023 655.22647 315.962791 
+L 655.22647 326.166279 
+Q 655.22647 327.736047 654.888992 327.736047 
+L 635.332118 327.736047 
+Q 634.99464 327.736047 634.99464 326.166279 
+L 634.99464 315.962791 
+Q 634.99464 314.393023 635.332118 314.393023 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="359.533409" transform="rotate(-0 31.752 359.533409)">Unsloth llama.cpp b12649 · Q4 (-ot)</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #a63429" x="31.752" y="370.602457" transform="rotate(-0 31.752 370.602457)">Collapsed to 1.06 t/s at 95.6K</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 373.786358 353.637209 
+L 453.874201 353.637209 
+Q 454.21168 353.637209 454.21168 355.206977 
+L 454.21168 365.410465 
+Q 454.21168 366.980233 453.874201 366.980233 
+L 373.786358 366.980233 
+Q 373.44888 366.980233 373.44888 365.410465 
+L 373.44888 355.206977 
+Q 373.44888 353.637209 373.786358 353.637209 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #a63429"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 635.332118 353.637209 
+L 672.151012 353.637209 
+Q 672.48849 353.637209 672.48849 355.206977 
+L 672.48849 365.410465 
+Q 672.48849 366.980233 672.151012 366.980233 
+L 635.332118 366.980233 
+Q 634.99464 366.980233 634.99464 365.410465 
+L 634.99464 355.206977 
+Q 634.99464 353.637209 635.332118 353.637209 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #a63429"/>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="398.777595" transform="rotate(-0 31.752 398.777595)">Strata v0.2.19 + 219L patch (SQ-15)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="31.752" y="409.846643" transform="rotate(-0 31.752 409.846643)">GPU DMA · stock OOM &gt;24K</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 373.786358 392.881395 
+L 441.47187 392.881395 
+Q 441.809348 392.881395 441.809348 394.451163 
+L 441.809348 404.654651 
+Q 441.809348 406.224419 441.47187 406.224419 
+L 373.786358 406.224419 
+Q 373.44888 406.224419 373.44888 404.654651 
+L 373.44888 394.451163 
+Q 373.44888 392.881395 373.786358 392.881395 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 635.332118 392.881395 
+L 714.470803 392.881395 
+Q 714.808282 392.881395 714.808282 394.451163 
+L 714.808282 404.654651 
+Q 714.808282 406.224419 714.470803 406.224419 
+L 635.332118 406.224419 
+Q 634.99464 406.224419 634.99464 404.654651 
+L 634.99464 394.451163 
+Q 634.99464 392.881395 635.332118 392.881395 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="438.021781" transform="rotate(-0 31.752 438.021781)">Unsloth llama.cpp b12588 · Q4 (--fit)</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="31.752" y="449.090829" transform="rotate(-0 31.752 449.090829)">Initial baseline (experts spilled to RAM)</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 373.786358 432.125581 
+L 422.57308 432.125581 
+Q 422.910558 432.125581 422.910558 433.695349 
+L 422.910558 443.898837 
+Q 422.910558 445.468605 422.57308 445.468605 
+L 373.786358 445.468605 
+Q 373.44888 445.468605 373.44888 443.898837 
+L 373.44888 433.695349 
+Q 373.44888 432.125581 373.786358 432.125581 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #aca59b"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 635.332118 432.125581 
+L 656.00267 432.125581 
+Q 656.340149 432.125581 656.340149 433.695349 
+L 656.340149 443.898837 
+Q 656.340149 445.468605 656.00267 445.468605 
+L 635.332118 445.468605 
+Q 634.99464 445.468605 634.99464 443.898837 
+L 634.99464 433.695349 
+Q 634.99464 432.125581 635.332118 432.125581 
+z
+" clip-path="url(#p11c7675c3e)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_30">
+    <g id="patch_22">
+     <path d="M 563.196622 169.338791 
+L 591.589012 169.338791 
+L 591.589012 158.836791 
+L 563.196622 158.836791 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="563.997622" y="166.399705" transform="rotate(-0 563.997622 166.399705)">124.2</text>
+   </g>
+   <g id="text_31">
+    <g id="patch_23">
+     <path d="M 817.660397 169.338791 
+L 846.052788 169.338791 
+L 846.052788 158.836791 
+L 817.660397 158.836791 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-weight: 700; font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="818.461397" y="166.399705" transform="rotate(-0 818.461397 166.399705)">4,749</text>
+   </g>
+   <g id="text_32">
+    <g id="patch_24">
+     <path d="M 503.104374 208.582977 
+L 526.138687 208.582977 
+L 526.138687 198.080977 
+L 503.104374 198.080977 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="503.905374" y="205.643891" transform="rotate(-0 503.905374 205.643891)">83.5</text>
+   </g>
+   <g id="text_33">
+    <g id="patch_25">
+     <path d="M 723.034829 208.582977 
+L 751.427219 208.582977 
+L 751.427219 198.080977 
+L 723.034829 198.080977 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="723.835829" y="205.643891" transform="rotate(-0 723.835829 205.643891)">2,200</text>
+   </g>
+   <g id="text_34">
+    <g id="patch_26">
+     <path d="M 489.520868 247.827163 
+L 512.555181 247.827163 
+L 512.555181 237.325163 
+L 489.520868 237.325163 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="490.321868" y="244.888077" transform="rotate(-0 490.321868 244.888077)">74.3</text>
+   </g>
+   <g id="text_35">
+    <g id="patch_27">
+     <path d="M 705.958422 247.827163 
+L 734.350812 247.827163 
+L 734.350812 237.325163 
+L 705.958422 237.325163 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="706.759422" y="244.888077" transform="rotate(-0 706.759422 244.888077)">1,740</text>
+   </g>
+   <g id="text_36">
+    <g id="patch_28">
+     <path d="M 475.789716 287.071349 
+L 498.824029 287.071349 
+L 498.824029 276.569349 
+L 475.789716 276.569349 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #a63429" x="476.590716" y="284.132263" transform="rotate(-0 476.590716 284.132263)">65.0</text>
+   </g>
+   <g id="text_37">
+    <g id="patch_29">
+     <path d="M 765.243252 287.071349 
+L 793.635643 287.071349 
+L 793.635643 276.569349 
+L 765.243252 276.569349 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #a63429" x="766.044252" y="284.132263" transform="rotate(-0 766.044252 284.132263)">3,337</text>
+   </g>
+   <g id="text_38">
+    <g id="patch_30">
+     <path d="M 472.83678 326.315535 
+L 495.871093 326.315535 
+L 495.871093 315.813535 
+L 472.83678 315.813535 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="473.63778" y="323.376449" transform="rotate(-0 473.63778 323.376449)">63.0</text>
+   </g>
+   <g id="text_39">
+    <g id="patch_31">
+     <path d="M 661.596886 326.315535 
+L 700.705433 326.315535 
+L 700.705433 315.813535 
+L 661.596886 315.813535 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="662.397886" y="323.376449" transform="rotate(-0 662.397886 323.376449)">300–790</text>
+   </g>
+   <g id="text_40">
+    <g id="patch_32">
+     <path d="M 460.582096 365.559721 
+L 483.616408 365.559721 
+L 483.616408 355.057721 
+L 460.582096 355.057721 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #a63429" x="461.383096" y="362.620635" transform="rotate(-0 461.383096 362.620635)">54.7</text>
+   </g>
+   <g id="text_41">
+    <g id="patch_33">
+     <path d="M 678.858906 365.559721 
+L 707.251297 365.559721 
+L 707.251297 355.057721 
+L 678.858906 355.057721 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #a63429" x="679.659906" y="362.620635" transform="rotate(-0 679.659906 362.620635)">1,010</text>
+   </g>
+   <g id="text_42">
+    <g id="patch_34">
+     <path d="M 448.179764 404.803907 
+L 471.214077 404.803907 
+L 471.214077 394.301907 
+L 448.179764 394.301907 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="448.980764" y="401.864821" transform="rotate(-0 448.980764 401.864821)">46.3</text>
+   </g>
+   <g id="text_43">
+    <g id="patch_35">
+     <path d="M 721.178698 404.803907 
+L 749.571088 404.803907 
+L 749.571088 394.301907 
+L 721.178698 394.301907 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="721.979698" y="401.864821" transform="rotate(-0 721.979698 401.864821)">2,150</text>
+   </g>
+   <g id="text_44">
+    <g id="patch_36">
+     <path d="M 429.280974 444.048093 
+L 452.315287 444.048093 
+L 452.315287 433.546093 
+L 429.280974 433.546093 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="430.081974" y="441.109007" transform="rotate(-0 430.081974 441.109007)">33.5</text>
+   </g>
+   <g id="text_45">
+    <g id="patch_37">
+     <path d="M 662.710565 444.048093 
+L 680.386799 444.048093 
+L 680.386799 433.546093 
+L 662.710565 433.546093 
+z
+" style="fill: #faf8f3"/>
+    </g>
+    <text style="font-size: 8.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="663.511565" y="441.109007" transform="rotate(-0 663.511565 441.109007)">575</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p06dd1182c7">
+   <rect x="0" y="0" width="907.2" height="540"/>
+  </clipPath>
+  <clipPath id="p11c7675c3e">
+   <rect x="31.752" y="132.3" width="843.696" height="337.5"/>
+  </clipPath>
+ </defs>
+</svg>

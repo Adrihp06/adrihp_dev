@@ -1,0 +1,30 @@
+{
+  "title": "Why the Harness Matters: Opus Orchestrating a Local Worker with pi-lite, and MCP vs. a Rust CLI",
+  "title_es": "Por qué importa el harness: Opus orquestando un worker local con pi-lite, y MCP frente a un CLI en Rust",
+  "subtitle": "The exact same local model jumps from 81.7% to 100% on hidden evaluation tests when Opus plans and pi-lite bounds each step; dropping MCP from the client trims another 12.6% off cost.",
+  "subtitle_es": "El mismo modelo local salta del 81,7 % al 100 % de tests ocultos cuando Opus planifica y pi-lite acota cada paso; quitar MCP del cliente recorta otro 12,6 % de coste.",
+  "seo_title": "Why the Harness Matters: homelab-llm, pi-lite, and MCP vs. Rust CLI",
+  "seo_description": "Controlled ablation of Inkling 2 Mini solo vs. orchestrated by Opus 5.5 in homelab-llm across nine production issues, plus MCP vs. a 395 KB Rust CLI in Bash-only mode.",
+  "suggested_topics": [
+    "AI Agents",
+    "Agent Harness",
+    "MCP",
+    "Rust",
+    "Local AI"
+  ],
+  "language": "en",
+  "languages_available": ["en", "es"],
+  "series": {
+    "name": "Local Hybrid AI on Consumer Hardware",
+    "part": 2,
+    "total": 3
+  },
+  "status": "prepared locally; ready for published.json; not published",
+  "canonical_url": null,
+  "evidence_availability": "Reproducibility tables in web/data/; figure generator in web/draw_figures.py",
+  "slug": "harness-matters-opus-orchestrator-pi-lite-mcp-vs-cli",
+  "published_at": null,
+  "author": "Adrián Hernández Padrón",
+  "cover_image": "images/figure-03-mcp-vs-cli-opus-en.png",
+  "cover_note": "Controlled A/B/C comparison across Opus 5.5 solo, MCP, and Rust CLI in Bash-only mode."
+}

@@ -1,0 +1,13 @@
+engine,quant,context_k,placement,prefill_11k_tps,decode_11k_tps,prefill_long_tps,decode_long_tps,notes
+llama.cpp b12124 (Ornith 1.5 35B-A3B),Q4_K_M + MTP2,64,fit + -lm none,2851,92.0,2696,91.0,Tuned baseline (-b 2048 -ub 2048 -lm none)
+Unsloth llama.cpp b12588,UD-Q4_K_XL,64,fit (experts in RAM),575,33.5,,,2-11x slower on real issues; DSpark dropped decode to 19-27 t/s
+Unsloth llama.cpp b12588,UD-IQ3_XXS,32,all GPU (-ngl 99),1400,63.6,,,64K failed context creation; proved NVFP4 was not the bottleneck
+Unsloth llama.cpp b12649,UD-Q4_K_XL,128,blk 18-23 in RAM,1010,54.7,137,1.06,q8_0 KV fix freed ~4 GB but collapsed at 95.6K prompt
+llama.cpp b12649 moe-cache,UD-Q4_K_XL,128,9.8 GB GPU cache,300,63.0,301,45.0,No collapse at 95.6K but slow prefill (300-790 t/s)
+Unsloth llama.cpp b12649,UD-IQ3_XXS,128,all GPU (-ngl 99),2200,83.5,1715,61.9,Fastest llama.cpp setup on 16 GiB
+Strata v0.2.19 (stock),SQ-10,32,all GPU,3000,74.0,,,OOM above ~24K; SQ-15 OOM on load; k8v4 KV segfaulted
+Strata v0.2.19 (patched 219L),SQ-15,64,2766 VRAM / 306 RAM + DMA,2150,46.3,1076,40.0,Fixed OOM and 6.5 t/s CPU doorbell; 128K gave 37.6 t/s
+maya-ik2,UD-Q4_K_XL,128,pinned RAM + VRAM cache,1740,74.3,1563,52.2,Best Q4_K_XL engine on 16 GiB; stalled >10m releasing 14.7 GiB pinned RAM on #2322
+InklingEngine v0.3.0,UD-Q4_K_XL,128,blk 18-23 CPU static,3337,65.0,,,Hung >17 min at 95.6K prompt (0% GPU 200% CPU)
+InklingEngine v0.3.0,UD-IQ3_XXS,128,all GPU (q6 KV),4749,124.2,3245,97.3,Fastest engine overall; 136 t/s empty / 5115 pp8192
+InklingEngine v0.3.0 (final),UD-Q3_K_XL + pi LoRA,60,all GPU (--offload off),,,,,Measured by agent step time (17.5s vs 18.2s for IQ3_XXS; 16-32% faster vs unmerged); KLD 0.0174 vs 0.0269 and 0 CPU spill

@@ -1,0 +1,5 @@
+setup,hidden_tests_pass,hidden_tests_total,clean_commits,related_tests_summary,total_cost_usd,cost_per_task_usd,total_wall_min,mean_wall_min,notes
+Opus 5.5 solo,60,60,9/9,7953/7955 (2 fails in #2323),15.61,1.73,40.8,4.5,Fastest overall; highest API spend
+homelab-llm (Opus + Inkling CLI),60,60,9/9,7931/7931 (0 fails),6.46,0.72,102.3,11.4,-59% cost vs Opus; 453 GPU calls; includes tuning issues
+DeepSeek V4.1 Flash (solo pi clean API),59,60,8/9,1 fail (on #2521 timeout),0.66-1.32,0.07-0.15,137.1,15.2,Clean post-mirror rerun; off-peak to peak pricing
+Inkling 2 Mini solo (vanilla pi local),49,60,6/9,7895/7895 (0 fails),0.00,0.00,213.8,23.8,3 timeouts and 88 compactions on multi-file tasks

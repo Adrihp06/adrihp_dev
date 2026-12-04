@@ -54,6 +54,24 @@ describe('Pages', () => {
       expect(content).toContain('BaseLayout');
     });
 
+    it('offers zero-setup ask links, a copyable prompt and the llms files, without MCP instructions', () => {
+      const page = fs.readFileSync(path.join(pagesDir, 'contact.astro'), 'utf-8');
+      const html = fs.readFileSync(path.join(__dirname, '../components/portfolio/contact.html'), 'utf-8');
+      expect(page).toContain('buildProfileAskLinks');
+      expect(page).toContain('buildProfileAskPrompt');
+      expect(page).toContain('initializeProfilePrompt');
+      for (const placeholder of ['__ASK_CHATGPT_URL__', '__ASK_CLAUDE_URL__', '__PROFILE_PROMPT__']) {
+        expect(html).toContain(placeholder);
+        expect(page).toContain(placeholder);
+      }
+      expect(html).toContain('Ask an AI about me.');
+      expect(html).toContain('data-profile-prompt');
+      expect(html).toContain('data-copy-prompt');
+      expect(html).toContain('href="/llms.txt"');
+      expect(html).toContain('href="/llms-full.txt"');
+      expect(html).not.toMatch(/mcp|connector|developer mode|logged/i);
+    });
+
     it('should include a downloadable CV link', () => {
       const content = fs.readFileSync(path.join(pagesDir, 'contact.astro'), 'utf-8');
       expect(content).toContain('/adrian-cv.pdf');

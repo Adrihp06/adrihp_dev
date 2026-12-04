@@ -1,7 +1,8 @@
 ---
-import { buildArticlePrompt } from '../lib/article-prompt';
+import { buildArticlePrompt, buildAskLinks, postMarkdownUrl } from '../lib/article-prompt';
 
 interface Props {
+  slug: string;
   title: string;
   author: string;
   description: string;
@@ -9,15 +10,22 @@ interface Props {
 }
 
 const prompt = buildArticlePrompt(Astro.props);
+const markdownUrl = postMarkdownUrl(Astro.props.slug, Astro.site?.href);
+const askLinks = buildAskLinks(Astro.props.title, markdownUrl);
 ---
 
-<section class="article-prompt" aria-labelledby="article-prompt-title" data-article-prompt>
+<section class="article-prompt" aria-labelledby="article-prompt-title" data-article-prompt data-ask-title={Astro.props.title} data-ask-markdown-url={markdownUrl}>
   <div class="prompt-intro">
     <div>
       <h2 id="article-prompt-title">Understand this article with your AI</h2>
-      <p>Get a summary, clear explanations and examples. Copy the prompt and article, then paste them into your AI chat.</p>
+      <p>Get a summary, clear explanations and examples. Ask ChatGPT or Claude directly: they read the <a href={markdownUrl}>Markdown version</a> of this article. Or copy the prompt and article, then paste them into any AI chat.</p>
     </div>
-    <button class="prompt-copy" type="button" data-copy-prompt hidden>Copy prompt</button>
+    <div class="prompt-actions" role="group" aria-label="Ask an AI assistant about this article">
+      {askLinks.map(({ service, label, href }) => (
+        <a class="prompt-ask" href={href} target="_blank" rel="noopener" data-ask-service={service} aria-label={`Ask ${label} about this article (opens in a new tab)`}>Ask {label} ↗</a>
+      ))}
+      <button class="prompt-copy" type="button" data-copy-prompt hidden>Copy prompt</button>
+    </div>
   </div>
   <p class="prompt-status" role="status" aria-atomic="true" data-prompt-status></p>
   <details class="prompt-preview">
@@ -62,6 +70,35 @@ const prompt = buildArticlePrompt(Astro.props);
     color: var(--muted);
   }
 
+  .prompt-intro p a {
+    color: var(--accent);
+    text-underline-offset: 3px;
+  }
+
+  .prompt-actions {
+    display: flex;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .prompt-ask {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    background: transparent;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 180ms ease-out, color 180ms ease-out;
+  }
+
+  .prompt-ask:hover { background: var(--bg); }
+
   .prompt-copy {
     flex-shrink: 0;
     min-height: 44px;
@@ -78,7 +115,7 @@ const prompt = buildArticlePrompt(Astro.props);
   .prompt-copy:hover { filter: brightness(1.1); }
   .prompt-copy:active { filter: brightness(.95); }
   .prompt-copy:disabled { cursor: wait; }
-  .prompt-copy:focus-visible, summary:focus-visible, textarea:focus-visible {
+  .prompt-copy:focus-visible, .prompt-ask:focus-visible, .prompt-intro p a:focus-visible, summary:focus-visible, textarea:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 4px;
   }
@@ -124,12 +161,14 @@ const prompt = buildArticlePrompt(Astro.props);
   }
   textarea::selection { background: var(--accent); color: var(--accentink); }
 
-  @media (max-width: 600px) {
-    .article-prompt { padding: 20px; }
+  @media (max-width: 850px) {
     .prompt-intro { flex-direction: column; align-items: flex-start; gap: 16px; }
   }
+  @media (max-width: 600px) {
+    .article-prompt { padding: 20px; }
+  }
   @media (prefers-reduced-motion: reduce) {
-    .prompt-copy, .prompt-status { transition: none; }
+    .prompt-copy, .prompt-ask, .prompt-status { transition: none; }
     .prompt-status { transform: none; }
   }
 </style>

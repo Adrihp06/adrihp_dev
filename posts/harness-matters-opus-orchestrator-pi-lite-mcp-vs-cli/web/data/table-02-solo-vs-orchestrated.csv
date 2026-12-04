@@ -1,0 +1,11 @@
+issue,solo_hidden_pass,solo_hidden_total,solo_commit,solo_time_min,solo_turns,solo_compactions,hybrid_hidden_pass,hybrid_hidden_total,hybrid_commit,hybrid_time_min,hybrid_cost_usd
+#1465,4,4,true,29.3,139,13,4,4,true,7.4,0.65
+#1561,10,10,true,7.3,72,3,10,10,true,6.3,0.41
+#2322,17,17,false,45.0,,17,17,17,true,16.7,0.94
+#2323,1,7,false,45.0,,20,7,7,true,14.8,0.92
+#2321,4,4,true,4.9,56,1,4,4,true,3.6,0.40
+#2519,6,6,true,4.7,54,1,6,6,true,3.6,0.35
+#2639,4,4,true,4.4,27,1,4,4,true,4.0,0.42
+#2521,0,5,false,45.0,,21,5,5,true,32.4,1.41
+#804,3,3,true,28.1,147,11,3,3,true,13.4,0.97
+TOTAL,49,60,6/9,213.8,,88,60,60,9/9,102.3,6.46

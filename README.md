@@ -220,3 +220,29 @@ and a **test-only** hash secret in `.dev.vars`. Apply the migration with `--loca
 and run `npx wrangler pages dev dist --ip localhost --port 8788`. Never replace the
 tracked production configuration with local test settings or use `--remote` for
 local validation.
+
+## Agent knowledge and llms.txt
+
+`knowledge/` is the public source of truth for work, education, projects and
+interests. Each Markdown entry has YAML frontmatter and `##` sections. `draft:
+true` entries stay private; HTML comments are removed from published output. Run
+`npm run build:knowledge` to validate entries and generate the ignored
+`public/llms.txt`, `public/llms-full.txt` and `/knowledge/<id>.md` files. The
+build, dev and test lifecycle hooks run the generator automatically.
+
+Both llms files open with an introduction for AI assistants and agents, built
+from `src/data/cv.json` and the published entries: who Adrián is, how the file is
+organised, how to answer (only from the text, citing its URLs), what he is
+looking for (from the `looking-for` entry, when it is published) and how to
+contact him (email and LinkedIn; never a phone number). `llms-full.txt` also
+includes the CV work history, education, certifications and skills.
+
+Every post listed in `posts/published.json` is included too: its full English
+text, split into `##` sections whose ids match the page anchors. The generator
+writes a plain Markdown copy of each post to `/blog/<slug>.md` (image links are
+absolute) and appends the full text to `llms-full.txt`. Post pages link to that
+copy from their “Ask ChatGPT” and “Ask Claude” buttons, and the contact page has
+profile-wide ask links and a copyable prompt that point assistants at
+[`/llms-full.txt`](https://adrihp.dev/llms-full.txt). `public/robots.txt` allows
+all crawlers and points to [`/llms.txt`](https://adrihp.dev/llms.txt); every page
+links to it with `<link rel="alternate">`.

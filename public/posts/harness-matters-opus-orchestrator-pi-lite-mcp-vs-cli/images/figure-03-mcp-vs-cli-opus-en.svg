@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="907.2pt" height="540pt" viewBox="0 0 907.2 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T11:28:26.633771</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540 
+L 907.2 540 
+L 907.2 0 
+L 0 0 
+z
+" style="fill: #faf8f3"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 31.752 28.08 
+L 875.448 28.08 
+L 875.448 25.65 
+L 31.752 25.65 
+z
+" clip-path="url(#p3fb793e06d)" style="fill: #1c1917"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 31.752 108.81 
+L 41.7312 108.81 
+L 41.7312 101.79 
+L 31.752 101.79 
+z
+" clip-path="url(#p3fb793e06d)" style="fill: #1f5b48"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 242.58528 108.81 
+L 252.56448 108.81 
+L 252.56448 101.79 
+L 242.58528 101.79 
+z
+" clip-path="url(#p3fb793e06d)" style="fill: #aca59b"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 31.752 505.44 
+L 875.448 505.44 
+" clip-path="url(#p3fb793e06d)" style="fill: none; stroke: #d9d2c5; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 31.752 164.7 
+L 435.456 164.7 
+" clip-path="url(#p3fb793e06d)" style="fill: none; stroke: #d9d2c5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 471.744 164.7 
+L 875.448 164.7 
+" clip-path="url(#p3fb793e06d)" style="fill: none; stroke: #d9d2c5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 31.752 348.3 
+L 435.456 348.3 
+" clip-path="url(#p3fb793e06d)" style="fill: none; stroke: #d9d2c5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 471.744 348.3 
+L 875.448 348.3 
+" clip-path="url(#p3fb793e06d)" style="fill: none; stroke: #d9d2c5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="43.377891" transform="rotate(-0 31.752 43.377891)">FIGURE 3 · CONTROLLED A/B/C TEST WITH OPUS 5.5</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 18.2px; font-family: 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times New Roman', 'Times', 'Palatino', 'Charter', serif; text-anchor: start; fill: #1c1917" x="31.752" y="69.528445" transform="rotate(-0 31.752 69.528445)">Rust CLI + Code Mode cuts cost, cache reads, turns, and wall time vs. MCP</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.9px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="31.752" y="89.512066" transform="rotate(-0 31.752 89.512066)">Nine real Travel Ruter issues · same Opus 5.5 and local Inkling · 60/60 hidden evaluation tests passed in all three arms</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="46.2672" y="107.53432" transform="rotate(-0 46.2672 107.53432)">homelab-llm (Rust CLI + Bash-only)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #292524" x="257.10048" y="107.53432" transform="rotate(-0 257.10048 107.53432)">Opus 5.5 solo and Opus + Inkling via MCP</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #78716c" x="31.752" y="522.176379" transform="rotate(-0 31.752 522.176379)">Source: 9 main Travel Ruter issues (1 run/arm). Related tests: 7,931/7,931 (CLI) · 7,918/7,920 (MCP) · 7,953/7,955 (Solo).</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: end; fill: #78716c" x="875.448" y="522.176055" transform="rotate(-0 875.448 522.176055)">LOCAL AI · PART 2 · DEC 2026</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="143.586234" transform="rotate(-0 31.752 143.586234)">A. Total API cost across 9 issues (USD)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="31.752" y="157.810641" transform="rotate(-0 31.752 157.810641)">Lower is better · −58.6% vs. solo and −12.6% vs. MCP</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="471.744" y="143.586234" transform="rotate(-0 471.744 143.586234)">B. Total cache reads (million tokens)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="471.744" y="157.810641" transform="rotate(-0 471.744 157.810641)">Lower is better · −84.0% vs. solo and −33.1% vs. MCP</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="327.186234" transform="rotate(-0 31.752 327.186234)">C. Mean Opus turns per issue</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="31.752" y="341.410641" transform="rotate(-0 31.752 341.410641)">Lower is better · zero polling turns with internal auto-wait</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11.3px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="471.744" y="327.186234" transform="rotate(-0 471.744 327.186234)">D. Total wall time across 9 issues (minutes)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.7px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6b655c" x="471.744" y="341.410641" transform="rotate(-0 471.744 341.410641)">−18.0% vs. MCP · +2.5× vs. solo from local GPU offload</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="text_16">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="175.605" transform="rotate(-0 31.752 175.605)">Opus 5.5 solo</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 31.752 185.700938 
+L 318.198338 185.700938 
+L 318.198338 197.310938 
+L 31.752 197.310938 
+z
+" clip-path="url(#p2fd5700cd1)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="326.272418" y="193.740258" transform="rotate(-0 326.272418 193.740258)">$15.61</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="211.88625" transform="rotate(-0 31.752 211.88625)">Opus + Inkling (MCP)</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 31.752 221.982188 
+L 167.359844 221.982188 
+L 167.359844 233.592188 
+L 31.752 233.592188 
+z
+" clip-path="url(#p2fd5700cd1)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="175.433924" y="230.021508" transform="rotate(-0 175.433924 230.021508)">$7.39</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="248.1675" transform="rotate(-0 31.752 248.1675)">homelab-llm (Rust CLI)</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 31.752 258.263438 
+L 150.294175 258.263438 
+L 150.294175 269.873438 
+L 31.752 269.873438 
+z
+" clip-path="url(#p2fd5700cd1)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="158.368255" y="266.302758" transform="rotate(-0 158.368255 266.302758)">$6.46  (−59%)</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="text_22">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="471.744" y="175.605" transform="rotate(-0 471.744 175.605)">Opus 5.5 solo</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 471.744 185.700938 
+L 758.692554 185.700938 
+L 758.692554 197.310938 
+L 471.744 197.310938 
+z
+" clip-path="url(#p9eda1cae3b)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="766.766634" y="193.739922" transform="rotate(-0 766.766634 193.739922)">27.01 M</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="471.744" y="211.88625" transform="rotate(-0 471.744 211.88625)">Opus + Inkling (MCP)</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 471.744 221.982188 
+L 540.479918 221.982188 
+L 540.479918 233.592188 
+L 471.744 233.592188 
+z
+" clip-path="url(#p9eda1cae3b)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="548.553998" y="230.021172" transform="rotate(-0 548.553998 230.021172)">6.47 M</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="471.744" y="248.1675" transform="rotate(-0 471.744 248.1675)">homelab-llm (Rust CLI)</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 471.744 258.263438 
+L 517.638771 258.263438 
+L 517.638771 269.873438 
+L 471.744 269.873438 
+z
+" clip-path="url(#p9eda1cae3b)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="525.712851" y="266.302422" transform="rotate(-0 525.712851 266.302422)">4.32 M  (−84%)</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="text_28">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="359.205" transform="rotate(-0 31.752 359.205)">Opus 5.5 solo</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 31.752 369.300938 
+L 319.656695 369.300938 
+L 319.656695 380.910938 
+L 31.752 380.910938 
+z
+" clip-path="url(#p1daf3012f9)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="327.730775" y="377.339922" transform="rotate(-0 327.730775 377.339922)">54.2</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="31.752" y="395.48625" transform="rotate(-0 31.752 395.48625)">Opus + Inkling (MCP)</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 31.752 405.582188 
+L 131.615621 405.582188 
+L 131.615621 417.192188 
+L 31.752 417.192188 
+z
+" clip-path="url(#p1daf3012f9)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="139.689701" y="413.621172" transform="rotate(-0 139.689701 413.621172)">18.8</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="31.752" y="431.7675" transform="rotate(-0 31.752 431.7675)">homelab-llm (Rust CLI)</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 31.752 441.863438 
+L 111.961611 441.863438 
+L 111.961611 453.473438 
+L 31.752 453.473438 
+z
+" clip-path="url(#p1daf3012f9)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="120.035691" y="449.902422" transform="rotate(-0 120.035691 449.902422)">15.1  (−72%)</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="text_34">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="471.744" y="359.205" transform="rotate(-0 471.744 359.205)">Opus 5.5 solo</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 471.744 369.300938 
+L 556.211298 369.300938 
+L 556.211298 380.910938 
+L 471.744 380.910938 
+z
+" clip-path="url(#p968ab95027)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="564.285378" y="377.340258" transform="rotate(-0 564.285378 377.340258)">40.8 min</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c1917" x="471.744" y="395.48625" transform="rotate(-0 471.744 395.48625)">Opus + Inkling (MCP)</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 471.744 405.582188 
+L 731.563754 405.582188 
+L 731.563754 417.192188 
+L 471.744 417.192188 
+z
+" clip-path="url(#p968ab95027)" style="fill: #aca59b"/>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #292524" x="739.637834" y="413.621508" transform="rotate(-0 739.637834 413.621508)">125.5 min</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f5b48" x="471.744" y="431.7675" transform="rotate(-0 471.744 431.7675)">homelab-llm (Rust CLI)</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 471.744 441.863438 
+L 683.533329 441.863438 
+L 683.533329 453.473438 
+L 471.744 453.473438 
+z
+" clip-path="url(#p968ab95027)" style="fill: #1f5b48"/>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #1f5b48" x="691.607409" y="450.131195" transform="rotate(-0 691.607409 450.131195)">102.3 min  (−18% vs MCP)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3fb793e06d">
+   <rect x="0" y="0" width="907.2" height="540"/>
+  </clipPath>
+  <clipPath id="p2fd5700cd1">
+   <rect x="31.752" y="170.1" width="403.704" height="116.1"/>
+  </clipPath>
+  <clipPath id="p9eda1cae3b">
+   <rect x="471.744" y="170.1" width="403.704" height="116.1"/>
+  </clipPath>
+  <clipPath id="p1daf3012f9">
+   <rect x="31.752" y="353.7" width="403.704" height="116.1"/>
+  </clipPath>
+  <clipPath id="p968ab95027">
+   <rect x="471.744" y="353.7" width="403.704" height="116.1"/>
+  </clipPath>
+ </defs>
+</svg>

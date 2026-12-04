@@ -1,0 +1,14 @@
+repo,language,status,tests_passed,tests_total,time_min,turns,cost_usd,local_gpu_reqs,used_inkling,patch_lines,notes
+qutebrowser/qutebrowser,Python,PASS,43,43,2.5,24,0.49,0,false,128,Direct hl-worker edit
+ansible/ansible (d720),Python,PASS,5,5,5.5,31,1.44,0,false,603,Direct hl-worker edit
+internetarchive/openlibrary,Python,PASS,4,4,2.1,21,0.72,0,false,375,Direct hl-worker edit
+ansible/ansible (d624),Python,PASS,114,114,1.8,15,0.38,4,true,55,Minimal Inkling usage
+gravitational/teleport,Go,PASS,1,1,2.8,18,0.67,0,false,443,Direct hl-worker edit
+future-architect/vuls,Go,PASS,80,80,2.9,21,0.63,6,true,254,Inkling active
+flipt-io/flipt,Go,PASS,2,2,3.3,34,0.70,0,false,299,Recovered second workspace patch; zero extra model calls
+navidrome/navidrome,Go,PASS,1,1,2.8,23,0.59,0,false,526,Direct hl-worker edit
+protonmail/webclients,JS,FAIL,2,3,11.6,35,1.32,65,true,261,Inkling active
+element-hq/element-web,JS,PASS,82,82,3.1,17,0.56,12,true,300,Inkling active
+NodeBB/NodeBB,JS,FAIL,310,311,3.2,20,0.60,0,false,164,Direct hl-worker edit
+tutao/tutanota,TS,PASS,10,10,8.5,54,1.77,21,true,546,Inkling active
+TOTAL_OR_MEAN,4 languages,10/12 (83.3%),,,50.1 (4.2/t),313 (26.1/t),9.87 (0.82/t),108,5/12,3954,95% Wilson CI: 55%-95%

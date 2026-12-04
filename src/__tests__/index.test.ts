@@ -42,9 +42,10 @@ describe('Published website', () => {
     }
     expect(broken).toEqual([]);
   });
-  it('publishes only the two selected English articles without private source pins', () => {
+  it('publishes exactly the English articles listed in published.json without private source pins', () => {
+    const published: { folder: string }[] = JSON.parse(readFileSync(join(root, 'posts/published.json'), 'utf8'));
     const articles = [...documents].filter(([url]) => /^\/blog\/[^/]+\/$/.test(url));
-    expect(articles).toHaveLength(2);
+    expect(articles.map(([url]) => url).sort()).toEqual(published.map(p => `/blog/${p.folder}/`).sort());
     for (const [, window] of articles) {
       expect(window.document.documentElement.lang).toBe('en');
       expect(window.document.body.textContent).not.toMatch(/49ee7458|a9049eaa|86eae31a|source audit|additional_tools/i);
