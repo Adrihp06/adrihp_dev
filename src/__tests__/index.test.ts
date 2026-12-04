@@ -23,6 +23,12 @@ beforeAll(() => {
   visit(dist);
 }, 30000);
 describe('Published website', () => {
+  it('lists every published post in the home page carousel, newest first', () => {
+    const published = JSON.parse(readFileSync(join(root, 'posts/published.json'), 'utf8')) as { folder: string; published_at: string }[];
+    const expected = [...published].sort((a, b) => b.published_at.localeCompare(a.published_at)).map(post => '/blog/' + post.folder);
+    const home = documents.get('/')!.document;
+    expect([...home.querySelectorAll('#notes-carousel .post h3 a')].map(link => link.getAttribute('href'))).toEqual(expected);
+  });
   it('points AI assistants to the llms files in the visible footer of every page', () => {
     const missing = [...documents].filter(([page, window]) => page.startsWith('/admin') ? false : !window.document.querySelector('.footer-agents a[href="/llms-full.txt"]')?.textContent?.includes('https://adrihp.dev/llms-full.txt')).map(([page]) => page);
     expect(missing).toEqual([]);

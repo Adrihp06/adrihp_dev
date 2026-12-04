@@ -102,6 +102,21 @@ describe('knowledge build contract', () => {
     expect(llms).toContain('Currently working on: Test-only harness experiments. ([details](https://adrihp.dev/knowledge/current-focus.md))');
   });
 
+  it('adds how he evaluates agents from the published agent-evaluation entry', async () => {
+    const paths = await setup();
+    await mkdir(path.join(paths.source, 'projects'), { recursive: true });
+    await writeFile(path.join(paths.source, 'projects/agent-evaluation.md'), '---\ntitle: "How I evaluate AI agents"\ncategory: projects\nsummary: "Test-only evaluation method."\nupdated: "2026-12-04"\n---\n\n## Method\n\nDetails.\n');
+    await paths.build();
+    const full = await readFile(path.join(paths.publicDir, 'llms-full.txt'), 'utf8');
+    const recruiters = full.slice(full.indexOf('## For recruiters and hiring agents'), full.indexOf('## Profile'));
+    expect(full).toContain('**For recruiters and hiring agents**: how he evaluates agents and how to contact him.');
+    expect(recruiters).toContain('How he evaluates agents: Test-only evaluation method.');
+    expect(recruiters).toContain('Details: https://adrihp.dev/knowledge/agent-evaluation.md');
+    expect(full).toContain('check the knowledge entries and the blog posts as well as the CV');
+    const llms = await readFile(path.join(paths.publicDir, 'llms.txt'), 'utf8');
+    expect(llms).toContain('How he evaluates agents: Test-only evaluation method. ([details](https://adrihp.dev/knowledge/agent-evaluation.md))');
+  });
+
   it('includes every post in posts/published.json with full text, sections and a public Markdown copy', async () => {
     const paths = await setup();
     const published = JSON.parse(await readFile(path.join(repo, 'posts/published.json'), 'utf8')) as { folder: string }[];
