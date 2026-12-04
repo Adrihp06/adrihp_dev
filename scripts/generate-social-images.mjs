@@ -7,6 +7,9 @@ const cards = [
   ['portfolio', ['Adrián', 'Hernández Padrón'], 'AI/ML Engineer & Data Scientist', 'Projects and notes from the work.'],
   ['jev-travel-ruter-context-cache-agent-efficiency', ['Making a travel agent', 'do less work'], 'Context selection with JEV', 'Travel Ruter · Agent architecture and evaluation'],
   ['mnemosyne-bug-bounty-duplicate-detection', ['Building an agentic system', 'for duplicate detection'], 'Mnemosyne', 'Hybrid retrieval · Re-ranking · AI agents'],
+  ['local-ai-16gb-rtx4080-inkling-inference-engines', ['Local AI on a', '16 GB GPU'], 'Part 1 of 3 · Speed on a consumer GPU', 'Inference engines · Quantization · RTX 4080'],
+  ['harness-matters-opus-orchestrator-pi-lite-mcp-vs-cli', ['Why the harness', 'matters'], 'Part 2 of 3 · Opus 5.5 orchestrating local AI', 'Agent orchestration · pi-lite · MCP vs. a Rust CLI'],
+  ['local-ai-hybrid-benchmarks-economics-vs-cheap-apis', ['Does local AI', 'pay off?'], 'Part 3 of 3 · Benchmarks and real costs', 'SWE-bench Pro · Terminal-Bench · Cheap cloud APIs'],
 ];
 function planets(cx, cy, scale, radius, labels = false) {
   // The same Keplerian paths, phases and palette as the live homepage.
