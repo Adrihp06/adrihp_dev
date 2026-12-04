@@ -30,7 +30,7 @@ Between November and December 2026 I built homelab-llm, a hybrid coding system. 
 
 ## How it connects to my work
 
-I prefer not to put frontier models everywhere inside product agents: a router sends each request to a small model and escalates to a large one only when needed, because the cost of the most capable models inside an agent soars. Deploying and running models on a GPU is the area I am strengthening now, and this project is how I am doing it, with the hardware I have at home.
+I prefer not to put frontier models everywhere inside product agents. The design I aim for is a router that sends each request to a small model and escalates to a large one only when needed, because the cost of the most capable models inside an agent soars. Deploying and running models on a GPU is the area I am strengthening now, and this project is how I am doing it, with the hardware I have at home.
 
 ## Scope and limits
 
