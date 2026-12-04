@@ -4,3 +4,5 @@
 User-agent: *
 Allow: /
 Disallow: /admin/
+
+Sitemap: https://adrihp.dev/sitemap-index.xml
