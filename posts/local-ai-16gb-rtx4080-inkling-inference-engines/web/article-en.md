@@ -1,6 +1,4 @@
-# Real Local AI on 16 GiB: Consumer Hardware, Inkling 2 Mini, and the Inference Engine Battle
-
-*From 33 to 124 tokens per second on an RTX 4080: how much came from the engine, how much from quantization, and why not a single megabyte can spill out of VRAM.*
+# Local AI on a 16 GB GPU
 
 ## Abstract
 
