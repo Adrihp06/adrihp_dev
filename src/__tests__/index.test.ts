@@ -23,6 +23,11 @@ beforeAll(() => {
   visit(dist);
 }, 30000);
 describe('Published website', () => {
+  it('points AI assistants to the llms files in the visible footer of every page', () => {
+    const missing = [...documents].filter(([page, window]) => page.startsWith('/admin') ? false : !window.document.querySelector('.footer-agents a[href="/llms-full.txt"]')?.textContent?.includes('https://adrihp.dev/llms-full.txt')).map(([page]) => page);
+    expect(missing).toEqual([]);
+    expect(readFileSync(join(dist, '_headers'), 'utf8')).toContain('Link: </llms.txt>; rel="alternate"');
+  });
   it('serves every local navigation and asset URL, including fragment targets', () => {
     const broken: string[] = [];
     for (const [page, window] of documents) {
